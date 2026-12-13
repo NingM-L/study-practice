@@ -15,8 +15,11 @@
         var saved = localStorage.getItem('study-practice:theme');
         var dark = saved === 'dark' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
         document.documentElement.classList.add(dark ? 'app-dark' : 'app-light');
+        var savedAccent = localStorage.getItem('study-practice:accent');
+        document.documentElement.dataset.accent = savedAccent === 'rose' ? 'rose' : 'blue';
       } catch (_) {
         document.documentElement.classList.add('app-light');
+        document.documentElement.dataset.accent = 'blue';
       }
 
       // 若浏览器命中旧版 HTML 缓存导致已淘汰的哈希 JS/CSS 404，自动触发一次带时间戳的重载自愈
@@ -41,11 +44,13 @@
       );
     })();
   </script>
-  <script type="module" crossorigin src="/study-practice/assets/index-DqUMruvI.js"></script>
-  <link rel="stylesheet" crossorigin href="/study-practice/assets/index-CTUBzxcr.css">
+  <script type="module" crossorigin src="/study-practice/assets/index-Doty2pGU.js"></script>
+  <link rel="stylesheet" crossorigin href="/study-practice/assets/index-BefUiv5o.css">
 </head>
 <body>
   <a href="#main-content" class="skip-link">跳至主要内容</a>
   <div id="app"></div>
+  <div id="tour-overlay-root"></div>
+  <div id="toast-root" aria-live="polite" aria-atomic="true"></div>
 </body>
 </html>
