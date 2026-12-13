@@ -24,10 +24,13 @@
   <link rel="icon" type="image/png" sizes="360x360" href="./share-icon.png" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232F66D0'/%3E%3Ctext x='16' y='22' text-anchor='middle' fill='%23FAF9F7' font-size='17' font-weight='700' font-family='sans-serif'%3E%E5%88%B7%3C/text%3E%3C/svg%3E" />
   <style>
-    html.app-light, html.app-light body { background: #F5F3EE; color: #2B2926; }
-    html.app-dark, html.app-dark body { background: #18191C; color: #E5E3DD; }
-    .share-thumb-fallback { position: fixed; left: -9999px; top: -9999px; width: 360px; height: 360px; opacity: 0; pointer-events: none; z-index: -1; }
-    .skip-link { position: fixed; top: -100px; left: 12px; }
+    html.app-light, html.app-light body { margin: 0; background: #F5F3EE; color: #2B2926; }
+    html.app-dark, html.app-dark body { margin: 0; background: #18191C; color: #E5E3DD; }
+    .skip-link { position: fixed; left: -9999px; top: 8px; }
+    #app:empty { min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+    #app:empty::before { content: ""; width: 26px; height: 26px; border-radius: 9999px; border: 2.5px solid rgba(128, 128, 128, 0.25); border-top-color: #2F66D0; animation: bootSpin 0.8s linear infinite; }
+    html[data-accent="rose"] #app:empty::before { border-top-color: #BE3476; }
+    @keyframes bootSpin { to { transform: rotate(360deg); } }
   </style>
   <script>
     (function () {
@@ -64,11 +67,10 @@
       );
     })();
   </script>
-  <script type="module" crossorigin src="/study-practice/assets/index-CUgHoBI8.js"></script>
-  <link rel="stylesheet" crossorigin href="/study-practice/assets/index-EPgHpZzC.css">
+  <script type="module" crossorigin src="/study-practice/assets/index-eHI8PjcS.js"></script>
+  <link rel="stylesheet" crossorigin href="/study-practice/assets/index-BKOn5C5t.css">
 </head>
 <body>
-  <img src="./share-icon.png" alt="" width="360" height="360" class="share-thumb-fallback" aria-hidden="true" />
   <a href="#main-content" class="skip-link">跳至主要内容</a>
   <div id="app"></div>
   <div id="tour-overlay-root"></div>
