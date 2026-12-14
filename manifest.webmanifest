@@ -6,7 +6,7 @@
   "start_url": "/study-practice/",
   "scope": "/study-practice/",
   "display": "standalone",
-  "background_color": "#F4F1EA",
+  "background_color": "#F6F6F3",
   "theme_color": "#2F66D0",
   "lang": "zh-CN",
   "icons": [
