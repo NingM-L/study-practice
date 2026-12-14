@@ -100,7 +100,7 @@
       touch-action: manipulation;
       user-select: none;
       -webkit-tap-highlight-color: transparent;
-      padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+      padding: 0 env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
     }
     .boot-splash.is-exiting {
       pointer-events: none;
@@ -254,6 +254,18 @@
     (function () {
       var metaColorScheme = document.querySelector('meta[name="color-scheme"]');
       var metaThemeColor = document.querySelector('meta[name="theme-color"]');
+      try {
+        var isStandalone = Boolean(
+          (window.matchMedia &&
+            (window.matchMedia('(display-mode: standalone)').matches ||
+              window.matchMedia('(display-mode: minimal-ui)').matches ||
+              window.matchMedia('(display-mode: fullscreen)').matches)) ||
+            navigator.standalone
+        );
+        if (isStandalone) {
+          document.documentElement.dataset.standalone = 'true';
+        }
+      } catch (_) {}
       function applyBootTheme(isDark) {
         document.documentElement.classList.add(isDark ? 'app-dark' : 'app-light');
         if (metaColorScheme) {
@@ -296,8 +308,8 @@
       );
     })();
   </script>
-  <script type="module" crossorigin src="/study-practice/assets/index-C1-PspHk.js"></script>
-  <link rel="stylesheet" crossorigin href="/study-practice/assets/index-XAMEqfnv.css">
+  <script type="module" crossorigin src="/study-practice/assets/index-DAufzJHO.js"></script>
+  <link rel="stylesheet" crossorigin href="/study-practice/assets/index-CpQ2mVgc.css">
 </head>
 <body>
   <a href="#main-content" class="skip-link">跳至主要内容</a>
