@@ -25,6 +25,9 @@
   <link rel="icon" type="image/png" sizes="360x360" href="./share-icon.png" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232F66D0'/%3E%3Ctext x='16' y='22' text-anchor='middle' fill='%23FAF9F7' font-size='17' font-weight='700' font-family='sans-serif'%3E%E5%88%B7%3C/text%3E%3C/svg%3E" />
   <style>
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    html.app-light { color-scheme: light; color-scheme: only light; }
+    html.app-dark { color-scheme: dark; }
     html.app-light, html.app-light body { margin: 0; background: #F5F3EE; color: #2B2926; }
     html.app-dark, html.app-dark body { margin: 0; background: #18191C; color: #E5E3DD; }
     .skip-link { position: fixed; left: -9999px; top: 8px; }
@@ -35,14 +38,21 @@
   </style>
   <script>
     (function () {
+      var metaColorScheme = document.querySelector('meta[name="color-scheme"]');
+      function applyBootTheme(isDark) {
+        document.documentElement.classList.add(isDark ? 'app-dark' : 'app-light');
+        if (metaColorScheme) {
+          metaColorScheme.setAttribute('content', isDark ? 'dark' : 'only light');
+        }
+      }
       try {
         var saved = localStorage.getItem('study-practice:theme');
         var dark = saved === 'dark' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
-        document.documentElement.classList.add(dark ? 'app-dark' : 'app-light');
+        applyBootTheme(dark);
         var savedAccent = localStorage.getItem('study-practice:accent');
         document.documentElement.dataset.accent = savedAccent === 'rose' ? 'rose' : 'blue';
       } catch (_) {
-        document.documentElement.classList.add('app-light');
+        applyBootTheme(false);
         document.documentElement.dataset.accent = 'blue';
       }
 
@@ -68,8 +78,8 @@
       );
     })();
   </script>
-  <script type="module" crossorigin src="/study-practice/assets/index-RAUgFNfx.js"></script>
-  <link rel="stylesheet" crossorigin href="/study-practice/assets/index-ssFG0PES.css">
+  <script type="module" crossorigin src="/study-practice/assets/index-DcyzAmxA.js"></script>
+  <link rel="stylesheet" crossorigin href="/study-practice/assets/index-B6L8S6h1.css">
 </head>
 <body>
   <a href="#main-content" class="skip-link">跳至主要内容</a>
