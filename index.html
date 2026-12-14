@@ -274,6 +274,11 @@
         if (metaThemeColor) {
           metaThemeColor.setAttribute('content', isDark ? '#15171C' : '#F6F6F3');
         }
+        try {
+          if (window.StudyAppBridge && typeof window.StudyAppBridge.setSystemBarTheme === 'function') {
+            window.StudyAppBridge.setSystemBarTheme(isDark ? 'dark' : 'light');
+          }
+        } catch (_) {}
       }
       try {
         var saved = localStorage.getItem('study-practice:theme');
@@ -308,8 +313,8 @@
       );
     })();
   </script>
-  <script type="module" crossorigin src="/study-practice/assets/index-DAufzJHO.js"></script>
-  <link rel="stylesheet" crossorigin href="/study-practice/assets/index-CpQ2mVgc.css">
+  <script type="module" crossorigin src="/study-practice/assets/index-eyA7VK4a.js"></script>
+  <link rel="stylesheet" crossorigin href="/study-practice/assets/index-D_yCDOVS.css">
 </head>
 <body>
   <a href="#main-content" class="skip-link">跳至主要内容</a>

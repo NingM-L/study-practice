@@ -87,6 +87,11 @@ self.addEventListener('fetch', (event) => {
   const basePath = getBasePath();
   if (!url.pathname.startsWith(basePath)) return;
 
+  // 安装包二进制下载直通网络，禁止写入页面壳缓存
+  if (url.pathname.startsWith(`${basePath}download/`) || url.pathname.endsWith('.apk')) {
+    return;
+  }
+
   // version.json 必须始终走网络（不落地缓存），避免版本检测被旧缓存卡死
   if (url.pathname.endsWith('/version.json')) {
     event.respondWith(fetch(request, { cache: 'no-store' }));
