@@ -265,6 +265,10 @@
         if (isStandalone) {
           document.documentElement.dataset.standalone = 'true';
         }
+        var uaStr = (navigator && navigator.userAgent) || '';
+        if (/iPhone|iPad|iPod/i.test(uaStr) && !/StudyPracticeApp\//i.test(uaStr)) {
+          document.documentElement.dataset.iosBrowser = 'true';
+        }
       } catch (_) {}
       function applyBootTheme(isDark) {
         document.documentElement.classList.add(isDark ? 'app-dark' : 'app-light');
@@ -313,8 +317,8 @@
       );
     })();
   </script>
-  <script type="module" crossorigin src="/study-practice/assets/index-eyA7VK4a.js"></script>
-  <link rel="stylesheet" crossorigin href="/study-practice/assets/index-D_yCDOVS.css">
+  <script type="module" crossorigin src="/study-practice/assets/index-BigYI_HH.js"></script>
+  <link rel="stylesheet" crossorigin href="/study-practice/assets/index-BL3umqsq.css">
 </head>
 <body>
   <a href="#main-content" class="skip-link">跳至主要内容</a>
