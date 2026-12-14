@@ -1,0 +1,32 @@
+{
+  "id": "/study-practice/",
+  "name": "刷题本",
+  "short_name": "刷题本",
+  "description": "毛概、习概多科目极简护眼刷题本，支持模拟考试、自动续刷、错题攻克与学习统计。",
+  "start_url": "/study-practice/",
+  "scope": "/study-practice/",
+  "display": "standalone",
+  "background_color": "#F4F1EA",
+  "theme_color": "#2F66D0",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./share-icon.png",
+      "sizes": "360x360",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

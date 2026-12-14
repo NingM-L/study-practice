@@ -4,6 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#F4F1EA" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="刷题本" />
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
   <meta http-equiv="Pragma" content="no-cache" />
   <meta http-equiv="Expires" content="0" />
@@ -19,6 +24,7 @@
   <meta property="og:image" content="https://ningm-l.github.io/study-practice/share-icon.png" />
   <meta property="og:image:width" content="360" />
   <meta property="og:image:height" content="360" />
+  <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="preconnect" href="https://zmdlndccyckkhziclfxs.supabase.co" crossorigin />
   <link rel="dns-prefetch" href="https://zmdlndccyckkhziclfxs.supabase.co" />
   <link rel="apple-touch-icon" sizes="360x360" href="./share-icon.png" />
@@ -26,23 +32,231 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232F66D0'/%3E%3Ctext x='16' y='22' text-anchor='middle' fill='%23FAF9F7' font-size='17' font-weight='700' font-family='sans-serif'%3E%E5%88%B7%3C/text%3E%3C/svg%3E" />
   <style>
     html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
-    html.app-light { color-scheme: light; color-scheme: only light; }
-    html.app-dark { color-scheme: dark; }
-    html.app-light, html.app-light body { margin: 0; background: #F5F3EE; color: #2B2926; }
-    html.app-dark, html.app-dark body { margin: 0; background: #18191C; color: #E5E3DD; }
+    html.app-light {
+      color-scheme: light;
+      color-scheme: only light;
+      --sp-bg: #F4F1EA;
+      --sp-text: #272523;
+      --sp-muted: #68635B;
+      --sp-border: #DFDBD0;
+      --sp-brand: #2F66D0;
+      --sp-brand-2: #5D8EF2;
+      --sp-brand-3: #B5CEFF;
+      --sp-brand-soft: #ECF2FD;
+      --sp-on-accent: #FAF9F7;
+      --sp-glow: rgba(47, 102, 208, 0.20);
+    }
+    html.app-light[data-accent="rose"] {
+      --sp-brand: #BE3476;
+      --sp-brand-2: #E45E9D;
+      --sp-brand-3: #FBC2DD;
+      --sp-brand-soft: #FBEFF5;
+      --sp-glow: rgba(190, 52, 118, 0.19);
+    }
+    html.app-dark {
+      color-scheme: dark;
+      --sp-bg: #16171B;
+      --sp-text: #E6E4DE;
+      --sp-muted: #989690;
+      --sp-border: #323540;
+      --sp-brand: #6B9BF2;
+      --sp-brand-2: #9DC0FF;
+      --sp-brand-3: #DCE8FF;
+      --sp-brand-soft: rgba(107, 155, 242, 0.15);
+      --sp-on-accent: #13161C;
+      --sp-glow: rgba(107, 155, 242, 0.25);
+    }
+    html.app-dark[data-accent="rose"] {
+      --sp-brand: #F07AB4;
+      --sp-brand-2: #FFB0D7;
+      --sp-brand-3: #FFE0F0;
+      --sp-brand-soft: rgba(240, 122, 180, 0.15);
+      --sp-glow: rgba(240, 122, 180, 0.25);
+    }
+    html.app-light, html.app-light body { margin: 0; background: #F4F1EA; color: #272523; }
+    html.app-dark, html.app-dark body { margin: 0; background: #16171B; color: #E6E4DE; }
     .skip-link { position: fixed; left: -9999px; top: 8px; }
-    #app:empty { min-height: 100vh; display: flex; align-items: center; justify-content: center; }
-    #app:empty::before { content: ""; width: 26px; height: 26px; border-radius: 9999px; border: 2.5px solid rgba(128, 128, 128, 0.25); border-top-color: #2F66D0; animation: bootSpin 0.8s linear infinite; }
-    html[data-accent="rose"] #app:empty::before { border-top-color: #BE3476; }
-    @keyframes bootSpin { to { transform: rotate(360deg); } }
+    #app:empty { min-height: 100dvh; }
+
+    /* C 版冷启动开屏动画（零白屏直出 · 纯径向光晕与 GPU 合成层） */
+    .boot-splash {
+      --sp-dur: 1100ms;
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: var(--sp-bg);
+      color: var(--sp-text);
+      font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif;
+      cursor: pointer;
+      touch-action: manipulation;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+      padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+    }
+    .boot-splash.is-exiting {
+      pointer-events: none;
+      transition: opacity 360ms cubic-bezier(0.22, 1, 0.36, 1), transform 360ms cubic-bezier(0.22, 1, 0.36, 1);
+      opacity: 0;
+      transform: scale3d(1.028, 1.028, 1);
+    }
+    .sp-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: none;
+    }
+    .sp-emblem {
+      position: relative;
+      width: 104px;
+      height: 104px;
+      display: grid;
+      place-items: center;
+      z-index: 2;
+      margin-top: -14px;
+    }
+    .sp-halo {
+      position: absolute;
+      inset: -26px;
+      border-radius: 9999px;
+      background: radial-gradient(circle, var(--sp-glow) 0%, transparent 68%);
+      opacity: 0;
+      transform: scale3d(0.74, 0.74, 1);
+      will-change: transform, opacity;
+      animation: spHalo var(--sp-dur) cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .sp-ripple {
+      position: absolute;
+      inset: 8px;
+      border-radius: 26px;
+      border: 1.5px solid var(--sp-brand-2);
+      opacity: 0;
+      transform: scale3d(0.9, 0.9, 1);
+      will-change: transform, opacity;
+      animation: spRipple calc(var(--sp-dur) * 0.65) calc(var(--sp-dur) * 0.34) cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .sp-svg {
+      width: 94px;
+      height: 94px;
+      overflow: visible;
+      position: relative;
+      z-index: 2;
+    }
+    .sp-stroke {
+      fill: none;
+      stroke-width: 2.8;
+      stroke-linecap: round;
+      stroke-dasharray: 340;
+      stroke-dashoffset: 340;
+      animation: spDraw calc(var(--sp-dur) * 0.56) cubic-bezier(0.28, 0, 0.16, 1) forwards;
+    }
+    .sp-badge {
+      opacity: 0;
+      transform-origin: 47px 47px;
+      transform: scale(0.84);
+      will-change: transform, opacity;
+      animation: spBadgeIn calc(var(--sp-dur) * 0.54) calc(var(--sp-dur) * 0.26) cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .sp-shimmer {
+      position: absolute;
+      inset: 12px;
+      border-radius: 23px;
+      overflow: hidden;
+      z-index: 3;
+      pointer-events: none;
+    }
+    .sp-shimmer::after {
+      content: "";
+      position: absolute;
+      top: -25%;
+      left: 0;
+      width: 55%;
+      height: 150%;
+      transform: translate3d(-240%, 0, 0) skewX(-22deg);
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.40), transparent);
+      will-change: transform;
+      animation: spShimmer calc(var(--sp-dur) * 0.55) calc(var(--sp-dur) * 0.40) cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
+    }
+    .sp-title {
+      margin-top: 18px;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      opacity: 0;
+      transform: translate3d(0, 12px, 0);
+      z-index: 2;
+      will-change: transform, opacity;
+      animation: spTitleIn calc(var(--sp-dur) * 0.54) calc(var(--sp-dur) * 0.32) cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .sp-pill {
+      margin-top: 10px;
+      padding: 4px 13px;
+      border-radius: 9999px;
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      background: var(--sp-brand-soft);
+      border: 1px solid var(--sp-border);
+      color: var(--sp-muted);
+      opacity: 0;
+      transform: translate3d(0, 8px, 0);
+      z-index: 2;
+      will-change: transform, opacity;
+      animation: spPillIn calc(var(--sp-dur) * 0.48) calc(var(--sp-dur) * 0.42) cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes spHalo {
+      0% { opacity: 0; transform: scale3d(0.7, 0.7, 1); }
+      55% { opacity: 0.85; transform: scale3d(1.04, 1.04, 1); }
+      100% { opacity: 0.55; transform: scale3d(1, 1, 1); }
+    }
+    @keyframes spDraw { to { stroke-dashoffset: 0; } }
+    @keyframes spBadgeIn {
+      0% { opacity: 0; transform: scale(0.84); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes spRipple {
+      0% { opacity: 0.65; transform: scale3d(0.92, 0.92, 1); }
+      100% { opacity: 0; transform: scale3d(1.72, 1.72, 1); }
+    }
+    @keyframes spShimmer {
+      0% { transform: translate3d(-240%, 0, 0) skewX(-22deg); }
+      100% { transform: translate3d(280%, 0, 0) skewX(-22deg); }
+    }
+    @keyframes spTitleIn {
+      0% { opacity: 0; transform: translate3d(0, 12px, 0); letter-spacing: 0.2em; }
+      100% { opacity: 1; transform: translate3d(0, 0, 0); letter-spacing: 0.08em; }
+    }
+    @keyframes spPillIn {
+      to { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sp-halo, .sp-ripple, .sp-stroke, .sp-badge, .sp-shimmer::after, .sp-title, .sp-pill {
+        animation: none !important;
+      }
+      .sp-halo { opacity: 0.55; transform: none; }
+      .sp-stroke { stroke-dashoffset: 0; }
+      .sp-badge { opacity: 1; transform: none; }
+      .sp-title { opacity: 1; transform: none; letter-spacing: 0.08em; }
+      .sp-pill { opacity: 1; transform: none; }
+      .boot-splash.is-exiting { transition-duration: 120ms; transform: none; }
+    }
   </style>
   <script>
     (function () {
       var metaColorScheme = document.querySelector('meta[name="color-scheme"]');
+      var metaThemeColor = document.querySelector('meta[name="theme-color"]');
       function applyBootTheme(isDark) {
         document.documentElement.classList.add(isDark ? 'app-dark' : 'app-light');
         if (metaColorScheme) {
           metaColorScheme.setAttribute('content', isDark ? 'dark' : 'only light');
+        }
+        if (metaThemeColor) {
+          metaThemeColor.setAttribute('content', isDark ? '#16171B' : '#F4F1EA');
         }
       }
       try {
@@ -78,13 +292,185 @@
       );
     })();
   </script>
-  <script type="module" crossorigin src="/study-practice/assets/index-DcyzAmxA.js"></script>
-  <link rel="stylesheet" crossorigin href="/study-practice/assets/index-B6L8S6h1.css">
+  <script type="module" crossorigin src="/study-practice/assets/index-DLZn8qM3.js"></script>
+  <link rel="stylesheet" crossorigin href="/study-practice/assets/index-z2ZwbDxw.css">
 </head>
 <body>
   <a href="#main-content" class="skip-link">跳至主要内容</a>
+  <div id="boot-splash" class="boot-splash" aria-hidden="true">
+    <canvas class="sp-canvas" id="boot-splash-canvas"></canvas>
+    <div class="sp-emblem">
+      <div class="sp-halo"></div>
+      <div class="sp-ripple"></div>
+      <svg class="sp-svg" viewBox="0 0 94 94">
+        <defs>
+          <linearGradient id="sp-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="var(--sp-brand-2)" />
+            <stop offset="100%" stop-color="var(--sp-brand)" />
+          </linearGradient>
+        </defs>
+        <rect class="sp-stroke" stroke="url(#sp-grad)" x="7" y="7" width="80" height="80" rx="24" />
+        <g class="sp-badge">
+          <rect x="7" y="7" width="80" height="80" rx="24" fill="url(#sp-grad)" />
+          <rect x="8.5" y="8.5" width="77" height="77" rx="22.5" fill="none" stroke="rgba(255,255,255,0.32)" stroke-width="1" />
+          <text x="47" y="60" text-anchor="middle" fill="var(--sp-on-accent)" font-size="39" font-weight="800">刷</text>
+        </g>
+      </svg>
+      <div class="sp-shimmer"></div>
+    </div>
+    <div class="sp-title">刷题本</div>
+    <div class="sp-pill">专注 · 护眼 · 高效记忆</div>
+  </div>
   <div id="app"></div>
   <div id="tour-overlay-root"></div>
+  <div id="install-overlay-root"></div>
   <div id="toast-root" aria-live="polite" aria-atomic="true"></div>
+  <script>
+    (function () {
+      var splashEl = document.getElementById('boot-splash');
+      var canvasEl = document.getElementById('boot-splash-canvas');
+      if (!splashEl) return;
+
+      var reduced = Boolean(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+      var dur = reduced ? 240 : 1100;
+      var dismissed = false;
+      var rafId = 0;
+      var listeners = [];
+
+      function notifyDone() {
+        var cbs = listeners.slice();
+        listeners = [];
+        for (var i = 0; i < cbs.length; i++) {
+          try { cbs[i](); } catch (_) {}
+        }
+      }
+
+      function dismiss() {
+        if (dismissed) return;
+        dismissed = true;
+        clearTimeout(autoTimer);
+        if (rafId) {
+          cancelAnimationFrame(rafId);
+          rafId = 0;
+        }
+        splashEl.classList.add('is-exiting');
+        setTimeout(function () {
+          if (splashEl.parentNode) splashEl.parentNode.removeChild(splashEl);
+          notifyDone();
+        }, reduced ? 130 : 370);
+      }
+
+      window.__bootSplash = {
+        isDismissed: function () { return dismissed; },
+        dismiss: dismiss,
+        onDone: function (cb) {
+          if (!splashEl.parentNode) {
+            cb();
+          } else {
+            listeners.push(cb);
+          }
+        },
+      };
+
+      var autoTimer = setTimeout(dismiss, dur);
+      splashEl.addEventListener('pointerdown', dismiss, { once: true });
+      splashEl.addEventListener('click', dismiss, { once: true });
+
+      if (!reduced && canvasEl && canvasEl.getContext) {
+        var ctx = canvasEl.getContext('2d');
+        if (ctx) {
+          var dpr = Math.min(window.devicePixelRatio || 1, 2);
+          var w = splashEl.clientWidth || window.innerWidth || 390;
+          var h = splashEl.clientHeight || window.innerHeight || 844;
+          canvasEl.width = w * dpr;
+          canvasEl.height = h * dpr;
+          ctx.scale(dpr, dpr);
+
+          var cs = getComputedStyle(document.documentElement);
+          var c1 = cs.getPropertyValue('--sp-brand').trim() || '#2F66D0';
+          var c2 = cs.getPropertyValue('--sp-brand-2').trim() || '#5D8EF2';
+          var c3 = cs.getPropertyValue('--sp-brand-3').trim() || '#B5CEFF';
+          var palette = [c1, c2, c3];
+          var cx = w / 2;
+          var cy = h / 2 - 42;
+          var emblemEl = splashEl.querySelector('.sp-emblem');
+          if (emblemEl && emblemEl.getBoundingClientRect) {
+            var rect = emblemEl.getBoundingClientRect();
+            if (rect.width > 0 && rect.height > 0) {
+              cx = rect.left + rect.width / 2;
+              cy = rect.top + rect.height / 2;
+            }
+          }
+          var particles = [];
+          for (var i = 0; i < 32; i++) {
+            particles.push({
+              angle: i * 2.39996,
+              startR: 130 + (i % 6) * 26,
+              targetR: 40 + ((i % 3) - 1) * 4,
+              spin: 1.4 + (i % 4) * 0.28,
+              size: 1.4 + (i % 3) * 0.55,
+              color: palette[i % palette.length],
+              trail: [],
+            });
+          }
+
+          var convergeEnd = dur * 0.54;
+          var start = performance.now();
+
+          function smoothStep(t) {
+            return t * t * (3 - 2 * t);
+          }
+
+          function tick(now) {
+            if (dismissed) return;
+            var elapsed = now - start;
+            ctx.clearRect(0, 0, w, h);
+
+            var rawT = Math.min(1, elapsed / convergeEnd);
+            var eased = smoothStep(rawT);
+            var fadeIn = Math.min(1, elapsed / (dur * 0.16));
+            var fadeOut = rawT > 0.65 ? Math.max(0, 1 - (rawT - 0.65) / 0.35) : 1;
+            var alpha = fadeIn * fadeOut;
+
+            if (alpha > 0.01) {
+              for (var j = 0; j < particles.length; j++) {
+                var p = particles[j];
+                var curR = p.startR + (p.targetR - p.startR) * eased;
+                var curA = p.angle + p.spin * eased;
+                var x = cx + Math.cos(curA) * curR;
+                var y = cy + Math.sin(curA) * curR;
+                p.trail.push({ x: x, y: y });
+                if (p.trail.length > 7) p.trail.shift();
+
+                if (p.trail.length > 1) {
+                  for (var k = 1; k < p.trail.length; k++) {
+                    var prev = p.trail[k - 1];
+                    var curr = p.trail[k];
+                    ctx.strokeStyle = p.color;
+                    ctx.globalAlpha = alpha * (k / p.trail.length) * 0.48;
+                    ctx.lineWidth = p.size * (k / p.trail.length);
+                    ctx.lineCap = 'round';
+                    ctx.beginPath();
+                    ctx.moveTo(prev.x, prev.y);
+                    ctx.lineTo(curr.x, curr.y);
+                    ctx.stroke();
+                  }
+                }
+                ctx.globalAlpha = alpha * 0.9;
+                ctx.fillStyle = p.color;
+                ctx.beginPath();
+                ctx.arc(x, y, p.size, 0, Math.PI * 2);
+                ctx.fill();
+              }
+            }
+            if (elapsed < dur + 160 && !dismissed) {
+              rafId = requestAnimationFrame(tick);
+            }
+          }
+          rafId = requestAnimationFrame(tick);
+        }
+      }
+    })();
+  </script>
 </body>
 </html>

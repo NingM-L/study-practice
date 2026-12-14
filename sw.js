@@ -1,0 +1,120 @@
+/* eslint-disable no-restricted-globals */
+const SHELL_CACHE = 'study-practice-shell-v1';
+const ASSETS_CACHE = 'study-practice-assets-v1';
+const DATA_CACHE = 'study-practice-data-v1';
+const ACTIVE_CACHES = new Set([SHELL_CACHE, ASSETS_CACHE, DATA_CACHE]);
+
+function getBasePath() {
+  try {
+    return new URL(self.registration.scope).pathname;
+  } catch {
+    return '/study-practice/';
+  }
+}
+
+function getShellUrl() {
+  return new URL('./index.html', self.registration.scope).href;
+}
+
+self.addEventListener('install', (event) => {
+  event.waitUntil(self.skipWaiting());
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches
+      .keys()
+      .then((keys) =>
+        Promise.all(
+          keys.map((key) => (ACTIVE_CACHES.has(key) ? Promise.resolve(false) : caches.delete(key))),
+        ),
+      )
+      .then(() => self.clients.claim()),
+  );
+});
+
+async function networkFirstShell(request) {
+  const shellUrl = getShellUrl();
+  try {
+    const response = await fetch(request, { cache: 'no-cache' });
+    if (response && response.ok && response.type === 'basic') {
+      const cache = await caches.open(SHELL_CACHE);
+      await cache.put(shellUrl, response.clone());
+    }
+    return response;
+  } catch {
+    const cached = (await caches.match(request)) || (await caches.match(shellUrl));
+    if (cached) return cached;
+    throw new Error('Offline and no cached shell available');
+  }
+}
+
+async function cacheFirstAsset(request) {
+  const cached = await caches.match(request);
+  if (cached) return cached;
+  const response = await fetch(request);
+  if (response && response.ok && response.type === 'basic') {
+    const cache = await caches.open(ASSETS_CACHE);
+    await cache.put(request, response.clone());
+  }
+  return response;
+}
+
+async function networkFirstData(request) {
+  try {
+    const response = await fetch(request);
+    if (response && response.ok && response.type === 'basic') {
+      const cache = await caches.open(DATA_CACHE);
+      await cache.put(request, response.clone());
+    }
+    return response;
+  } catch {
+    const exact = await caches.match(request);
+    if (exact) return exact;
+    const byPath = await caches.match(request, { ignoreSearch: true });
+    if (byPath) return byPath;
+    throw new Error('Offline and no cached data available');
+  }
+}
+
+self.addEventListener('fetch', (event) => {
+  const { request } = event;
+  if (request.method !== 'GET') return;
+
+  const url = new URL(request.url);
+  if (url.origin !== self.location.origin) return;
+
+  const basePath = getBasePath();
+  if (!url.pathname.startsWith(basePath)) return;
+
+  // version.json 必须始终走网络（不落地缓存），避免版本检测被旧缓存卡死
+  if (url.pathname.endsWith('/version.json')) {
+    event.respondWith(fetch(request, { cache: 'no-store' }));
+    return;
+  }
+
+  // 页面导航与 index.html 走 Network-First，配合前端版本自愈机制避免旧 HTML 卡死
+  if (
+    request.mode === 'navigate' ||
+    url.pathname === basePath ||
+    url.pathname.endsWith('/index.html')
+  ) {
+    event.respondWith(networkFirstShell(request));
+    return;
+  }
+
+  // 构建产物带内容哈希的静态资源（/assets/*）可安全 Cache-First 加速
+  if (url.pathname.startsWith(`${basePath}assets/`)) {
+    event.respondWith(cacheFirstAsset(request));
+    return;
+  }
+
+  // 题库 JSON 与图标/清单走 Network-First + 离线缓存兜底
+  if (
+    url.pathname.startsWith(`${basePath}data/`) ||
+    url.pathname.endsWith('/manifest.webmanifest') ||
+    url.pathname.endsWith('.png')
+  ) {
+    event.respondWith(networkFirstData(request));
+  }
+});
