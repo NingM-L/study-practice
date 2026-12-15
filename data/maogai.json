@@ -56,6 +56,28 @@
       "chapterId": "ch00",
       "type": "single",
       "stem": "运用马克思主义解决中国问题，最为根本的是（　）。",
+      "segments": [
+        {
+          "text": "运用",
+          "kind": "skeleton"
+        },
+        {
+          "text": "马克思主义",
+          "kind": "core"
+        },
+        {
+          "text": "解决",
+          "kind": "skeleton"
+        },
+        {
+          "text": "中国问题",
+          "kind": "core"
+        },
+        {
+          "text": "，最为根本的是（　）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -83,6 +105,28 @@
       "chapterId": "ch00",
       "type": "single",
       "stem": "1978年召开的党的十一届三中全会，实现了新中国成立以来党的历史上具有深远意义的伟大转折，开启了（　）。",
+      "segments": [
+        {
+          "text": "1978年召开的",
+          "kind": "filler"
+        },
+        {
+          "text": "党的十一届三中全会",
+          "kind": "core"
+        },
+        {
+          "text": "，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "实现了新中国成立以来党的历史上具有深远意义的伟大转折，",
+          "kind": "filler"
+        },
+        {
+          "text": "开启了（　）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -110,6 +154,20 @@
       "chapterId": "ch00",
       "type": "single",
       "stem": "只有实现中国化时代化才能救中国、发展中国，才能实现（　）。",
+      "segments": [
+        {
+          "text": "只有实现",
+          "kind": "skeleton"
+        },
+        {
+          "text": "中国化时代化",
+          "kind": "core"
+        },
+        {
+          "text": "才能救中国、发展中国，才能实现（　）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -137,6 +195,28 @@
       "chapterId": "ch00",
       "type": "single",
       "stem": "（　）是马克思主义中国化时代化的第一次历史性飞跃。",
+      "segments": [
+        {
+          "text": "（　）是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "马克思主义中国化时代化",
+          "kind": "core"
+        },
+        {
+          "text": "的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "第一次历史性飞跃",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -164,6 +244,20 @@
       "chapterId": "ch00",
       "type": "single",
       "stem": "马克思列宁主义揭示了（　），其基本原理是正确的，是具有强大生命力的。",
+      "segments": [
+        {
+          "text": "马克思列宁主义",
+          "kind": "core"
+        },
+        {
+          "text": "揭示了（　），",
+          "kind": "skeleton"
+        },
+        {
+          "text": "其基本原理是正确的，是具有强大生命力的。",
+          "kind": "filler"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -191,6 +285,32 @@
       "chapterId": "ch00",
       "type": "single",
       "stem": "1938年，（　）在党的六届六中全会上作了《论新阶段》的报告，强调：“没有抽象的马克思主义，只有具体的马克思主义……”",
+      "segments": [
+        {
+          "text": "1938年，（　）在",
+          "kind": "skeleton"
+        },
+        {
+          "text": "党的六届六中全会",
+          "kind": "core"
+        },
+        {
+          "text": "上作了",
+          "kind": "skeleton"
+        },
+        {
+          "text": "《论新阶段》",
+          "kind": "core"
+        },
+        {
+          "text": "的报告",
+          "kind": "skeleton"
+        },
+        {
+          "text": "，强调：“没有抽象的马克思主义，只有具体的马克思主义……”",
+          "kind": "filler"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -218,6 +338,24 @@
       "chapterId": "ch00",
       "type": "single",
       "stem": "历史和现实反复证明，（　）只有中国化时代化才能在中国大地上闪耀光芒。",
+      "segments": [
+        {
+          "text": "历史和现实反复证明，",
+          "kind": "filler"
+        },
+        {
+          "text": "（　）只有",
+          "kind": "skeleton"
+        },
+        {
+          "text": "中国化时代化",
+          "kind": "core"
+        },
+        {
+          "text": "才能在中国大地上闪耀光芒。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -245,6 +383,48 @@
       "chapterId": "ch00",
       "type": "multi",
       "stem": "运用中国人民喜闻乐见的民族语言来阐述马克思主义，使其植根于中华优秀传统文化的土壤之中，具（　）。",
+      "segments": [
+        {
+          "text": "运用",
+          "kind": "skeleton"
+        },
+        {
+          "text": "中国人民喜闻乐见的",
+          "kind": "filler"
+        },
+        {
+          "text": "民族语言",
+          "kind": "core"
+        },
+        {
+          "text": "来",
+          "kind": "filler"
+        },
+        {
+          "text": "阐述马克思主义，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "使其",
+          "kind": "filler"
+        },
+        {
+          "text": "植根于",
+          "kind": "skeleton"
+        },
+        {
+          "text": "中华优秀传统文化",
+          "kind": "core"
+        },
+        {
+          "text": "的土壤之中，",
+          "kind": "filler"
+        },
+        {
+          "text": "具（　）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -274,6 +454,20 @@
       "chapterId": "ch00",
       "type": "multi",
       "stem": "推进马克思主义中国化时代化，是（　）。",
+      "segments": [
+        {
+          "text": "推进",
+          "kind": "skeleton"
+        },
+        {
+          "text": "马克思主义中国化时代化",
+          "kind": "core"
+        },
+        {
+          "text": "，是（　）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -302,6 +496,20 @@
       "chapterId": "ch00",
       "type": "multi",
       "stem": "坚持和发展马克思主义，必须同（　）相结合、同（　）相结合。",
+      "segments": [
+        {
+          "text": "坚持和发展",
+          "kind": "skeleton"
+        },
+        {
+          "text": "马克思主义",
+          "kind": "core"
+        },
+        {
+          "text": "，必须同（　）相结合、同（　）相结合。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -330,6 +538,16 @@
       "chapterId": "ch00",
       "type": "multi",
       "stem": "马克思主义是我们认识世界、（　）、改造世界的强大思想武器。",
+      "segments": [
+        {
+          "text": "马克思主义",
+          "kind": "core"
+        },
+        {
+          "text": "是我们认识世界、（　）、改造世界的强大思想武器。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -358,6 +576,16 @@
       "chapterId": "ch00",
       "type": "multi",
       "stem": "中国特色社会主义理论体系包括（　）。",
+      "segments": [
+        {
+          "text": "中国特色社会主义理论体系",
+          "kind": "core"
+        },
+        {
+          "text": "包括（　）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -387,6 +615,28 @@
       "chapterId": "ch00",
       "type": "multi",
       "stem": "坚持和发展马克思主义，必须着眼解决新时代改革开放和社会主义现代化建设的实际问题，不断回答（　），形成与时俱进的理论成果，更好指导中国实践。",
+      "segments": [
+        {
+          "text": "坚持和发展马克思主义，必须着眼解决",
+          "kind": "skeleton"
+        },
+        {
+          "text": "新时代改革开放和社会主义现代化建设",
+          "kind": "core"
+        },
+        {
+          "text": "的实际问题，不断回答（　）",
+          "kind": "skeleton"
+        },
+        {
+          "text": "，形成与时俱进的理论成果，更好指导中国实践",
+          "kind": "filler"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -417,6 +667,20 @@
       "chapterId": "ch00",
       "type": "multi",
       "stem": "推进马克思主义中国化时代化是一个（　）的过程。",
+      "segments": [
+        {
+          "text": "推进",
+          "kind": "skeleton"
+        },
+        {
+          "text": "马克思主义中国化时代化",
+          "kind": "core"
+        },
+        {
+          "text": "是一个（　）的过程。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -446,6 +710,24 @@
       "chapterId": "ch00",
       "type": "judge",
       "stem": "毛泽东思想活的灵魂是解放思想、实事求是、与时俱进。",
+      "segments": [
+        {
+          "text": "毛泽东思想活的灵魂",
+          "kind": "core"
+        },
+        {
+          "text": "是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "解放思想、实事求是、与时俱进",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -465,6 +747,32 @@
       "chapterId": "ch00",
       "type": "judge",
       "stem": "中国共产党的历史，是一部不断推进马克思主义中国化时代化的历史，是一部不断推进理论创新、进行理论创造的历史。",
+      "segments": [
+        {
+          "text": "中国共产党的历史",
+          "kind": "core"
+        },
+        {
+          "text": "，是一部不断推进",
+          "kind": "skeleton"
+        },
+        {
+          "text": "马克思主义中国化时代化",
+          "kind": "core"
+        },
+        {
+          "text": "的历史",
+          "kind": "skeleton"
+        },
+        {
+          "text": "，是一部不断推进理论创新、进行理论创造的历史",
+          "kind": "filler"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -484,6 +792,24 @@
       "chapterId": "ch00",
       "type": "judge",
       "stem": "马克思主义中国化同时包含着马克思主义时代化的意蕴。",
+      "segments": [
+        {
+          "text": "马克思主义中国化",
+          "kind": "core"
+        },
+        {
+          "text": "同时包含着",
+          "kind": "skeleton"
+        },
+        {
+          "text": "马克思主义时代化",
+          "kind": "core"
+        },
+        {
+          "text": "的意蕴。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -503,6 +829,28 @@
       "chapterId": "ch00",
       "type": "judge",
       "stem": "马克思主义中国化时代化的内涵只包括立足中国国情，将马克思主义基本原理与中国具体实际相结合。",
+      "segments": [
+        {
+          "text": "马克思主义中国化时代化",
+          "kind": "core"
+        },
+        {
+          "text": "的内涵",
+          "kind": "skeleton"
+        },
+        {
+          "text": "只包括",
+          "kind": "trap"
+        },
+        {
+          "text": "立足中国国情，将",
+          "kind": "filler"
+        },
+        {
+          "text": "马克思主义基本原理与中国具体实际相结合。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -522,6 +870,24 @@
       "chapterId": "ch00",
       "type": "judge",
       "stem": "毛泽东思想形成于改革开放和社会主义现代化建设新时期。",
+      "segments": [
+        {
+          "text": "毛泽东思想",
+          "kind": "core"
+        },
+        {
+          "text": "形成于",
+          "kind": "skeleton"
+        },
+        {
+          "text": "改革开放和社会主义现代化建设新时期",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -541,6 +907,28 @@
       "chapterId": "ch01",
       "type": "single",
       "stem": "毛泽东对新民主主义革命理论的系统阐述，标志着毛泽东思想（ ）",
+      "segments": [
+        {
+          "text": "毛泽东对",
+          "kind": "skeleton"
+        },
+        {
+          "text": "新民主主义革命理论",
+          "kind": "core"
+        },
+        {
+          "text": "的系统阐述，标志着",
+          "kind": "skeleton"
+        },
+        {
+          "text": "毛泽东思想",
+          "kind": "core"
+        },
+        {
+          "text": "（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -568,6 +956,28 @@
       "chapterId": "ch01",
       "type": "single",
       "stem": "（ ）把毛泽东思想确立为党必须长期坚持的指导思想。",
+      "segments": [
+        {
+          "text": "（ ）把",
+          "kind": "skeleton"
+        },
+        {
+          "text": "毛泽东思想",
+          "kind": "core"
+        },
+        {
+          "text": "确立为党必须长期坚持的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "指导思想",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -595,6 +1005,36 @@
       "chapterId": "ch01",
       "type": "single",
       "stem": "（ ）是我们党一切行动的根本出发点和落脚点，是我们党区别于其他一切政党的根本标志。",
+      "segments": [
+        {
+          "text": "（ ）是我们党一切行动的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "根本出发点和落脚点",
+          "kind": "core"
+        },
+        {
+          "text": "，是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "我们党",
+          "kind": "filler"
+        },
+        {
+          "text": "区别于其他一切政党的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "根本标志",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -622,6 +1062,28 @@
       "chapterId": "ch01",
       "type": "single",
       "stem": "（ ）从组织上确立了党对军队的领导，是建设无产阶级领导的新型人民军队的重要开端。",
+      "segments": [
+        {
+          "text": "（ ）从组织上确立了",
+          "kind": "skeleton"
+        },
+        {
+          "text": "党对军队的领导",
+          "kind": "core"
+        },
+        {
+          "text": "，是建设",
+          "kind": "skeleton"
+        },
+        {
+          "text": "无产阶级领导的",
+          "kind": "filler"
+        },
+        {
+          "text": "新型人民军队的重要开端。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -649,6 +1111,16 @@
       "chapterId": "ch01",
       "type": "single",
       "stem": "毛泽东思想初步形成的标志是（ ）。",
+      "segments": [
+        {
+          "text": "毛泽东思想初步形成",
+          "kind": "core"
+        },
+        {
+          "text": "的标志是（ ）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -676,22 +1148,52 @@
       "chapterId": "ch01",
       "type": "single",
       "stem": "关于《反对本本主义》，错误的说法是（ ）",
+      "segments": [
+        {
+          "text": "关于",
+          "kind": "filler"
+        },
+        {
+          "text": "《反对本本主义》",
+          "kind": "core"
+        },
+        {
+          "text": "，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "错误的",
+          "kind": "trap"
+        },
+        {
+          "text": "说法是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
-          "text": "《反对本本主义》写于土地革命战争时期"
+          "text": "《反对本本主义》写于土地革命战争时期",
+          "prefix": "《反对本本主义》",
+          "diff": "写于土地革命战争时期"
         },
         {
           "key": "B",
-          "text": "《反对本本主义》是毛泽东同志的重要著作"
+          "text": "《反对本本主义》是毛泽东同志的重要著作",
+          "prefix": "《反对本本主义》",
+          "diff": "是毛泽东同志的重要著作"
         },
         {
           "key": "C",
-          "text": "《反对本本主义》系统阐述了新民主主义革命理论"
+          "text": "《反对本本主义》系统阐述了新民主主义革命理论",
+          "prefix": "《反对本本主义》",
+          "diff": "系统阐述了新民主主义革命理论"
         },
         {
           "key": "D",
-          "text": "《反对本本主义》鲜明地反对教条主义"
+          "text": "《反对本本主义》鲜明地反对教条主义",
+          "prefix": "《反对本本主义》",
+          "diff": "鲜明地反对教条主义"
         }
       ],
       "answer": [
@@ -703,6 +1205,28 @@
       "chapterId": "ch01",
       "type": "single",
       "stem": "坚持群众路线，就要保持（ ）的血肉联系。",
+      "segments": [
+        {
+          "text": "坚持",
+          "kind": "skeleton"
+        },
+        {
+          "text": "群众路线",
+          "kind": "core"
+        },
+        {
+          "text": "，就要保持（ ）的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "血肉联系",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -730,6 +1254,20 @@
       "chapterId": "ch01",
       "type": "single",
       "stem": "（ ）是我们党的生命线和根本工作路线。",
+      "segments": [
+        {
+          "text": "（ ）是我们党的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "生命线和根本工作路线",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -757,6 +1295,20 @@
       "chapterId": "ch01",
       "type": "single",
       "stem": "对毛泽东的历史功过做出正确评价的文献是（ ）",
+      "segments": [
+        {
+          "text": "对",
+          "kind": "skeleton"
+        },
+        {
+          "text": "毛泽东的历史功过",
+          "kind": "core"
+        },
+        {
+          "text": "做出正确评价的文献是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -784,6 +1336,24 @@
       "chapterId": "ch01",
       "type": "single",
       "stem": "马克思主义中国化时代化的第一个重大理论成果是（ ）",
+      "segments": [
+        {
+          "text": "马克思主义中国化时代化",
+          "kind": "core"
+        },
+        {
+          "text": "的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "第一个重大理论成果",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -811,22 +1381,44 @@
       "chapterId": "ch01",
       "type": "single",
       "stem": "下列说法正确的是（ ）",
+      "segments": [
+        {
+          "text": "下列说法",
+          "kind": "skeleton"
+        },
+        {
+          "text": "正确的",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
-          "text": "毛泽东思想只是关于中国革命的理论"
+          "text": "毛泽东思想只是关于中国革命的理论",
+          "prefix": "毛泽东思想",
+          "diff": "只是关于中国革命的理论"
         },
         {
           "key": "B",
-          "text": "毛泽东思想已经过时了"
+          "text": "毛泽东思想已经过时了",
+          "prefix": "毛泽东思想",
+          "diff": "已经过时了"
         },
         {
           "key": "C",
-          "text": "毛泽东思想是马克思主义中国化时代化的第一个重大理论成果"
+          "text": "毛泽东思想是马克思主义中国化时代化的第一个重大理论成果",
+          "prefix": "毛泽东思想",
+          "diff": "是马克思主义中国化时代化的第一个重大理论成果"
         },
         {
           "key": "D",
-          "text": "毛泽东思想是毛泽东的个人思想"
+          "text": "毛泽东思想是毛泽东的个人思想",
+          "prefix": "毛泽东思想",
+          "diff": "是毛泽东的个人思想"
         }
       ],
       "answer": [
@@ -838,6 +1430,20 @@
       "chapterId": "ch01",
       "type": "single",
       "stem": "（ ）是我们党的根本思想方法。",
+      "segments": [
+        {
+          "text": "（ ）是我们党的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "根本思想方法",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -865,6 +1471,20 @@
       "chapterId": "ch01",
       "type": "single",
       "stem": "（ ）标志着以毛泽东同志核心的党的第一代中央领导集体开始形成。",
+      "segments": [
+        {
+          "text": "（ ）标志着以毛泽东同志核心的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "党的第一代中央领导集体",
+          "kind": "core"
+        },
+        {
+          "text": "开始形成。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -892,6 +1512,24 @@
       "chapterId": "ch01",
       "type": "single",
       "stem": "我党历史上第一个明确提出“马克思主义中国化”科学命题的是（ ）",
+      "segments": [
+        {
+          "text": "我党历史上",
+          "kind": "filler"
+        },
+        {
+          "text": "第一个明确提出",
+          "kind": "skeleton"
+        },
+        {
+          "text": "“马克思主义中国化”",
+          "kind": "core"
+        },
+        {
+          "text": "科学命题的是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -919,6 +1557,16 @@
       "chapterId": "ch01",
       "type": "multi",
       "stem": "毛泽东思想的科学内涵包括（ ）",
+      "segments": [
+        {
+          "text": "毛泽东思想",
+          "kind": "core"
+        },
+        {
+          "text": "的科学内涵包括（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -948,6 +1596,16 @@
       "chapterId": "ch01",
       "type": "multi",
       "stem": "毛泽东思想的主要内容有（ ）",
+      "segments": [
+        {
+          "text": "毛泽东思想",
+          "kind": "core"
+        },
+        {
+          "text": "的主要内容有（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -977,6 +1635,20 @@
       "chapterId": "ch01",
       "type": "multi",
       "stem": "毛泽东同志在社会主义建设时期的主要理论著作有（ ）",
+      "segments": [
+        {
+          "text": "毛泽东同志在",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义建设时期",
+          "kind": "core"
+        },
+        {
+          "text": "的主要理论著作有（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1005,6 +1677,20 @@
       "chapterId": "ch01",
       "type": "multi",
       "stem": "毛泽东在土地革命战争时期的著作有（ ）",
+      "segments": [
+        {
+          "text": "毛泽东在",
+          "kind": "skeleton"
+        },
+        {
+          "text": "土地革命战争时期",
+          "kind": "core"
+        },
+        {
+          "text": "的著作有（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1035,6 +1721,16 @@
       "chapterId": "ch01",
       "type": "multi",
       "stem": "独立自主，就是要（ ）",
+      "segments": [
+        {
+          "text": "独立自主",
+          "kind": "core"
+        },
+        {
+          "text": "，就是要（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1065,6 +1761,20 @@
       "chapterId": "ch01",
       "type": "multi",
       "stem": "坚持群众路线，就要（ ）",
+      "segments": [
+        {
+          "text": "坚持",
+          "kind": "skeleton"
+        },
+        {
+          "text": "群众路线",
+          "kind": "core"
+        },
+        {
+          "text": "，就要（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1095,6 +1805,16 @@
       "chapterId": "ch01",
       "type": "judge",
       "stem": "毛泽东晚年犯的错误是一个伟大的革命家、一个伟大的马克思主义者所犯的错误。",
+      "segments": [
+        {
+          "text": "毛泽东晚年犯的错误",
+          "kind": "core"
+        },
+        {
+          "text": "是一个伟大的革命家、一个伟大的马克思主义者所犯的错误。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -1114,6 +1834,32 @@
       "chapterId": "ch01",
       "type": "judge",
       "stem": "中国革命战争中，战略上要藐视敌人，战术上要重视敌人。",
+      "segments": [
+        {
+          "text": "中国革命战争中，",
+          "kind": "filler"
+        },
+        {
+          "text": "战略上要",
+          "kind": "skeleton"
+        },
+        {
+          "text": "藐视敌人",
+          "kind": "core"
+        },
+        {
+          "text": "，战术上要",
+          "kind": "skeleton"
+        },
+        {
+          "text": "重视敌人",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -1133,6 +1879,40 @@
       "chapterId": "ch01",
       "type": "judge",
       "stem": "在无产阶级人数很少而战斗力很强、农民和其他小资产阶级占人口大多数的国家，建设一个具有广泛群众性的、马克思主义的无产阶级政党，是极其艰巨的任务，毛泽东建党学说成功地解决了这个问题。",
+      "segments": [
+        {
+          "text": "在无产阶级人数很少而战斗力很强、农民和其他小资产阶级占人口大多数的国家，",
+          "kind": "filler"
+        },
+        {
+          "text": "建设一个",
+          "kind": "skeleton"
+        },
+        {
+          "text": "具有广泛群众性的、",
+          "kind": "filler"
+        },
+        {
+          "text": "马克思主义的无产阶级政党",
+          "kind": "skeleton"
+        },
+        {
+          "text": "，是极其艰巨的任务",
+          "kind": "filler"
+        },
+        {
+          "text": "，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "毛泽东建党学说",
+          "kind": "core"
+        },
+        {
+          "text": "成功地解决了这个问题。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -1152,6 +1932,28 @@
       "chapterId": "ch01",
       "type": "judge",
       "stem": "毛泽东思想只是成功解决了中国革命的问题，但是在中国社会主义建设上没有理论贡献。",
+      "segments": [
+        {
+          "text": "毛泽东思想",
+          "kind": "core"
+        },
+        {
+          "text": "只是",
+          "kind": "trap"
+        },
+        {
+          "text": "成功解决了中国革命的问题，但是在中国社会主义建设上",
+          "kind": "skeleton"
+        },
+        {
+          "text": "没有",
+          "kind": "trap"
+        },
+        {
+          "text": "理论贡献。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -1171,6 +1973,24 @@
       "chapterId": "ch01",
       "type": "judge",
       "stem": "19世纪末20世纪初，世界进入帝国主义和无产阶级革命时代，战争与革命成为时代主题。",
+      "segments": [
+        {
+          "text": "19世纪末20世纪初",
+          "kind": "core"
+        },
+        {
+          "text": "，世界进入帝国主义和无产阶级革命时代，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "战争与革命",
+          "kind": "core"
+        },
+        {
+          "text": "成为时代主题。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -1190,6 +2010,24 @@
       "chapterId": "ch01",
       "type": "judge",
       "stem": "毛泽东思想是被实践证明了的关于中国革命和建设的正确的理论原则和经验总结。",
+      "segments": [
+        {
+          "text": "毛泽东思想",
+          "kind": "core"
+        },
+        {
+          "text": "是被实践证明了的关于",
+          "kind": "skeleton"
+        },
+        {
+          "text": "中国革命和建设",
+          "kind": "core"
+        },
+        {
+          "text": "的正确的理论原则和经验总结。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -1209,6 +2047,24 @@
       "chapterId": "ch02",
       "type": "single",
       "stem": "新民主主义革命和旧民主主义革命相同的是（ ）",
+      "segments": [
+        {
+          "text": "新民主主义革命",
+          "kind": "core"
+        },
+        {
+          "text": "和",
+          "kind": "skeleton"
+        },
+        {
+          "text": "旧民主主义革命",
+          "kind": "core"
+        },
+        {
+          "text": "相同的是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1236,6 +2092,20 @@
       "chapterId": "ch02",
       "type": "single",
       "stem": "完整地总结和概括新民主主义革命是“无产阶级领导的，人民大众的，反对帝国主义、封建主义和官僚资本主义的革命”，是下列哪个篇章（ ）",
+      "segments": [
+        {
+          "text": "完整地总结和概括",
+          "kind": "filler"
+        },
+        {
+          "text": "新民主主义革命",
+          "kind": "core"
+        },
+        {
+          "text": "是“无产阶级领导的，人民大众的，反对帝国主义、封建主义和官僚资本主义的革命”，是下列哪个篇章（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1263,6 +2133,32 @@
       "chapterId": "ch02",
       "type": "single",
       "stem": "下列与新民主主义革命理论产生形成的背景及时代特征不符的是（ ）",
+      "segments": [
+        {
+          "text": "下列",
+          "kind": "filler"
+        },
+        {
+          "text": "与",
+          "kind": "skeleton"
+        },
+        {
+          "text": "新民主主义革命理论",
+          "kind": "core"
+        },
+        {
+          "text": "产生形成的背景及时代特征",
+          "kind": "skeleton"
+        },
+        {
+          "text": "不符",
+          "kind": "trap"
+        },
+        {
+          "text": "的是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1290,6 +2186,24 @@
       "chapterId": "ch02",
       "type": "single",
       "stem": "毛泽东总结了中国革命两次胜利和两次失败的经验教训，揭示了中国革命发展的客观规律，提出三大法宝是在（ ）一文中。",
+      "segments": [
+        {
+          "text": "毛泽东总结了中国革命两次胜利和两次失败的经验教训，揭示了中国革命发展的客观规律，",
+          "kind": "filler"
+        },
+        {
+          "text": "提出",
+          "kind": "skeleton"
+        },
+        {
+          "text": "三大法宝",
+          "kind": "core"
+        },
+        {
+          "text": "是在（ ）一文中。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1317,6 +2231,28 @@
       "chapterId": "ch02",
       "type": "single",
       "stem": "党在新民主主义革命时期领导的统一战线主要包含两个联盟，其中基本的联盟是（ ）",
+      "segments": [
+        {
+          "text": "党在新民主主义革命时期领导的",
+          "kind": "filler"
+        },
+        {
+          "text": "统一战线",
+          "kind": "core"
+        },
+        {
+          "text": "主要包含两个联盟，其中",
+          "kind": "skeleton"
+        },
+        {
+          "text": "基本的联盟",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1344,6 +2280,28 @@
       "chapterId": "ch02",
       "type": "single",
       "stem": "（ ）成为革命的对象，并非因为它是资本主义，而是因为这种资本主义具有封建性、买办性和垄断性。",
+      "segments": [
+        {
+          "text": "（ ）成为革命的对象，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "并非因为",
+          "kind": "trap"
+        },
+        {
+          "text": "它是资本主义，而是因为这种资本主义具有",
+          "kind": "skeleton"
+        },
+        {
+          "text": "封建性、买办性和垄断性",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1371,6 +2329,20 @@
       "chapterId": "ch02",
       "type": "single",
       "stem": "建立最广泛的统一战线首先是由于（ ）",
+      "segments": [
+        {
+          "text": "建立最广泛的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "统一战线",
+          "kind": "core"
+        },
+        {
+          "text": "首先是由于（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1398,6 +2370,24 @@
       "chapterId": "ch02",
       "type": "single",
       "stem": "由于大革命的失败及井冈山的革命斗争经验，共产党人提出了著名论断（ ）",
+      "segments": [
+        {
+          "text": "由于大革命的失败及井冈山的革命斗争经验，",
+          "kind": "filler"
+        },
+        {
+          "text": "共产党人提出了",
+          "kind": "skeleton"
+        },
+        {
+          "text": "著名论断",
+          "kind": "core"
+        },
+        {
+          "text": "（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1425,6 +2415,16 @@
       "chapterId": "ch02",
       "type": "single",
       "stem": "“农村包围城市、武装夺取政权的道路”是（ ）",
+      "segments": [
+        {
+          "text": "“农村包围城市、武装夺取政权的道路”",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1452,6 +2452,32 @@
       "chapterId": "ch02",
       "type": "single",
       "stem": "在不同历史阶段，随着社会主要矛盾的变化，中国革命的主要对象有所不同。在解放战争时期，革命的主要对象是（ ）",
+      "segments": [
+        {
+          "text": "在不同历史阶段，随着社会主要矛盾的变化，中国革命的主要对象有所不同。",
+          "kind": "filler"
+        },
+        {
+          "text": "在",
+          "kind": "skeleton"
+        },
+        {
+          "text": "解放战争时期",
+          "kind": "core"
+        },
+        {
+          "text": "，革命的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "主要对象",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1479,6 +2505,24 @@
       "chapterId": "ch02",
       "type": "single",
       "stem": "中国革命的中心问题和新民主主义革命理论的核心问题是（ ）",
+      "segments": [
+        {
+          "text": "中国革命的中心问题",
+          "kind": "core"
+        },
+        {
+          "text": "和",
+          "kind": "skeleton"
+        },
+        {
+          "text": "新民主主义革命理论的核心问题",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1506,6 +2550,28 @@
       "chapterId": "ch02",
       "type": "single",
       "stem": "毛泽东指出，“在中国，离开了（ ），就没有无产阶级的地位，就没有了革命的胜利。”他明确指出了中国革命的主要斗争形式。",
+      "segments": [
+        {
+          "text": "毛泽东指出，",
+          "kind": "filler"
+        },
+        {
+          "text": "“在中国，离开了（ ），就没有无产阶级的地位，就没有了革命的胜利。”",
+          "kind": "skeleton"
+        },
+        {
+          "text": "他明确指出了",
+          "kind": "filler"
+        },
+        {
+          "text": "中国革命的主要斗争形式",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1533,6 +2599,28 @@
       "chapterId": "ch02",
       "type": "single",
       "stem": "保护民族工商业，是新民主主义经济纲领中极具特色的一项内容，这是由（ ）决定的。",
+      "segments": [
+        {
+          "text": "保护",
+          "kind": "skeleton"
+        },
+        {
+          "text": "民族工商业",
+          "kind": "core"
+        },
+        {
+          "text": "，是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "新民主主义经济纲领中极具特色的一项内容，这",
+          "kind": "filler"
+        },
+        {
+          "text": "是由（ ）决定的。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1560,6 +2648,20 @@
       "chapterId": "ch02",
       "type": "single",
       "stem": "在中国共产党的领导下，中国革命实现了土地革命、武装斗争、农村革命根据地建设三者的有机结合的武装割据，其中，中国革命的战略依托是（ ）",
+      "segments": [
+        {
+          "text": "在中国共产党的领导下，中国革命实现了土地革命、武装斗争、农村革命根据地建设三者的有机结合的武装割据，其中，",
+          "kind": "filler"
+        },
+        {
+          "text": "中国革命的战略依托",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1587,6 +2689,24 @@
       "chapterId": "ch02",
       "type": "multi",
       "stem": "毛泽东认为，正确地理解了以下哪些问题，就等于正确地领导了全部中国革命（ ）",
+      "segments": [
+        {
+          "text": "毛泽东认为，",
+          "kind": "filler"
+        },
+        {
+          "text": "正确地理解了以下哪些问题，就等于正确地领导了",
+          "kind": "skeleton"
+        },
+        {
+          "text": "全部中国革命",
+          "kind": "core"
+        },
+        {
+          "text": "（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1616,6 +2736,24 @@
       "chapterId": "ch02",
       "type": "multi",
       "stem": "新民主主义革命的武装斗争经验总结，建设人民军队必须（ ）",
+      "segments": [
+        {
+          "text": "新民主主义革命的武装斗争经验总结，",
+          "kind": "filler"
+        },
+        {
+          "text": "建设",
+          "kind": "skeleton"
+        },
+        {
+          "text": "人民军队",
+          "kind": "core"
+        },
+        {
+          "text": "必须（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1646,6 +2784,24 @@
       "chapterId": "ch02",
       "type": "multi",
       "stem": "下列属于阐述农村包围城市的革命道路理论的著作有（ ）",
+      "segments": [
+        {
+          "text": "下列属于",
+          "kind": "filler"
+        },
+        {
+          "text": "阐述",
+          "kind": "skeleton"
+        },
+        {
+          "text": "农村包围城市的革命道路理论",
+          "kind": "core"
+        },
+        {
+          "text": "的著作有（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1674,6 +2830,24 @@
       "chapterId": "ch02",
       "type": "multi",
       "stem": "一定的文化是一定社会的政治和经济在观念形态上的反映。新民主主义文化是与新民主主义政治和经济相适应的文化，它具有以下特征（ ）",
+      "segments": [
+        {
+          "text": "一定的文化是一定社会的政治和经济在观念形态上的反映。",
+          "kind": "filler"
+        },
+        {
+          "text": "新民主主义文化",
+          "kind": "core"
+        },
+        {
+          "text": "是与新民主主义政治和经济相适应的文化，它",
+          "kind": "filler"
+        },
+        {
+          "text": "具有以下特征（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1703,6 +2877,32 @@
       "chapterId": "ch02",
       "type": "judge",
       "stem": "新民主主义经济纲领的实施，使农民分到了土地，成为土地的所有者，形成了个体土地所有制。",
+      "segments": [
+        {
+          "text": "新民主主义经济纲领",
+          "kind": "core"
+        },
+        {
+          "text": "的实施，使农民分到了土地，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "成为土地的所有者，",
+          "kind": "filler"
+        },
+        {
+          "text": "形成了",
+          "kind": "skeleton"
+        },
+        {
+          "text": "个体土地所有制",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -1722,6 +2922,40 @@
       "chapterId": "ch02",
       "type": "judge",
       "stem": "新民主主义革命和旧民主主义革命都属于资产阶级民主革命，其性质与社会主义革命不同。",
+      "segments": [
+        {
+          "text": "新民主主义革命",
+          "kind": "core"
+        },
+        {
+          "text": "和",
+          "kind": "skeleton"
+        },
+        {
+          "text": "旧民主主义革命",
+          "kind": "core"
+        },
+        {
+          "text": "都属于",
+          "kind": "skeleton"
+        },
+        {
+          "text": "资产阶级民主革命",
+          "kind": "core"
+        },
+        {
+          "text": "，其性质与社会主义革命",
+          "kind": "skeleton"
+        },
+        {
+          "text": "不同",
+          "kind": "trap"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -1741,6 +2975,40 @@
       "chapterId": "ch02",
       "type": "judge",
       "stem": "在新民主主义革命时期，我党实施了没收官僚资本主义归新民主主义国家所有的经济纲领，这一革命措施，既具有新民主义革命的性质，也有社会主义革命性质。",
+      "segments": [
+        {
+          "text": "在新民主主义革命时期，",
+          "kind": "filler"
+        },
+        {
+          "text": "我党实施了",
+          "kind": "skeleton"
+        },
+        {
+          "text": "没收官僚资本主义",
+          "kind": "core"
+        },
+        {
+          "text": "归新民主主义国家所有的经济纲领，这一革命措施，既具有",
+          "kind": "skeleton"
+        },
+        {
+          "text": "新民主义革命",
+          "kind": "core"
+        },
+        {
+          "text": "的性质，也有",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义革命",
+          "kind": "core"
+        },
+        {
+          "text": "性质。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -1760,6 +3028,32 @@
       "chapterId": "ch02",
       "type": "judge",
       "stem": "世界上的资产阶级革命往往由本国的资产阶级领导取得胜利的，中国的资产阶级民主革命也是由本国的资产阶级及其政党领导完成。",
+      "segments": [
+        {
+          "text": "世界上的资产阶级革命往往由本国的资产阶级领导取得胜利的，",
+          "kind": "filler"
+        },
+        {
+          "text": "中国的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "资产阶级民主革命",
+          "kind": "core"
+        },
+        {
+          "text": "也是由本国的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "资产阶级及其政党",
+          "kind": "core"
+        },
+        {
+          "text": "领导完成。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -1779,6 +3073,24 @@
       "chapterId": "ch02",
       "type": "judge",
       "stem": "在建立革命统一战线的过程中，中国共产党提出，要坚持发展进步势力、争取中间势力、孤立顽固势力的策略方针。",
+      "segments": [
+        {
+          "text": "在建立革命统一战线的过程中，中国共产党提出，",
+          "kind": "filler"
+        },
+        {
+          "text": "要坚持",
+          "kind": "skeleton"
+        },
+        {
+          "text": "发展进步势力、争取中间势力、孤立顽固势力",
+          "kind": "core"
+        },
+        {
+          "text": "的策略方针。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -1798,6 +3110,20 @@
       "chapterId": "ch03",
       "type": "single",
       "stem": "下列说法正确的是（ ）",
+      "segments": [
+        {
+          "text": "下列说法",
+          "kind": "skeleton"
+        },
+        {
+          "text": "正确的",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1825,6 +3151,20 @@
       "chapterId": "ch03",
       "type": "single",
       "stem": "我国对个体手工业进行社会主义改造的主要方式是（ ）",
+      "segments": [
+        {
+          "text": "我国对",
+          "kind": "skeleton"
+        },
+        {
+          "text": "个体手工业",
+          "kind": "core"
+        },
+        {
+          "text": "进行社会主义改造的主要方式是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1852,6 +3192,28 @@
       "chapterId": "ch03",
       "type": "single",
       "stem": "从中华人民共和国成立到社会主义改造基本完成，是我国从新民主主义到社会主义的过渡时期，这一时期，个体经济向社会主义集体经济过渡的形式是（ ）",
+      "segments": [
+        {
+          "text": "从中华人民共和国成立到社会主义改造基本完成，是我国从新民主主义到社会主义的过渡时期，这一时期，",
+          "kind": "filler"
+        },
+        {
+          "text": "个体经济",
+          "kind": "core"
+        },
+        {
+          "text": "向",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义集体经济",
+          "kind": "core"
+        },
+        {
+          "text": "过渡的形式是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1879,6 +3241,20 @@
       "chapterId": "ch03",
       "type": "single",
       "stem": "我国对资本主义工商业的社会主义改造采取了（ ）的过渡形式。",
+      "segments": [
+        {
+          "text": "我国对",
+          "kind": "skeleton"
+        },
+        {
+          "text": "资本主义工商业",
+          "kind": "core"
+        },
+        {
+          "text": "的社会主义改造采取了（ ）的过渡形式。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1906,22 +3282,52 @@
       "chapterId": "ch03",
       "type": "single",
       "stem": "提出把我国由农业国变为工业国,由新民主主义变为社会主义的会议是（ ）",
+      "segments": [
+        {
+          "text": "提出把我国由农业国变为工业国,由",
+          "kind": "skeleton"
+        },
+        {
+          "text": "新民主主义",
+          "kind": "core"
+        },
+        {
+          "text": "变为",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义",
+          "kind": "core"
+        },
+        {
+          "text": "的会议是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
-          "text": "中国共产党七届二中全会"
+          "text": "中国共产党七届二中全会",
+          "prefix": "中国共产党",
+          "diff": "七届二中全会"
         },
         {
           "key": "B",
-          "text": "中国共产党七届三中全会"
+          "text": "中国共产党七届三中全会",
+          "prefix": "中国共产党",
+          "diff": "七届三中全会"
         },
         {
           "key": "C",
-          "text": "中国共产党七大"
+          "text": "中国共产党七大",
+          "prefix": "中国共产党",
+          "diff": "七大"
         },
         {
           "key": "D",
-          "text": "中国共产党八大"
+          "text": "中国共产党八大",
+          "prefix": "中国共产党",
+          "diff": "八大"
         }
       ],
       "answer": [
@@ -1933,6 +3339,20 @@
       "chapterId": "ch03",
       "type": "single",
       "stem": "新中国成立时，社会主义性质的国营经济建立的主要途径是（ ）",
+      "segments": [
+        {
+          "text": "新中国成立时，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义性质的国营经济",
+          "kind": "core"
+        },
+        {
+          "text": "建立的主要途径是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -1960,22 +3380,56 @@
       "chapterId": "ch03",
       "type": "single",
       "stem": "关于我国社会主义改造，下列说法错误的是（ ）",
+      "segments": [
+        {
+          "text": "关于",
+          "kind": "filler"
+        },
+        {
+          "text": "我国社会主义改造",
+          "kind": "core"
+        },
+        {
+          "text": "，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "下列说法",
+          "kind": "filler"
+        },
+        {
+          "text": "错误的",
+          "kind": "trap"
+        },
+        {
+          "text": "是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
-          "text": "我国社会主义改造是成功的，其历史成就不能否定"
+          "text": "我国社会主义改造是成功的，其历史成就不能否定",
+          "prefix": "我国社会主义改造",
+          "diff": "是成功的，其历史成就不能否定"
         },
         {
           "key": "B",
-          "text": "我国社会主义改造从根本上消灭了剥削制度"
+          "text": "我国社会主义改造从根本上消灭了剥削制度",
+          "prefix": "我国社会主义改造",
+          "diff": "从根本上消灭了剥削制度"
         },
         {
           "key": "C",
-          "text": "我国社会主义改造的完成，人民真正成了国家和社会的主人"
+          "text": "我国社会主义改造的完成，人民真正成了国家和社会的主人",
+          "prefix": "我国社会主义改造的完成，",
+          "diff": "人民真正成了国家和社会的主人"
         },
         {
           "key": "D",
-          "text": "我国社会主义改造的完成，标志中国基本实现了工业化"
+          "text": "我国社会主义改造的完成，标志中国基本实现了工业化",
+          "prefix": "我国社会主义改造的完成，",
+          "diff": "标志中国基本实现了工业化"
         }
       ],
       "answer": [
@@ -1987,6 +3441,16 @@
       "chapterId": "ch03",
       "type": "single",
       "stem": "新民主主义向社会主义转变完成的标志是（ ）",
+      "segments": [
+        {
+          "text": "新民主主义向社会主义转变",
+          "kind": "core"
+        },
+        {
+          "text": "完成的标志是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2014,6 +3478,44 @@
       "chapterId": "ch03",
       "type": "single",
       "stem": "中国共产党之所以在新民主主义革命时期对民族资本主义实行保护政策，在社会主义改造时期对民族资本主义实行和平赎买政策，下列说法错误的是（ ）",
+      "segments": [
+        {
+          "text": "中国共产党之所以在",
+          "kind": "filler"
+        },
+        {
+          "text": "新民主主义革命时期对民族资本主义实行",
+          "kind": "skeleton"
+        },
+        {
+          "text": "保护政策",
+          "kind": "core"
+        },
+        {
+          "text": "，在社会主义改造时期对民族资本主义实行",
+          "kind": "skeleton"
+        },
+        {
+          "text": "和平赎买政策",
+          "kind": "core"
+        },
+        {
+          "text": "，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "下列说法",
+          "kind": "filler"
+        },
+        {
+          "text": "错误的",
+          "kind": "trap"
+        },
+        {
+          "text": "是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2041,6 +3543,24 @@
       "chapterId": "ch03",
       "type": "single",
       "stem": "关于社会主义过渡时期总路线错误的说法是（ ）",
+      "segments": [
+        {
+          "text": "关于",
+          "kind": "filler"
+        },
+        {
+          "text": "社会主义过渡时期总路线",
+          "kind": "core"
+        },
+        {
+          "text": "错误的",
+          "kind": "trap"
+        },
+        {
+          "text": "说法是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2068,6 +3588,24 @@
       "chapterId": "ch03",
       "type": "multi",
       "stem": "从中华人民共和国成立到社会主义改造基本完成，是我国从新民主主义到社会主义的过渡时期。这一时期中国社会的阶级构成主要包括（ ）",
+      "segments": [
+        {
+          "text": "从中华人民共和国成立到社会主义改造基本完成，是我国从新民主主义到社会主义的过渡时期。这一时期",
+          "kind": "filler"
+        },
+        {
+          "text": "中国社会的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "阶级构成",
+          "kind": "core"
+        },
+        {
+          "text": "主要包括（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2098,6 +3636,24 @@
       "chapterId": "ch03",
       "type": "multi",
       "stem": "1953年10月毛泽东说：“我们不搞资本主义，这是定了的”。因为（ ）",
+      "segments": [
+        {
+          "text": "1953年10月毛泽东说：",
+          "kind": "filler"
+        },
+        {
+          "text": "“我们",
+          "kind": "skeleton"
+        },
+        {
+          "text": "不",
+          "kind": "trap"
+        },
+        {
+          "text": "搞资本主义，这是定了的”。因为（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2128,6 +3684,16 @@
       "chapterId": "ch03",
       "type": "multi",
       "stem": "中国新民主主义社会的主要特点包括（ ）",
+      "segments": [
+        {
+          "text": "中国新民主主义社会",
+          "kind": "core"
+        },
+        {
+          "text": "的主要特点包括（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2157,6 +3723,24 @@
       "chapterId": "ch03",
       "type": "multi",
       "stem": "在进行社会主义改造的历史进程中,中国共产党积累的丰富经验是（ ）",
+      "segments": [
+        {
+          "text": "在进行社会主义改造的历史进程中,",
+          "kind": "filler"
+        },
+        {
+          "text": "中国共产党积累的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "丰富经验",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2186,6 +3770,16 @@
       "chapterId": "ch03",
       "type": "multi",
       "stem": "社会主义基本制度的确立（ ）。",
+      "segments": [
+        {
+          "text": "社会主义基本制度的确立",
+          "kind": "core"
+        },
+        {
+          "text": "（ ）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2216,6 +3810,16 @@
       "chapterId": "ch03",
       "type": "multi",
       "stem": "过渡时期总路线的“两翼”包括（ ）",
+      "segments": [
+        {
+          "text": "过渡时期总路线的“两翼”",
+          "kind": "core"
+        },
+        {
+          "text": "包括（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2245,6 +3849,24 @@
       "chapterId": "ch03",
       "type": "judge",
       "stem": "20世纪50年代，中国特色社会主义的制度建立起来了。",
+      "segments": [
+        {
+          "text": "20世纪50年代",
+          "kind": "core"
+        },
+        {
+          "text": "，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "中国特色社会主义的制度",
+          "kind": "core"
+        },
+        {
+          "text": "建立起来了。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -2264,6 +3886,24 @@
       "chapterId": "ch03",
       "type": "judge",
       "stem": "20世纪50年代，我国建立了公有制为主体、多种所有制共同发展的基本经济制度。",
+      "segments": [
+        {
+          "text": "20世纪50年代",
+          "kind": "core"
+        },
+        {
+          "text": "，我国建立了",
+          "kind": "skeleton"
+        },
+        {
+          "text": "公有制为主体、多种所有制共同发展",
+          "kind": "core"
+        },
+        {
+          "text": "的基本经济制度。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -2283,6 +3923,24 @@
       "chapterId": "ch03",
       "type": "judge",
       "stem": "新民主主义社会属于社会主义体系，它是逐步过渡到社会主义的过渡性社会。",
+      "segments": [
+        {
+          "text": "新民主主义社会",
+          "kind": "core"
+        },
+        {
+          "text": "属于",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义体系",
+          "kind": "core"
+        },
+        {
+          "text": "，它是逐步过渡到社会主义的过渡性社会。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -2302,6 +3960,36 @@
       "chapterId": "ch03",
       "type": "judge",
       "stem": "对资本主义工商业的改造，把改造资本家个人与消灭他们所属的资产阶级相结合。",
+      "segments": [
+        {
+          "text": "对",
+          "kind": "skeleton"
+        },
+        {
+          "text": "资本主义工商业的改造",
+          "kind": "core"
+        },
+        {
+          "text": "，把",
+          "kind": "skeleton"
+        },
+        {
+          "text": "改造资本家个人",
+          "kind": "core"
+        },
+        {
+          "text": "与",
+          "kind": "skeleton"
+        },
+        {
+          "text": "消灭他们所属的资产阶级",
+          "kind": "core"
+        },
+        {
+          "text": "相结合。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -2321,6 +4009,24 @@
       "chapterId": "ch03",
       "type": "judge",
       "stem": "社会主义改造推动了社会主义工业化发展，“一五”计划的完成，初步奠定了我国工业化基础。",
+      "segments": [
+        {
+          "text": "社会主义改造",
+          "kind": "core"
+        },
+        {
+          "text": "推动了社会主义工业化发展，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "“一五”计划",
+          "kind": "core"
+        },
+        {
+          "text": "的完成，初步奠定了我国工业化基础。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -2340,6 +4046,28 @@
       "chapterId": "ch04",
       "type": "single",
       "stem": "（ ）提出，“我们的教育方针，应该使受教育者在德育、智育、体育几方面都得到发展，成为有社会主义觉悟的有文化的劳动者。”",
+      "segments": [
+        {
+          "text": "（ ）提出，“我们的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "教育方针",
+          "kind": "core"
+        },
+        {
+          "text": "，应该使受教育者在德育、智育、体育几方面都得到发展",
+          "kind": "skeleton"
+        },
+        {
+          "text": "，成为有社会主义觉悟的有文化的劳动者",
+          "kind": "filler"
+        },
+        {
+          "text": "。”",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2367,6 +4095,24 @@
       "chapterId": "ch04",
       "type": "single",
       "stem": "《论十大关系》是毛泽东探索中国社会主义建设道路的开山之作，其基本方针是（ ）",
+      "segments": [
+        {
+          "text": "《论十大关系》",
+          "kind": "core"
+        },
+        {
+          "text": "是毛泽东探索中国社会主义建设道路的开山之作，其",
+          "kind": "filler"
+        },
+        {
+          "text": "基本方针",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2394,6 +4140,20 @@
       "chapterId": "ch04",
       "type": "single",
       "stem": "毛泽东关于发展国民经济的总方针,就是（ ）的方针",
+      "segments": [
+        {
+          "text": "毛泽东关于",
+          "kind": "skeleton"
+        },
+        {
+          "text": "发展国民经济的总方针",
+          "kind": "core"
+        },
+        {
+          "text": ",就是（ ）的方针",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2421,22 +4181,44 @@
       "chapterId": "ch04",
       "type": "single",
       "stem": "毛泽东认为，社会主义国家政治生活的主题是（ ）",
+      "segments": [
+        {
+          "text": "毛泽东认为，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义国家政治生活的主题",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
-          "text": "正确处理人民内部矛盾"
+          "text": "正确处理人民内部矛盾",
+          "prefix": "正确处理",
+          "diff": "人民内部矛盾"
         },
         {
           "key": "B",
-          "text": "正确处理阶级矛盾"
+          "text": "正确处理阶级矛盾",
+          "prefix": "正确处理",
+          "diff": "阶级矛盾"
         },
         {
           "key": "C",
-          "text": "正确处理敌我矛盾"
+          "text": "正确处理敌我矛盾",
+          "prefix": "正确处理",
+          "diff": "敌我矛盾"
         },
         {
           "key": "D",
-          "text": "正确处理主要矛盾"
+          "text": "正确处理主要矛盾",
+          "prefix": "正确处理",
+          "diff": "主要矛盾"
         }
       ],
       "answer": [
@@ -2448,6 +4230,28 @@
       "chapterId": "ch04",
       "type": "single",
       "stem": "毛泽东在《论十大关系》中阐述的首要的经济关系是（ ）",
+      "segments": [
+        {
+          "text": "毛泽东在",
+          "kind": "skeleton"
+        },
+        {
+          "text": "《论十大关系》",
+          "kind": "core"
+        },
+        {
+          "text": "中阐述的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "首要的经济关系",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2475,6 +4279,28 @@
       "chapterId": "ch04",
       "type": "single",
       "stem": "毛泽东在《关于正确处理人民内部矛盾的问题》中提出解决社会主义社会基本矛盾的途径是（ ）",
+      "segments": [
+        {
+          "text": "毛泽东在",
+          "kind": "skeleton"
+        },
+        {
+          "text": "《关于正确处理人民内部矛盾的问题》",
+          "kind": "core"
+        },
+        {
+          "text": "中提出解决",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义社会基本矛盾",
+          "kind": "core"
+        },
+        {
+          "text": "的途径是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2502,6 +4328,32 @@
       "chapterId": "ch04",
       "type": "single",
       "stem": "下列关于社会主义时期阶级矛盾、阶级斗争和人民内部矛盾的观点，错误的是（ ）",
+      "segments": [
+        {
+          "text": "下列关于",
+          "kind": "filler"
+        },
+        {
+          "text": "社会主义时期",
+          "kind": "skeleton"
+        },
+        {
+          "text": "阶级矛盾、阶级斗争和人民内部矛盾",
+          "kind": "core"
+        },
+        {
+          "text": "的观点，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "错误的",
+          "kind": "trap"
+        },
+        {
+          "text": "是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2529,6 +4381,32 @@
       "chapterId": "ch04",
       "type": "single",
       "stem": "关于社会主义建设道路初步探索的理论成果，下列说法错误的是（ ）",
+      "segments": [
+        {
+          "text": "关于",
+          "kind": "filler"
+        },
+        {
+          "text": "社会主义建设道路初步探索的理论成果",
+          "kind": "core"
+        },
+        {
+          "text": "，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "下列说法",
+          "kind": "filler"
+        },
+        {
+          "text": "错误的",
+          "kind": "trap"
+        },
+        {
+          "text": "是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2556,6 +4434,24 @@
       "chapterId": "ch04",
       "type": "single",
       "stem": "社会主义制度建立后，为探索中国社会主义建设道路，毛泽东认为，必须实现马克思主义与中国实际的（ ）",
+      "segments": [
+        {
+          "text": "社会主义制度建立后，为探索中国社会主义建设道路，毛泽东认为，",
+          "kind": "filler"
+        },
+        {
+          "text": "必须实现",
+          "kind": "skeleton"
+        },
+        {
+          "text": "马克思主义与中国实际",
+          "kind": "core"
+        },
+        {
+          "text": "的（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2583,6 +4479,28 @@
       "chapterId": "ch04",
       "type": "single",
       "stem": "毛泽东《论十大关系》的报告明确了建设社会主义的根本思想是（ ）",
+      "segments": [
+        {
+          "text": "毛泽东",
+          "kind": "skeleton"
+        },
+        {
+          "text": "《论十大关系》",
+          "kind": "core"
+        },
+        {
+          "text": "的报告明确了建设社会主义的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "根本思想",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2610,6 +4528,20 @@
       "chapterId": "ch04",
       "type": "single",
       "stem": "第一次系统阐述社会主义社会矛盾理论的是（ ）",
+      "segments": [
+        {
+          "text": "第一次系统阐述",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义社会矛盾理论",
+          "kind": "core"
+        },
+        {
+          "text": "的是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2637,6 +4569,20 @@
       "chapterId": "ch04",
       "type": "single",
       "stem": "中国共产党探索中国社会主义建设道路良好开端的标志是（ ）",
+      "segments": [
+        {
+          "text": "中国共产党探索中国社会主义建设道路",
+          "kind": "skeleton"
+        },
+        {
+          "text": "良好开端",
+          "kind": "core"
+        },
+        {
+          "text": "的标志是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2664,22 +4610,48 @@
       "chapterId": "ch04",
       "type": "single",
       "stem": "下列不属于《关于正确处理人民内部矛盾的问题》内容的是（ ）",
+      "segments": [
+        {
+          "text": "下列",
+          "kind": "filler"
+        },
+        {
+          "text": "不属于",
+          "kind": "trap"
+        },
+        {
+          "text": "《关于正确处理人民内部矛盾的问题》",
+          "kind": "core"
+        },
+        {
+          "text": "内容的是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
-          "text": "关于社会主义社会基本矛盾的思想"
+          "text": "关于社会主义社会基本矛盾的思想",
+          "prefix": "关于社会主义社会",
+          "diff": "基本矛盾的思想"
         },
         {
           "key": "B",
-          "text": "关于社会主义社会两类不同性质矛盾的思想"
+          "text": "关于社会主义社会两类不同性质矛盾的思想",
+          "prefix": "关于社会主义社会",
+          "diff": "两类不同性质矛盾的思想"
         },
         {
           "key": "C",
-          "text": "关于社会主义社会主要矛盾的思想"
+          "text": "关于社会主义社会主要矛盾的思想",
+          "prefix": "关于社会主义社会",
+          "diff": "主要矛盾的思想"
         },
         {
           "key": "D",
-          "text": "关于正确处理人民内部矛盾的方针"
+          "text": "关于正确处理人民内部矛盾的方针",
+          "prefix": "关于正确处理",
+          "diff": "人民内部矛盾的方针"
         }
       ],
       "answer": [
@@ -2691,6 +4663,20 @@
       "chapterId": "ch04",
       "type": "single",
       "stem": "实现四个现代化的关键是（ ）",
+      "segments": [
+        {
+          "text": "实现",
+          "kind": "skeleton"
+        },
+        {
+          "text": "四个现代化",
+          "kind": "core"
+        },
+        {
+          "text": "的关键是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2718,6 +4704,16 @@
       "chapterId": "ch04",
       "type": "single",
       "stem": "社会主义社会的基本矛盾是（ ）",
+      "segments": [
+        {
+          "text": "社会主义社会的基本矛盾",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2745,6 +4741,16 @@
       "chapterId": "ch04",
       "type": "single",
       "stem": "“三个主体，三个补充”的设想，提出者是（ ）",
+      "segments": [
+        {
+          "text": "“三个主体，三个补充”",
+          "kind": "core"
+        },
+        {
+          "text": "的设想，提出者是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2772,6 +4778,20 @@
       "chapterId": "ch04",
       "type": "single",
       "stem": "提出“两参一改三结合”的领导人是（ ）",
+      "segments": [
+        {
+          "text": "提出",
+          "kind": "skeleton"
+        },
+        {
+          "text": "“两参一改三结合”",
+          "kind": "core"
+        },
+        {
+          "text": "的领导人是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2799,6 +4819,28 @@
       "chapterId": "ch04",
       "type": "single",
       "stem": "毛泽东提出实现社会主义现代化战略目标“两步走”的第一步是（ ）",
+      "segments": [
+        {
+          "text": "毛泽东提出实现",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义现代化战略目标“两步走”",
+          "kind": "core"
+        },
+        {
+          "text": "的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "第一步",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2826,6 +4868,20 @@
       "chapterId": "ch04",
       "type": "multi",
       "stem": "第一代中国共产党人关于发展工农业的思想包括（ ）",
+      "segments": [
+        {
+          "text": "第一代中国共产党人关于",
+          "kind": "skeleton"
+        },
+        {
+          "text": "发展工农业",
+          "kind": "core"
+        },
+        {
+          "text": "的思想包括（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2856,6 +4912,44 @@
       "chapterId": "ch04",
       "type": "multi",
       "stem": "针对人民内部矛盾在具体实践中的不同情况,毛泽东提出了一系列具体方针,下列表述正确的有（ ）",
+      "segments": [
+        {
+          "text": "针对",
+          "kind": "skeleton"
+        },
+        {
+          "text": "人民内部矛盾",
+          "kind": "core"
+        },
+        {
+          "text": "在具体实践中的不同情况",
+          "kind": "filler"
+        },
+        {
+          "text": ",毛泽东提出了一系列",
+          "kind": "skeleton"
+        },
+        {
+          "text": "具体方针",
+          "kind": "core"
+        },
+        {
+          "text": ",",
+          "kind": "skeleton"
+        },
+        {
+          "text": "下列表述",
+          "kind": "filler"
+        },
+        {
+          "text": "正确的",
+          "kind": "core"
+        },
+        {
+          "text": "有（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2886,22 +4980,48 @@
       "chapterId": "ch04",
       "type": "multi",
       "stem": "《论十大关系》关于经济建设的内容包括（ ）",
+      "segments": [
+        {
+          "text": "《论十大关系》",
+          "kind": "core"
+        },
+        {
+          "text": "关于",
+          "kind": "skeleton"
+        },
+        {
+          "text": "经济建设",
+          "kind": "core"
+        },
+        {
+          "text": "的内容包括（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
-          "text": "处理好农业、轻工业和重工业的关系"
+          "text": "处理好农业、轻工业和重工业的关系",
+          "prefix": "处理好",
+          "diff": "农业、轻工业和重工业的关系"
         },
         {
           "key": "B",
-          "text": "处理好沿海工业和内地工业的关系"
+          "text": "处理好沿海工业和内地工业的关系",
+          "prefix": "处理好",
+          "diff": "沿海工业和内地工业的关系"
         },
         {
           "key": "C",
-          "text": "处理好经济建设和国防建设的关系"
+          "text": "处理好经济建设和国防建设的关系",
+          "prefix": "处理好",
+          "diff": "经济建设和国防建设的关系"
         },
         {
           "key": "D",
-          "text": "处理好国家、生产单位和生产者个人的关系"
+          "text": "处理好国家、生产单位和生产者个人的关系",
+          "prefix": "处理好",
+          "diff": "国家、生产单位和生产者个人的关系"
         }
       ],
       "answer": [
@@ -2916,6 +5036,16 @@
       "chapterId": "ch04",
       "type": "multi",
       "stem": "《关于正确处理人民内部矛盾的问题》的内容包括（ ）",
+      "segments": [
+        {
+          "text": "《关于正确处理人民内部矛盾的问题》",
+          "kind": "core"
+        },
+        {
+          "text": "的内容包括（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2946,6 +5076,20 @@
       "chapterId": "ch04",
       "type": "multi",
       "stem": "毛泽东对中国特色社会主义的历史性贡献主要有（ ）",
+      "segments": [
+        {
+          "text": "毛泽东对",
+          "kind": "skeleton"
+        },
+        {
+          "text": "中国特色社会主义的历史性贡献",
+          "kind": "core"
+        },
+        {
+          "text": "主要有（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -2975,6 +5119,20 @@
       "chapterId": "ch04",
       "type": "multi",
       "stem": "毛泽东关于社会主义社会矛盾的学说,具有的历史意义是（ ）",
+      "segments": [
+        {
+          "text": "毛泽东关于",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义社会矛盾的学说",
+          "kind": "core"
+        },
+        {
+          "text": ",具有的历史意义是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3005,22 +5163,44 @@
       "chapterId": "ch04",
       "type": "multi",
       "stem": "下列说法正确的包括（ ）",
+      "segments": [
+        {
+          "text": "下列说法",
+          "kind": "skeleton"
+        },
+        {
+          "text": "正确的",
+          "kind": "core"
+        },
+        {
+          "text": "包括（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
-          "text": "我国社会主义建设道路的初步探索开创了中国特色社会主义道路"
+          "text": "我国社会主义建设道路的初步探索开创了中国特色社会主义道路",
+          "prefix": "我国社会主义建设道路的初步探索",
+          "diff": "开创了中国特色社会主义道路"
         },
         {
           "key": "B",
-          "text": "我国社会主义建设道路的探索出现了重大失误，遭遇严重曲折"
+          "text": "我国社会主义建设道路的探索出现了重大失误，遭遇严重曲折",
+          "prefix": "我国社会主义建设道路的探索",
+          "diff": "出现了重大失误，遭遇严重曲折"
         },
         {
           "key": "C",
-          "text": "我国社会主义建设道路的初步探索为中国特色社会主义提供了经验、理论准备和物质基础"
+          "text": "我国社会主义建设道路的初步探索为中国特色社会主义提供了经验、理论准备和物质基础",
+          "prefix": "我国社会主义建设道路的初步探索",
+          "diff": "为中国特色社会主义提供了经验、理论准备和物质基础"
         },
         {
           "key": "D",
-          "text": "我国社会主义建设道路的探索为中国特色社会主义提供了重要的历史借鉴"
+          "text": "我国社会主义建设道路的探索为中国特色社会主义提供了重要的历史借鉴",
+          "prefix": "我国社会主义建设道路的探索",
+          "diff": "为中国特色社会主义提供了重要的历史借鉴"
         }
       ],
       "answer": [
@@ -3034,6 +5214,32 @@
       "chapterId": "ch04",
       "type": "multi",
       "stem": "关于社会主义现代化建设的积极因素与消极因素，下列说法正确的是（ ）",
+      "segments": [
+        {
+          "text": "关于",
+          "kind": "filler"
+        },
+        {
+          "text": "社会主义现代化建设的积极因素与消极因素",
+          "kind": "core"
+        },
+        {
+          "text": "，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "下列说法",
+          "kind": "filler"
+        },
+        {
+          "text": "正确的",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3063,6 +5269,24 @@
       "chapterId": "ch04",
       "type": "multi",
       "stem": "在社会主义建设道路探索时期，毛泽东提出政治建设的目标是要形成（ ）的政治局面。",
+      "segments": [
+        {
+          "text": "在社会主义建设道路探索时期，",
+          "kind": "filler"
+        },
+        {
+          "text": "毛泽东提出",
+          "kind": "skeleton"
+        },
+        {
+          "text": "政治建设的目标",
+          "kind": "core"
+        },
+        {
+          "text": "是要形成（ ）的政治局面。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3092,6 +5316,16 @@
       "chapterId": "ch04",
       "type": "multi",
       "stem": "社会主义建设道路初步探索的主要理论成果包括（ ）",
+      "segments": [
+        {
+          "text": "社会主义建设道路初步探索",
+          "kind": "core"
+        },
+        {
+          "text": "的主要理论成果包括（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3121,6 +5355,28 @@
       "chapterId": "ch04",
       "type": "judge",
       "stem": "党对社会主义建设道路初步探索为开创中国特色社会主义提供了宝贵经验、理论准备和物质基础。",
+      "segments": [
+        {
+          "text": "党对",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义建设道路初步探索",
+          "kind": "core"
+        },
+        {
+          "text": "为开创中国特色社会主义提供了",
+          "kind": "skeleton"
+        },
+        {
+          "text": "宝贵经验、理论准备和物质基础",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -3140,6 +5396,32 @@
       "chapterId": "ch04",
       "type": "judge",
       "stem": "《论十大关系》中的第一大关系是经济建设和国防建设的关系。",
+      "segments": [
+        {
+          "text": "《论十大关系》",
+          "kind": "core"
+        },
+        {
+          "text": "中的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "第一大关系",
+          "kind": "core"
+        },
+        {
+          "text": "是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "经济建设和国防建设",
+          "kind": "core"
+        },
+        {
+          "text": "的关系。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -3159,6 +5441,24 @@
       "chapterId": "ch04",
       "type": "judge",
       "stem": "社会主义社会阶级矛盾和阶级斗争不再是主要矛盾，但阶级矛盾和阶级斗争将长期存在。",
+      "segments": [
+        {
+          "text": "社会主义社会",
+          "kind": "skeleton"
+        },
+        {
+          "text": "阶级矛盾和阶级斗争",
+          "kind": "core"
+        },
+        {
+          "text": "不再",
+          "kind": "trap"
+        },
+        {
+          "text": "是主要矛盾，但阶级矛盾和阶级斗争将长期存在。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -3178,6 +5478,16 @@
       "chapterId": "ch04",
       "type": "judge",
       "stem": "社会主义建设道路初步探索巩固和发展了我国的社会主义制度 。",
+      "segments": [
+        {
+          "text": "社会主义建设道路初步探索",
+          "kind": "core"
+        },
+        {
+          "text": "巩固和发展了我国的社会主义制度 。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -3197,6 +5507,28 @@
       "chapterId": "ch04",
       "type": "judge",
       "stem": "中国的社会主义既不同于马克思、恩格斯所设想的社会主义，也不同于苏联的社会主义，有其特殊性。",
+      "segments": [
+        {
+          "text": "中国的社会主义既",
+          "kind": "skeleton"
+        },
+        {
+          "text": "不同于",
+          "kind": "trap"
+        },
+        {
+          "text": "马克思、恩格斯所设想的社会主义，也",
+          "kind": "skeleton"
+        },
+        {
+          "text": "不同于",
+          "kind": "trap"
+        },
+        {
+          "text": "苏联的社会主义，有其特殊性。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -3216,6 +5548,28 @@
       "chapterId": "ch04",
       "type": "judge",
       "stem": "在社会主义建设时期（1956——1978年），我国基本建立了独立的比较完整的工业体系和国民经济体系。",
+      "segments": [
+        {
+          "text": "在",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义建设时期（1956——1978年）",
+          "kind": "core"
+        },
+        {
+          "text": "，我国基本建立了独立的比较完整的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "工业体系和国民经济体系",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -3235,6 +5589,24 @@
       "chapterId": "ch04",
       "type": "judge",
       "stem": "在中国这样一个有着数亿人口、经济文化十分落后的东方大国建设社会主义，其艰巨性、复杂性在社会主义发展史上是没有先例的。",
+      "segments": [
+        {
+          "text": "在中国这样一个有着数亿人口、经济文化十分落后的东方大国建设社会主义，",
+          "kind": "filler"
+        },
+        {
+          "text": "其艰巨性、复杂性在社会主义发展史上是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "没有先例",
+          "kind": "trap"
+        },
+        {
+          "text": "的。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -3254,6 +5626,28 @@
       "chapterId": "ch05",
       "type": "single",
       "stem": "党的十四大系统总结了改革开放以来十四年取得的巨大成就，同时指出：“我们党所以能够取得这样的胜利，根本原因是在十四年的伟大实践中，坚持把（ ）同中国具体实际相结合，逐步形成和发展了建设有中国特色社会主义的理论。",
+      "segments": [
+        {
+          "text": "党的十四大系统总结了改革开放以来十四年取得的巨大成就，同时指出：“我们党所以能够取得这样的胜利，根本原因是在十四年的伟大实践中，",
+          "kind": "filler"
+        },
+        {
+          "text": "坚持把（ ）同",
+          "kind": "skeleton"
+        },
+        {
+          "text": "中国具体实际",
+          "kind": "core"
+        },
+        {
+          "text": "相结合，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "逐步形成和发展了建设有中国特色社会主义的理论。",
+          "kind": "filler"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3281,6 +5675,28 @@
       "chapterId": "ch05",
       "type": "single",
       "stem": "党的（ ）把科学发展观写入党章，科学发展观进一步走向成熟。",
+      "segments": [
+        {
+          "text": "党的（ ）把",
+          "kind": "skeleton"
+        },
+        {
+          "text": "科学发展观",
+          "kind": "core"
+        },
+        {
+          "text": "写入党章",
+          "kind": "skeleton"
+        },
+        {
+          "text": "，科学发展观进一步走向成熟",
+          "kind": "filler"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3308,6 +5724,20 @@
       "chapterId": "ch05",
       "type": "single",
       "stem": "1997年召开的党的（ ）正式提出”邓小平理论”这一概念。",
+      "segments": [
+        {
+          "text": "1997年召开的党的（ ）正式提出",
+          "kind": "skeleton"
+        },
+        {
+          "text": "”邓小平理论”",
+          "kind": "core"
+        },
+        {
+          "text": "这一概念。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3335,6 +5765,28 @@
       "chapterId": "ch05",
       "type": "single",
       "stem": "2017年，党的（ ）把习近平新时代中国特色社会主义思想确立为党必须长期坚持的指导思想并庄严地写入党章，实现了党的指导思想的与时俱进。",
+      "segments": [
+        {
+          "text": "2017年，党的（ ）把",
+          "kind": "skeleton"
+        },
+        {
+          "text": "习近平新时代中国特色社会主义思想",
+          "kind": "core"
+        },
+        {
+          "text": "确立为党必须长期坚持的指导思想并庄严地写入党章",
+          "kind": "skeleton"
+        },
+        {
+          "text": "，实现了党的指导思想的与时俱进",
+          "kind": "filler"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3362,6 +5814,24 @@
       "chapterId": "ch05",
       "type": "single",
       "stem": "2008年12月，中央召开经济工作会议，强调科学发展观第一要义是（ ），越是在经济发展面临较大困难的时候，我们越是要坚定不移地贯彻发展是硬道理的战略思想。",
+      "segments": [
+        {
+          "text": "2008年12月，中央召开经济工作会议，强调",
+          "kind": "filler"
+        },
+        {
+          "text": "科学发展观第一要义",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ），",
+          "kind": "skeleton"
+        },
+        {
+          "text": "越是在经济发展面临较大困难的时候，我们越是要坚定不移地贯彻发展是硬道理的战略思想。",
+          "kind": "filler"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3389,6 +5859,28 @@
       "chapterId": "ch05",
       "type": "single",
       "stem": "（ ）是当代中国马克思主义、21世纪马克思主义，是中华文化和中国精神的时代精华。",
+      "segments": [
+        {
+          "text": "（ ）是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "当代中国马克思主义、21世纪马克思主义",
+          "kind": "core"
+        },
+        {
+          "text": "，是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "中华文化和中国精神的时代精华",
+          "kind": "filler"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3416,6 +5908,16 @@
       "chapterId": "ch05",
       "type": "single",
       "stem": "邓小平理论的集大成之作是（ ）",
+      "segments": [
+        {
+          "text": "邓小平理论的集大成之作",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3443,6 +5945,24 @@
       "chapterId": "ch05",
       "type": "single",
       "stem": "1978年12月召开的党的十一届三中全会，重新确立了（ ）的思想路线，彻底否定了 “以阶级斗争为纲”的错误理论和实践。",
+      "segments": [
+        {
+          "text": "1978年12月召开的",
+          "kind": "filler"
+        },
+        {
+          "text": "党的十一届三中全会",
+          "kind": "core"
+        },
+        {
+          "text": "，重新确立了（ ）的思想路线，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "彻底否定了 “以阶级斗争为纲”的错误理论和实践。",
+          "kind": "filler"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3470,6 +5990,28 @@
       "chapterId": "ch05",
       "type": "single",
       "stem": "（ ）是中国特色社会主义理论体系的跨世纪发展。",
+      "segments": [
+        {
+          "text": "（ ）是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "中国特色社会主义理论体系",
+          "kind": "core"
+        },
+        {
+          "text": "的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "跨世纪发展",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3497,6 +6039,28 @@
       "chapterId": "ch05",
       "type": "multi",
       "stem": "中国特色社会主义理论体系是中国共产党长期探索的伟大理论创造，同（ ）一脉相承又与时俱进，是马克思主义中国化时代化的重大理论成果。",
+      "segments": [
+        {
+          "text": "中国特色社会主义理论体系",
+          "kind": "core"
+        },
+        {
+          "text": "是中国共产党长期探索的伟大理论创造，",
+          "kind": "filler"
+        },
+        {
+          "text": "同（ ）一脉相承又与时俱进",
+          "kind": "skeleton"
+        },
+        {
+          "text": "，是马克思主义中国化时代化的重大理论成果",
+          "kind": "filler"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3525,6 +6089,28 @@
       "chapterId": "ch05",
       "type": "multi",
       "stem": "2007年，党的十七大对科学发展观的（ ）作了全面阐述。",
+      "segments": [
+        {
+          "text": "2007年，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "党的十七大",
+          "kind": "core"
+        },
+        {
+          "text": "对",
+          "kind": "skeleton"
+        },
+        {
+          "text": "科学发展观",
+          "kind": "core"
+        },
+        {
+          "text": "的（ ）作了全面阐述。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3554,6 +6140,24 @@
       "chapterId": "ch05",
       "type": "multi",
       "stem": "党的十九大、十九届六中全会提出的（ ）概括了习近平新时代中国特色社会主义思想的主要内容。",
+      "segments": [
+        {
+          "text": "党的十九大、十九届六中全会提出的",
+          "kind": "filler"
+        },
+        {
+          "text": "（ ）概括了",
+          "kind": "skeleton"
+        },
+        {
+          "text": "习近平新时代中国特色社会主义思想",
+          "kind": "core"
+        },
+        {
+          "text": "的主要内容。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3583,6 +6187,24 @@
       "chapterId": "ch05",
       "type": "multi",
       "stem": "党的十八大以来，（ ）正以前所未有的方式展开，世界百年未有之大变局加速演进。",
+      "segments": [
+        {
+          "text": "党的十八大以来，",
+          "kind": "filler"
+        },
+        {
+          "text": "（ ）正以前所未有的方式展开，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "世界百年未有之大变局",
+          "kind": "core"
+        },
+        {
+          "text": "加速演进。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3612,6 +6234,28 @@
       "chapterId": "ch05",
       "type": "multi",
       "stem": "以习近平同志为核心的党中央以伟大的历史主动精神、巨大的政治勇气、强烈的责任担当，统筹国内国际两个大局，统揽（ ），创立习近平新时代中国特色社会主义思想，明确坚持和发展中国特色社会主义的基本方略，提出一系列治国理政新理念新思想新战略，实现了马克思主义中国化时代化新的飞跃。",
+      "segments": [
+        {
+          "text": "以习近平同志为核心的党中央以伟大的历史主动精神、巨大的政治勇气、强烈的责任担当，统筹国内国际两个大局，",
+          "kind": "filler"
+        },
+        {
+          "text": "统揽（ ），创立",
+          "kind": "skeleton"
+        },
+        {
+          "text": "习近平新时代中国特色社会主义思想",
+          "kind": "core"
+        },
+        {
+          "text": "，明确坚持和发展中国特色社会主义的基本方略，提出一系列治国理政新理念新思想新战略，实现了马克思主义中国化时代化新的飞跃",
+          "kind": "filler"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3642,6 +6286,24 @@
       "chapterId": "ch05",
       "type": "multi",
       "stem": "习近平新时代中国特色社会主义思想科学回答了（ ）等重大时代课题。",
+      "segments": [
+        {
+          "text": "习近平新时代中国特色社会主义思想",
+          "kind": "core"
+        },
+        {
+          "text": "科学回答了（ ）等",
+          "kind": "skeleton"
+        },
+        {
+          "text": "重大时代课题",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3671,6 +6333,24 @@
       "chapterId": "ch05",
       "type": "judge",
       "stem": "20世纪70年代，整个世界发生着大变动大调整，这种变动调整的剧烈和深刻程度远远超出了人们的预料。",
+      "segments": [
+        {
+          "text": "20世纪70年代",
+          "kind": "core"
+        },
+        {
+          "text": "，整个世界发生着大变动大调整",
+          "kind": "skeleton"
+        },
+        {
+          "text": "，这种变动调整的剧烈和深刻程度远远超出了人们的预料",
+          "kind": "filler"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -3690,6 +6370,24 @@
       "chapterId": "ch05",
       "type": "judge",
       "stem": "中国特色社会主义理论体系，是我们党在深刻洞察国际形势变化和世界发展趋势、科学判断时代主题和时代特征、深刻把握人类社会发展规律的基础上形成并不断发展的。",
+      "segments": [
+        {
+          "text": "中国特色社会主义理论体系",
+          "kind": "core"
+        },
+        {
+          "text": "，是我们党在深刻洞察国际形势变化和世界发展趋势、科学判断",
+          "kind": "skeleton"
+        },
+        {
+          "text": "时代主题和时代特征",
+          "kind": "core"
+        },
+        {
+          "text": "、深刻把握人类社会发展规律的基础上形成并不断发展的。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -3709,6 +6407,28 @@
       "chapterId": "ch05",
       "type": "judge",
       "stem": "党的十八大以来，中国特色社会主义进入新时代，这是我国发展新的历史方位。",
+      "segments": [
+        {
+          "text": "党的十八大以来，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "中国特色社会主义进入新时代",
+          "kind": "core"
+        },
+        {
+          "text": "，这是我国发展新的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "历史方位",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -3728,6 +6448,20 @@
       "chapterId": "ch05",
       "type": "judge",
       "stem": "20世纪70年代，整个世界发生着大变动大调整，时代主题是革命与战争。",
+      "segments": [
+        {
+          "text": "20世纪70年代，整个世界发生着大变动大调整，时代主题是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "革命与战争",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -3747,6 +6481,24 @@
       "chapterId": "ch05",
       "type": "judge",
       "stem": "党的十三届四中全会以后，国际局势风云变幻，我国改革开放和社会主义现代化建设的进程波澜壮阔。",
+      "segments": [
+        {
+          "text": "党的十三届四中全会",
+          "kind": "core"
+        },
+        {
+          "text": "以后，国际局势风云变幻，我国",
+          "kind": "skeleton"
+        },
+        {
+          "text": "改革开放和社会主义现代化建设",
+          "kind": "core"
+        },
+        {
+          "text": "的进程波澜壮阔。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -3766,6 +6518,24 @@
       "chapterId": "ch06",
       "type": "single",
       "stem": "中国特色社会主义理论体系的开篇之作是（ ）。",
+      "segments": [
+        {
+          "text": "中国特色社会主义理论体系",
+          "kind": "core"
+        },
+        {
+          "text": "的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "开篇之作",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3793,6 +6563,28 @@
       "chapterId": "ch06",
       "type": "single",
       "stem": "正确认识党和人民事业所处的（ ），是我们党明确阶段性中心任务、制定路线方针政策的根本依据.也是我们党领导革命、建设、改革不断取得胜利的重要经验。",
+      "segments": [
+        {
+          "text": "正确认识党和人民事业所处的（ ），是我们党",
+          "kind": "skeleton"
+        },
+        {
+          "text": "明确阶段性中心任务、制定路线方针政策",
+          "kind": "core"
+        },
+        {
+          "text": "的根本依据",
+          "kind": "skeleton"
+        },
+        {
+          "text": ".也是我们党领导革命、建设、改革不断取得胜利的重要经验",
+          "kind": "filler"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3820,6 +6612,20 @@
       "chapterId": "ch06",
       "type": "single",
       "stem": "建设中国特色社会主义，关键在于坚持、加强和改善（ ）。",
+      "segments": [
+        {
+          "text": "建设",
+          "kind": "skeleton"
+        },
+        {
+          "text": "中国特色社会主义",
+          "kind": "core"
+        },
+        {
+          "text": "，关键在于坚持、加强和改善（ ）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3847,6 +6653,36 @@
       "chapterId": "ch06",
       "type": "single",
       "stem": "邓小平对社会主义本质的概括，既包括了社会主义社会的生产力问题，又包括了社会主义社会的（ ）问题，是一个有机的整体。",
+      "segments": [
+        {
+          "text": "邓小平对",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义本质",
+          "kind": "core"
+        },
+        {
+          "text": "的概括，既包括了社会主义社会的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "生产力问题",
+          "kind": "core"
+        },
+        {
+          "text": "，又包括了社会主义社会的（ ）问题",
+          "kind": "skeleton"
+        },
+        {
+          "text": "，是一个有机的整体",
+          "kind": "filler"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3874,6 +6710,16 @@
       "chapterId": "ch06",
       "type": "single",
       "stem": "党的基本路线是党和国家的（ ）、人民的幸福线。",
+      "segments": [
+        {
+          "text": "党的基本路线",
+          "kind": "core"
+        },
+        {
+          "text": "是党和国家的（ ）、人民的幸福线。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3901,6 +6747,28 @@
       "chapterId": "ch06",
       "type": "single",
       "stem": "（ ），把我国社会主义现代化建设的目标具体化为切实可行的步骤，为基本实现现代化明确了发展方向，展现了美好的前景，成为全国人民团结奋斗的行动纲领。",
+      "segments": [
+        {
+          "text": "（ ），把我国",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义现代化建设的目标",
+          "kind": "core"
+        },
+        {
+          "text": "具体化为切实可行的步骤",
+          "kind": "skeleton"
+        },
+        {
+          "text": "，为基本实现现代化明确了发展方向，展现了美好的前景，成为全国人民团结奋斗的行动纲领",
+          "kind": "filler"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3928,6 +6796,32 @@
       "chapterId": "ch06",
       "type": "single",
       "stem": "（ ）基于对中国国情的准确把握，揭示了当代中国的历史方位，是对马克思主义关于社会主义发展阶段理论的重大发展和重大突破，为建设中国特色社会主义提供了总依据。",
+      "segments": [
+        {
+          "text": "（ ）基于对中国国情的准确把握，揭示了",
+          "kind": "skeleton"
+        },
+        {
+          "text": "当代中国的历史方位",
+          "kind": "core"
+        },
+        {
+          "text": "，是对马克思主义关于社会主义发展阶段理论的重大发展和重大突破",
+          "kind": "filler"
+        },
+        {
+          "text": "，为建设中国特色社会主义提供了",
+          "kind": "skeleton"
+        },
+        {
+          "text": "总依据",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3955,6 +6849,28 @@
       "chapterId": "ch06",
       "type": "single",
       "stem": "邓小平强调在处理先富、后富和共富的关系时，要从（ ）看问题，在发展过程当中要允许不平衡、承认不平衡，同时也要从不平衡逐步达到相对的平衡，逐步实现共同富裕。",
+      "segments": [
+        {
+          "text": "邓小平强调在处理",
+          "kind": "skeleton"
+        },
+        {
+          "text": "先富、后富和共富",
+          "kind": "core"
+        },
+        {
+          "text": "的关系时，要从（ ）看问题",
+          "kind": "skeleton"
+        },
+        {
+          "text": "，在发展过程当中要允许不平衡、承认不平衡，同时也要从不平衡逐步达到相对的平衡，逐步实现共同富裕",
+          "kind": "filler"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -3982,6 +6898,20 @@
       "chapterId": "ch06",
       "type": "single",
       "stem": "加强（ ），是我们党领导人民取得革命和建设胜利的一个法宝。",
+      "segments": [
+        {
+          "text": "加强（ ），是我们党领导人民取得革命和建设胜利的一个",
+          "kind": "skeleton"
+        },
+        {
+          "text": "法宝",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4009,6 +6939,16 @@
       "chapterId": "ch06",
       "type": "single",
       "stem": "社会主义的根本任务是（ ）。",
+      "segments": [
+        {
+          "text": "社会主义的根本任务",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4036,6 +6976,28 @@
       "chapterId": "ch06",
       "type": "single",
       "stem": "（ ）是国家繁荣富强和民族伟大复兴的基础，是海内外中华儿女的共同心愿，是中华民族的根本利益所在，是中国共产党和中国人民不可动摇的坚强意志。",
+      "segments": [
+        {
+          "text": "（ ）是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "国家繁荣富强和民族伟大复兴",
+          "kind": "core"
+        },
+        {
+          "text": "的基础",
+          "kind": "skeleton"
+        },
+        {
+          "text": "，是海内外中华儿女的共同心愿，是中华民族的根本利益所在，是中国共产党和中国人民不可动摇的坚强意志",
+          "kind": "filler"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4063,6 +7025,28 @@
       "chapterId": "ch06",
       "type": "single",
       "stem": "开放也是改革，（ ）是建设中国特色社会主义的一项基本国策，和改革一起成为新时期最鲜明的特征。",
+      "segments": [
+        {
+          "text": "开放也是改革，",
+          "kind": "filler"
+        },
+        {
+          "text": "（ ）是建设中国特色社会主义的一项",
+          "kind": "skeleton"
+        },
+        {
+          "text": "基本国策",
+          "kind": "core"
+        },
+        {
+          "text": "，和改革一起成为新时期最鲜明的特征",
+          "kind": "filler"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4090,6 +7074,24 @@
       "chapterId": "ch06",
       "type": "single",
       "stem": "党的十三大从我国社会主义初级阶段的基本国情出发，在科学认识我国的（ ）基础上，提岀了党在社会主义初级阶段的基本路线。",
+      "segments": [
+        {
+          "text": "党的十三大从我国社会主义初级阶段的基本国情出发，",
+          "kind": "filler"
+        },
+        {
+          "text": "在科学认识我国的（ ）基础上，提岀了",
+          "kind": "skeleton"
+        },
+        {
+          "text": "党在社会主义初级阶段的基本路线",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4117,6 +7119,24 @@
       "chapterId": "ch06",
       "type": "multi",
       "stem": "1992年春，邓小平在南方谈话中对社会主义本质作出了总结性的理论概括（ ）。",
+      "segments": [
+        {
+          "text": "1992年春，邓小平在南方谈话中",
+          "kind": "filler"
+        },
+        {
+          "text": "对",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义本质",
+          "kind": "core"
+        },
+        {
+          "text": "作出了总结性的理论概括（ ）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4146,6 +7166,36 @@
       "chapterId": "ch06",
       "type": "multi",
       "stem": "党的十三大从我国社会主义初级阶段的基本国情出发，在科学认识我国社会主要矛盾的基础上，提岀了党在社会主义初级阶段的基本路线：领导和团结全国各族人民，（ ），为把我国建设成为“富强、民主、文明的社会主义现代化国家”而奋斗。",
+      "segments": [
+        {
+          "text": "党的十三大从我国社会主义初级阶段的基本国情出发，在科学认识我国社会主要矛盾的基础上，提岀了",
+          "kind": "filler"
+        },
+        {
+          "text": "党在社会主义初级阶段的基本路线",
+          "kind": "core"
+        },
+        {
+          "text": "：",
+          "kind": "skeleton"
+        },
+        {
+          "text": "领导和团结全国各族人民，",
+          "kind": "filler"
+        },
+        {
+          "text": "（ ），",
+          "kind": "skeleton"
+        },
+        {
+          "text": "为把我国建设成为“富强、民主、文明的社会主义现代化国家”而奋斗",
+          "kind": "filler"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4176,6 +7226,20 @@
       "chapterId": "ch06",
       "type": "multi",
       "stem": "中国解决所有问题的关键是要靠自己的发展，其中包括（ ），发展才是硬道理。",
+      "segments": [
+        {
+          "text": "中国解决所有问题的关键是要靠自己的发展，其中包括（ ），",
+          "kind": "skeleton"
+        },
+        {
+          "text": "发展才是硬道理",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4206,6 +7270,32 @@
       "chapterId": "ch06",
       "type": "multi",
       "stem": "社会主义民主和社会主义法制是不可分的，所以，（ ）。",
+      "segments": [
+        {
+          "text": "社会主义民主",
+          "kind": "core"
+        },
+        {
+          "text": "和",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义法制",
+          "kind": "core"
+        },
+        {
+          "text": "是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "不可分",
+          "kind": "trap"
+        },
+        {
+          "text": "的，所以，（ ）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4236,6 +7326,16 @@
       "chapterId": "ch06",
       "type": "multi",
       "stem": "改革是社会主义社会发展的直接动力的基本原因是（ ）。",
+      "segments": [
+        {
+          "text": "改革是社会主义社会发展的直接动力",
+          "kind": "core"
+        },
+        {
+          "text": "的基本原因是（ ）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4265,6 +7365,28 @@
       "chapterId": "ch06",
       "type": "multi",
       "stem": "社会主义本质的概括，以下说法正确的是（ ）。",
+      "segments": [
+        {
+          "text": "社会主义本质",
+          "kind": "core"
+        },
+        {
+          "text": "的概括，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "以下说法",
+          "kind": "filler"
+        },
+        {
+          "text": "正确的",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4295,6 +7417,20 @@
       "chapterId": "ch06",
       "type": "multi",
       "stem": "邓小平的社会主义市场经济理论（ ）。",
+      "segments": [
+        {
+          "text": "邓小平的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义市场经济理论",
+          "kind": "core"
+        },
+        {
+          "text": "（ ）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4325,6 +7461,20 @@
       "chapterId": "ch06",
       "type": "judge",
       "stem": "所谓精髓，对于理论而言，指的是能使这一理论得以形成和发展并贯穿始终，同时又体现在这一理论中最本质的东西。",
+      "segments": [
+        {
+          "text": "所谓",
+          "kind": "skeleton"
+        },
+        {
+          "text": "精髓",
+          "kind": "core"
+        },
+        {
+          "text": "，对于理论而言，指的是能使这一理论得以形成和发展并贯穿始终，同时又体现在这一理论中最本质的东西。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -4344,6 +7494,36 @@
       "chapterId": "ch06",
       "type": "judge",
       "stem": "社会主义社会发展生产力的目的不是为少数人谋利益，生产力发展的成果不是少数人享有，而是要使全体社会成员过上富裕幸福的生活，是要实现共同富裕。",
+      "segments": [
+        {
+          "text": "社会主义社会发展生产力的目的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "不是",
+          "kind": "trap"
+        },
+        {
+          "text": "为少数人谋利益",
+          "kind": "skeleton"
+        },
+        {
+          "text": "，生产力发展的成果不是少数人享有",
+          "kind": "filler"
+        },
+        {
+          "text": "，而是要使全体社会成员过上富裕幸福的生活，是要实现",
+          "kind": "skeleton"
+        },
+        {
+          "text": "共同富裕",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -4363,6 +7543,24 @@
       "chapterId": "ch06",
       "type": "judge",
       "stem": "社会主义市场经济理论是伴随社会主义改革实践的发展而形成和发展起来的。",
+      "segments": [
+        {
+          "text": "社会主义市场经济理论",
+          "kind": "core"
+        },
+        {
+          "text": "是伴随",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义改革实践",
+          "kind": "core"
+        },
+        {
+          "text": "的发展而形成和发展起来的。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -4382,6 +7580,36 @@
       "chapterId": "ch06",
       "type": "judge",
       "stem": "邓小平针对党内外一定程度上存在的忽视精神文明建设的状况，阐明社会主义精神文明的重要地位，提岀必须加强精神文明建设，努力纠正改革开放过程中出现的“一手硬、一手软”的倾向，强调两个文明都搞好才是有中国特色的社会主义。",
+      "segments": [
+        {
+          "text": "邓小平针对党内外一定程度上存在的忽视精神文明建设的状况，阐明",
+          "kind": "filler"
+        },
+        {
+          "text": "社会主义精神文明",
+          "kind": "core"
+        },
+        {
+          "text": "的重要地位",
+          "kind": "skeleton"
+        },
+        {
+          "text": "，提岀必须加强精神文明建设，努力纠正改革开放过程中出现的“一手硬、一手软”的倾向",
+          "kind": "filler"
+        },
+        {
+          "text": "，强调",
+          "kind": "skeleton"
+        },
+        {
+          "text": "两个文明都搞好",
+          "kind": "core"
+        },
+        {
+          "text": "才是有中国特色的社会主义。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -4401,6 +7629,36 @@
       "chapterId": "ch06",
       "type": "judge",
       "stem": "邓小平对社会主义本质的概括，既包括了社会主义社会的生产力问题，又包括了社会主义社会的生产关系问题，是一个有机的整体。",
+      "segments": [
+        {
+          "text": "邓小平对",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义本质",
+          "kind": "core"
+        },
+        {
+          "text": "的概括，既包括了社会主义社会的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "生产力问题",
+          "kind": "core"
+        },
+        {
+          "text": "，又包括了社会主义社会的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "生产关系问题",
+          "kind": "core"
+        },
+        {
+          "text": "，是一个有机的整体。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -4420,6 +7678,24 @@
       "chapterId": "ch07",
       "type": "single",
       "stem": "江泽民强调，无论国际国内形势如何变化，无论遇到什么样的困难，只要坚持和贯彻（ ）的思想，我们就能够从容应对挑战，克服困难，不断前进。",
+      "segments": [
+        {
+          "text": "江泽民强调，无论国际国内形势如何变化，无论遇到什么样的困难，",
+          "kind": "filler"
+        },
+        {
+          "text": "只要坚持和贯彻（ ）的思想，我们就能够",
+          "kind": "skeleton"
+        },
+        {
+          "text": "从容应对挑战，克服困难，不断前进",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4447,6 +7723,28 @@
       "chapterId": "ch07",
       "type": "single",
       "stem": "促进先进生产力的发展，就要使生产关系和（ ）的各个方面不断体现先进生产力的发展要求。",
+      "segments": [
+        {
+          "text": "促进",
+          "kind": "skeleton"
+        },
+        {
+          "text": "先进生产力的发展",
+          "kind": "core"
+        },
+        {
+          "text": "，就要使",
+          "kind": "skeleton"
+        },
+        {
+          "text": "生产关系",
+          "kind": "core"
+        },
+        {
+          "text": "和（ ）的各个方面不断体现先进生产力的发展要求。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4474,6 +7772,20 @@
       "chapterId": "ch07",
       "type": "single",
       "stem": "发展先进文化，需要重视（ ）的繁荣发展。",
+      "segments": [
+        {
+          "text": "发展",
+          "kind": "skeleton"
+        },
+        {
+          "text": "先进文化",
+          "kind": "core"
+        },
+        {
+          "text": "，需要重视（ ）的繁荣发展。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4501,6 +7813,28 @@
       "chapterId": "ch07",
       "type": "single",
       "stem": "党的十四大正式把（ ）确立为我国经济体制改革的目标。",
+      "segments": [
+        {
+          "text": "党的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "十四大",
+          "kind": "core"
+        },
+        {
+          "text": "正式把（ ）确立为我国",
+          "kind": "skeleton"
+        },
+        {
+          "text": "经济体制改革的目标",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4528,6 +7862,20 @@
       "chapterId": "ch07",
       "type": "single",
       "stem": "坚持中国共产党的领导，核心是坚持（ ）。",
+      "segments": [
+        {
+          "text": "坚持",
+          "kind": "skeleton"
+        },
+        {
+          "text": "中国共产党的领导",
+          "kind": "core"
+        },
+        {
+          "text": "，核心是坚持（ ）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4555,6 +7903,20 @@
       "chapterId": "ch07",
       "type": "single",
       "stem": "到20世纪末，我们已经胜利实现了现代化建设“三步走”战略的第一步、第二步目标，人民生活总体上达到（ ）。",
+      "segments": [
+        {
+          "text": "到20世纪末，我们已经胜利实现了现代化建设",
+          "kind": "skeleton"
+        },
+        {
+          "text": "“三步走”战略",
+          "kind": "core"
+        },
+        {
+          "text": "的第一步、第二步目标，人民生活总体上达到（ ）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4582,6 +7944,28 @@
       "chapterId": "ch07",
       "type": "single",
       "stem": "发展先进文化，就是发展（ ），就是建设社会主义精神文明。",
+      "segments": [
+        {
+          "text": "发展",
+          "kind": "skeleton"
+        },
+        {
+          "text": "先进文化",
+          "kind": "core"
+        },
+        {
+          "text": "，就是发展（ ），就是建设",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义精神文明",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4609,6 +7993,20 @@
       "chapterId": "ch07",
       "type": "single",
       "stem": "（ ）始终是推动我国先进生产力发展和社会全面进步的根本力量。",
+      "segments": [
+        {
+          "text": "（ ）始终是推动我国",
+          "kind": "skeleton"
+        },
+        {
+          "text": "先进生产力发展和社会全面进步",
+          "kind": "core"
+        },
+        {
+          "text": "的根本力量。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4636,6 +8034,24 @@
       "chapterId": "ch07",
       "type": "single",
       "stem": "江泽民指出：“科学技术是第一生产力，是（ ）的集中体现和主要标志。”",
+      "segments": [
+        {
+          "text": "江泽民指出：",
+          "kind": "filler"
+        },
+        {
+          "text": "“",
+          "kind": "skeleton"
+        },
+        {
+          "text": "科学技术是第一生产力",
+          "kind": "core"
+        },
+        {
+          "text": "，是（ ）的集中体现和主要标志。”",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4663,6 +8079,28 @@
       "chapterId": "ch07",
       "type": "single",
       "stem": "（ ）是发展先进文化的重要内容和中心环节。",
+      "segments": [
+        {
+          "text": "（ ）是发展",
+          "kind": "skeleton"
+        },
+        {
+          "text": "先进文化",
+          "kind": "core"
+        },
+        {
+          "text": "的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "重要内容和中心环节",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4690,6 +8128,24 @@
       "chapterId": "ch07",
       "type": "single",
       "stem": "江泽民形象地说：“（ ）是对外开放的两个轮子，必须同时转起来”。",
+      "segments": [
+        {
+          "text": "江泽民形象地说：",
+          "kind": "filler"
+        },
+        {
+          "text": "“（ ）是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "对外开放的两个轮子",
+          "kind": "core"
+        },
+        {
+          "text": "，必须同时转起来”。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4717,6 +8173,16 @@
       "chapterId": "ch07",
       "type": "multi",
       "stem": "社会主义市场经济体制的本质要求是（ ）",
+      "segments": [
+        {
+          "text": "社会主义市场经济体制",
+          "kind": "core"
+        },
+        {
+          "text": "的本质要求是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4745,6 +8211,24 @@
       "chapterId": "ch07",
       "type": "multi",
       "stem": "江泽民强调，我们想事情，做工作，想得对不对，做得好不好，要有一个根本的衡量尺度，这就是（ ）",
+      "segments": [
+        {
+          "text": "江泽民强调，我们想事情，做工作，想得对不对，做得好不好，要有一个",
+          "kind": "filler"
+        },
+        {
+          "text": "根本的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "衡量尺度",
+          "kind": "core"
+        },
+        {
+          "text": "，这就是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4775,6 +8259,20 @@
       "chapterId": "ch07",
       "type": "multi",
       "stem": "江泽民要求领导干部一定要（ ）",
+      "segments": [
+        {
+          "text": "江泽民要求",
+          "kind": "skeleton"
+        },
+        {
+          "text": "领导干部",
+          "kind": "core"
+        },
+        {
+          "text": "一定要（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4804,6 +8302,28 @@
       "chapterId": "ch07",
       "type": "multi",
       "stem": "对于发展中国家，（ ）是最基本最重要的人权。",
+      "segments": [
+        {
+          "text": "对于",
+          "kind": "skeleton"
+        },
+        {
+          "text": "发展中国家",
+          "kind": "core"
+        },
+        {
+          "text": "，（ ）是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "最基本最重要的人权",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4832,6 +8352,24 @@
       "chapterId": "ch07",
       "type": "multi",
       "stem": "“三个代表”重要思想的核心观点从（ ）方面揭示了社会主义制度的自我完善和发展的途径。",
+      "segments": [
+        {
+          "text": "“三个代表”重要思想",
+          "kind": "core"
+        },
+        {
+          "text": "的核心观点从（ ）方面揭示了",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义制度的自我完善和发展",
+          "kind": "core"
+        },
+        {
+          "text": "的途径。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4861,6 +8399,24 @@
       "chapterId": "ch07",
       "type": "judge",
       "stem": "社会生产力和经济文化的发展水平是逐步提高、永无止境的历史过程，人的全面发展程度也是逐步提高、永无止境的历史过程。",
+      "segments": [
+        {
+          "text": "社会生产力和经济文化的发展水平",
+          "kind": "core"
+        },
+        {
+          "text": "是逐步提高、永无止境的历史过程，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "人的全面发展程度",
+          "kind": "core"
+        },
+        {
+          "text": "也是逐步提高、永无止境的历史过程。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -4880,6 +8436,28 @@
       "chapterId": "ch07",
       "type": "judge",
       "stem": "对一个国家的治理来说，法治和德治，从来都是相辅相成、互相促进的。二者缺一不可，也不可偏废。",
+      "segments": [
+        {
+          "text": "对一个国家的治理来说，",
+          "kind": "filler"
+        },
+        {
+          "text": "法治和德治",
+          "kind": "core"
+        },
+        {
+          "text": "，从来都是相辅相成、互相促进的。二者缺一不可，也",
+          "kind": "skeleton"
+        },
+        {
+          "text": "不可偏废",
+          "kind": "trap"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -4899,6 +8477,24 @@
       "chapterId": "ch07",
       "type": "judge",
       "stem": "股份制是现代企业的一种资本组织形式，资本主义可以用，但是社会主义不能用。",
+      "segments": [
+        {
+          "text": "股份制",
+          "kind": "core"
+        },
+        {
+          "text": "是现代企业的一种资本组织形式，资本主义可以用，但是社会主义",
+          "kind": "skeleton"
+        },
+        {
+          "text": "不能用",
+          "kind": "trap"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -4918,6 +8514,32 @@
       "chapterId": "ch07",
       "type": "judge",
       "stem": "全面建设小康社会，是实现现代化建设第三步战略目标必经的承上启下的发展阶段，也是完善社会主义市场经济体制和扩大对外开放的关键阶段。",
+      "segments": [
+        {
+          "text": "全面建设小康社会",
+          "kind": "core"
+        },
+        {
+          "text": "，是实现现代化建设",
+          "kind": "skeleton"
+        },
+        {
+          "text": "第三步战略目标",
+          "kind": "core"
+        },
+        {
+          "text": "必经的承上启下的发展阶段",
+          "kind": "skeleton"
+        },
+        {
+          "text": "，也是完善社会主义市场经济体制和扩大对外开放的关键阶段",
+          "kind": "filler"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -4937,6 +8559,20 @@
       "chapterId": "ch07",
       "type": "judge",
       "stem": "我们党进行的一切奋斗，归根到底都是为了实现自身的根本利益。",
+      "segments": [
+        {
+          "text": "我们党进行的一切奋斗，归根到底都是为了实现",
+          "kind": "skeleton"
+        },
+        {
+          "text": "自身的根本利益",
+          "kind": "trap"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -4956,6 +8592,20 @@
       "chapterId": "ch08",
       "type": "single",
       "stem": "（ ）是民族振兴、社会进步的基石，是国家和民族发展最根本的事业。",
+      "segments": [
+        {
+          "text": "（ ）是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "民族振兴、社会进步的基石",
+          "kind": "core"
+        },
+        {
+          "text": "，是国家和民族发展最根本的事业。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -4983,6 +8633,20 @@
       "chapterId": "ch08",
       "type": "single",
       "stem": "坚持以人为本，最终是为了（ ）。",
+      "segments": [
+        {
+          "text": "坚持",
+          "kind": "skeleton"
+        },
+        {
+          "text": "以人为本",
+          "kind": "core"
+        },
+        {
+          "text": "，最终是为了（ ）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -5010,22 +8674,44 @@
       "chapterId": "ch08",
       "type": "single",
       "stem": "全面协调可持续中的 “协调”是指（ ）。",
+      "segments": [
+        {
+          "text": "全面协调可持续中的 ",
+          "kind": "skeleton"
+        },
+        {
+          "text": "“协调”",
+          "kind": "core"
+        },
+        {
+          "text": "是指（ ）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
-          "text": "发展要有协调性、均衡性，各个方面、各个环节的发展要相互适应、相互促进"
+          "text": "发展要有协调性、均衡性，各个方面、各个环节的发展要相互适应、相互促进",
+          "prefix": "发展要有",
+          "diff": "协调性、均衡性，各个方面、各个环节的发展要相互适应、相互促进"
         },
         {
           "key": "B",
-          "text": "发展要有全面性、整体性，不仅经济发展，而且各个方面都要发展"
+          "text": "发展要有全面性、整体性，不仅经济发展，而且各个方面都要发展",
+          "prefix": "发展要有",
+          "diff": "全面性、整体性，不仅经济发展，而且各个方面都要发展"
         },
         {
           "key": "C",
-          "text": "发展要有持久性、连续性，不仅当前要发展，而且要保证长远发展"
+          "text": "发展要有持久性、连续性，不仅当前要发展，而且要保证长远发展",
+          "prefix": "发展要有",
+          "diff": "持久性、连续性，不仅当前要发展，而且要保证长远发展"
         },
         {
           "key": "D",
-          "text": "发展要有速度、效率、时间，不仅追求公平、正义、平衡"
+          "text": "发展要有速度、效率、时间，不仅追求公平、正义、平衡",
+          "prefix": "发展要有",
+          "diff": "速度、效率、时间，不仅追求公平、正义、平衡"
         }
       ],
       "answer": [
@@ -5037,6 +8723,20 @@
       "chapterId": "ch08",
       "type": "single",
       "stem": "科学发展观强调，社会主义民主政治的本质和核心是（ ）。",
+      "segments": [
+        {
+          "text": "科学发展观强调，",
+          "kind": "filler"
+        },
+        {
+          "text": "社会主义民主政治的本质和核心",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -5064,6 +8764,20 @@
       "chapterId": "ch08",
       "type": "single",
       "stem": "以（ ）为主题，是时代的要求，关系改革开放和现代化建设全局。",
+      "segments": [
+        {
+          "text": "以（ ）为主题，是时代的要求，关系",
+          "kind": "skeleton"
+        },
+        {
+          "text": "改革开放和现代化建设全局",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -5091,6 +8805,24 @@
       "chapterId": "ch08",
       "type": "single",
       "stem": "胡锦涛指出，我们推进发展的根本目的就是（ ）。",
+      "segments": [
+        {
+          "text": "胡锦涛指出，",
+          "kind": "filler"
+        },
+        {
+          "text": "我们推进发展的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "根本目的",
+          "kind": "core"
+        },
+        {
+          "text": "就是（ ）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -5118,6 +8850,28 @@
       "chapterId": "ch08",
       "type": "single",
       "stem": "科学发展观强调，（ ）是我国经济社会发展的基本立足点和长期战略方针，也是调整经济结构的首要任务。",
+      "segments": [
+        {
+          "text": "科学发展观强调，",
+          "kind": "filler"
+        },
+        {
+          "text": "（ ）是我国经济社会发展的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "基本立足点和长期战略方针",
+          "kind": "core"
+        },
+        {
+          "text": "，也是调整经济结构的首要任务",
+          "kind": "filler"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -5145,6 +8899,16 @@
       "chapterId": "ch08",
       "type": "single",
       "stem": "科学发展观最鲜明的精神实质是（ ）。",
+      "segments": [
+        {
+          "text": "科学发展观最鲜明的精神实质",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -5172,6 +8936,20 @@
       "chapterId": "ch08",
       "type": "single",
       "stem": "（ ）是中国特色社会主义的本质属性。",
+      "segments": [
+        {
+          "text": "（ ）是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "中国特色社会主义的本质属性",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -5199,22 +8977,44 @@
       "chapterId": "ch08",
       "type": "single",
       "stem": "全面协调可持续中的“可持续”是指（ ）。",
+      "segments": [
+        {
+          "text": "全面协调可持续中的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "“可持续”",
+          "kind": "core"
+        },
+        {
+          "text": "是指（ ）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
-          "text": "发展要有协调性、均衡性，各个方面、各个环节的发展要相互适应、相互促进"
+          "text": "发展要有协调性、均衡性，各个方面、各个环节的发展要相互适应、相互促进",
+          "prefix": "发展要有",
+          "diff": "协调性、均衡性，各个方面、各个环节的发展要相互适应、相互促进"
         },
         {
           "key": "B",
-          "text": "发展要有全面性、整体性，不仅经济发展，而且各个方面都要发展"
+          "text": "发展要有全面性、整体性，不仅经济发展，而且各个方面都要发展",
+          "prefix": "发展要有",
+          "diff": "全面性、整体性，不仅经济发展，而且各个方面都要发展"
         },
         {
           "key": "C",
-          "text": "发展要有持久性、连续性，不仅当前要发展，而且要保证长远发展"
+          "text": "发展要有持久性、连续性，不仅当前要发展，而且要保证长远发展",
+          "prefix": "发展要有",
+          "diff": "持久性、连续性，不仅当前要发展，而且要保证长远发展"
         },
         {
           "key": "D",
-          "text": "发展要有速度、效率、时间，不仅追求公平、正义、平衡"
+          "text": "发展要有速度、效率、时间，不仅追求公平、正义、平衡",
+          "prefix": "发展要有",
+          "diff": "速度、效率、时间，不仅追求公平、正义、平衡"
         }
       ],
       "answer": [
@@ -5226,6 +9026,32 @@
       "chapterId": "ch08",
       "type": "multi",
       "stem": "科学发展观强调，推进生态文明建设，必须树立的生态文明理念有（ ）。",
+      "segments": [
+        {
+          "text": "科学发展观强调，",
+          "kind": "filler"
+        },
+        {
+          "text": "推进",
+          "kind": "skeleton"
+        },
+        {
+          "text": "生态文明建设",
+          "kind": "core"
+        },
+        {
+          "text": "，必须树立的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "生态文明理念",
+          "kind": "core"
+        },
+        {
+          "text": "有（ ）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -5255,6 +9081,32 @@
       "chapterId": "ch08",
       "type": "multi",
       "stem": "关于科学发展与社会和谐的关系，以下说法正确的是（）",
+      "segments": [
+        {
+          "text": "关于",
+          "kind": "filler"
+        },
+        {
+          "text": "科学发展与社会和谐",
+          "kind": "core"
+        },
+        {
+          "text": "的关系，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "以下说法",
+          "kind": "filler"
+        },
+        {
+          "text": "正确的",
+          "kind": "core"
+        },
+        {
+          "text": "是（）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -5284,6 +9136,20 @@
       "chapterId": "ch08",
       "type": "multi",
       "stem": "构建和谐社会的总要求中“人与自然和谐相处”就是（ ）。",
+      "segments": [
+        {
+          "text": "构建和谐社会的总要求中",
+          "kind": "skeleton"
+        },
+        {
+          "text": "“人与自然和谐相处”",
+          "kind": "core"
+        },
+        {
+          "text": "就是（ ）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -5313,22 +9179,52 @@
       "chapterId": "ch08",
       "type": "multi",
       "stem": "关于科学发展观，正确的说法是（ ）。",
+      "segments": [
+        {
+          "text": "关于",
+          "kind": "filler"
+        },
+        {
+          "text": "科学发展观",
+          "kind": "core"
+        },
+        {
+          "text": "，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "正确的",
+          "kind": "core"
+        },
+        {
+          "text": "说法是（ ）。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
-          "text": "科学发展观强调，要树立高度的文化自觉和文化自信，兴起社会主义文化建设新高潮，提高国家文化软实力"
+          "text": "科学发展观强调，要树立高度的文化自觉和文化自信，兴起社会主义文化建设新高潮，提高国家文化软实力",
+          "prefix": "科学发展观",
+          "diff": "强调，要树立高度的文化自觉和文化自信，兴起社会主义文化建设新高潮，提高国家文化软实力"
         },
         {
           "key": "B",
-          "text": "科学发展观最鲜明的精神实质是解放思想、实事求是、与时俱进、求真务实"
+          "text": "科学发展观最鲜明的精神实质是解放思想、实事求是、与时俱进、求真务实",
+          "prefix": "科学发展观",
+          "diff": "最鲜明的精神实质是解放思想、实事求是、与时俱进、求真务实"
         },
         {
           "key": "C",
-          "text": "科学发展观是指导全面建设小康社会、发展中国特色社会主义的正确理论"
+          "text": "科学发展观是指导全面建设小康社会、发展中国特色社会主义的正确理论",
+          "prefix": "科学发展观",
+          "diff": "是指导全面建设小康社会、发展中国特色社会主义的正确理论"
         },
         {
           "key": "D",
-          "text": "科学发展观是马克思主义关于发展的世界观和方法论的集中体现"
+          "text": "科学发展观是马克思主义关于发展的世界观和方法论的集中体现",
+          "prefix": "科学发展观",
+          "diff": "是马克思主义关于发展的世界观和方法论的集中体现"
         }
       ],
       "answer": [
@@ -5343,6 +9239,24 @@
       "chapterId": "ch08",
       "type": "multi",
       "stem": "胡锦涛指出：“新形势下，党面临( )的是长期的、复杂的、严峻的”",
+      "segments": [
+        {
+          "text": "胡锦涛指出：“新形势下，",
+          "kind": "filler"
+        },
+        {
+          "text": "党面临( )的是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "长期的、复杂的、严峻的",
+          "kind": "core"
+        },
+        {
+          "text": "”",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -5373,6 +9287,20 @@
       "chapterId": "ch08",
       "type": "multi",
       "stem": "新形势下，我们党面临的“四大危险”指的是（ ）",
+      "segments": [
+        {
+          "text": "新形势下，我们党面临的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "“四大危险”",
+          "kind": "core"
+        },
+        {
+          "text": "指的是（ ）",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "A",
@@ -5403,6 +9331,28 @@
       "chapterId": "ch08",
       "type": "judge",
       "stem": "社会和谐是中国特色社会主义的本质属性，是国家富强、民族振兴、人民幸福的重要保证。",
+      "segments": [
+        {
+          "text": "社会和谐",
+          "kind": "core"
+        },
+        {
+          "text": "是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "中国特色社会主义的本质属性",
+          "kind": "core"
+        },
+        {
+          "text": "，是国家富强、民族振兴、人民幸福的重要保证",
+          "kind": "filler"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -5422,6 +9372,24 @@
       "chapterId": "ch08",
       "type": "judge",
       "stem": "“社会和谐是中国特色社会主义的本质属性。”这个重大判断，深刻总结了国内外社会主义建设的历史经验，深化了对社会主义本质的认识。",
+      "segments": [
+        {
+          "text": "“",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会和谐",
+          "kind": "core"
+        },
+        {
+          "text": "是中国特色社会主义的本质属性。”",
+          "kind": "skeleton"
+        },
+        {
+          "text": "这个重大判断，深刻总结了国内外社会主义建设的历史经验，深化了对社会主义本质的认识。",
+          "kind": "filler"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -5441,6 +9409,24 @@
       "chapterId": "ch08",
       "type": "judge",
       "stem": "新闻舆论处在意识形态领域的前沿，对社会精神生活和人们思想意识有着重大影响。",
+      "segments": [
+        {
+          "text": "新闻舆论",
+          "kind": "core"
+        },
+        {
+          "text": "处在",
+          "kind": "skeleton"
+        },
+        {
+          "text": "意识形态领域",
+          "kind": "core"
+        },
+        {
+          "text": "的前沿，对社会精神生活和人们思想意识有着重大影响。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -5460,6 +9446,20 @@
       "chapterId": "ch08",
       "type": "judge",
       "stem": "在当代中国，坚持发展是硬道理的本质要求就是坚持科学发展。",
+      "segments": [
+        {
+          "text": "在当代中国，坚持发展是硬道理的本质要求就是坚持",
+          "kind": "skeleton"
+        },
+        {
+          "text": "科学发展",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
@@ -5479,6 +9479,24 @@
       "chapterId": "ch08",
       "type": "judge",
       "stem": "民主法治、公平正义、诚信友爱、充满活力、安定有序、人与自然和谐相处，是构建社会主义和谐社会的总要求。",
+      "segments": [
+        {
+          "text": "民主法治、公平正义、诚信友爱、充满活力、安定有序、人与自然和谐相处",
+          "kind": "core"
+        },
+        {
+          "text": "，是构建",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义和谐社会",
+          "kind": "core"
+        },
+        {
+          "text": "的总要求。",
+          "kind": "skeleton"
+        }
+      ],
       "options": [
         {
           "key": "T",
