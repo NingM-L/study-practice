@@ -2,42 +2,42 @@
   "courseKey": "xigai",
   "courseTitle": "习概",
   "version": "2026.12",
-  "totalQuestions": 462,
+  "totalQuestions": 514,
   "chapters": [
     {
       "id": "ch00",
       "title": "导论",
-      "questionCount": 24
+      "questionCount": 26
     },
     {
       "id": "ch01",
       "title": "第一章 新时代坚持和发展中国特色社会主义",
-      "questionCount": 37
+      "questionCount": 44
     },
     {
       "id": "ch02",
       "title": "第二章 以中国式现代化全面推进中华民族伟大复兴",
-      "questionCount": 17
+      "questionCount": 21
     },
     {
       "id": "ch03",
       "title": "第三章 坚持党的全面领导",
-      "questionCount": 23
+      "questionCount": 26
     },
     {
       "id": "ch04",
       "title": "第四章 坚持以人民为中心",
-      "questionCount": 21
+      "questionCount": 23
     },
     {
       "id": "ch05",
       "title": "第五章 全面深化改革开放",
-      "questionCount": 22
+      "questionCount": 29
     },
     {
       "id": "ch06",
       "title": "第六章 推动高质量发展",
-      "questionCount": 30
+      "questionCount": 32
     },
     {
       "id": "ch07",
@@ -47,37 +47,37 @@
     {
       "id": "ch08",
       "title": "第八章 发展全过程人民民主",
-      "questionCount": 26
+      "questionCount": 28
     },
     {
       "id": "ch09",
       "title": "第九章 全面依法治国",
-      "questionCount": 31
+      "questionCount": 33
     },
     {
       "id": "ch10",
       "title": "第十章 建设社会主义文化强国",
-      "questionCount": 32
+      "questionCount": 34
     },
     {
       "id": "ch11",
       "title": "第十一章 以保障和改善民生为重点加强社会建设",
-      "questionCount": 26
+      "questionCount": 27
     },
     {
       "id": "ch12",
       "title": "第十二章 建设社会主义生态文明",
-      "questionCount": 23
+      "questionCount": 28
     },
     {
       "id": "ch13",
       "title": "第十三章 维护和塑造国家安全",
-      "questionCount": 23
+      "questionCount": 28
     },
     {
       "id": "ch14",
       "title": "第十四章 建设巩固国防和强大人民军队",
-      "questionCount": 18
+      "questionCount": 20
     },
     {
       "id": "ch15",
@@ -87,12 +87,12 @@
     {
       "id": "ch16",
       "title": "第十六章 中国特色大国外交和推动构建人类命运共同体",
-      "questionCount": 31
+      "questionCount": 33
     },
     {
       "id": "ch17",
       "title": "第十七章 全面从严治党",
-      "questionCount": 28
+      "questionCount": 32
     }
   ],
   "questions": [
@@ -1211,6 +1211,84 @@
       ],
       "answer": [
         "F"
+      ]
+    },
+    {
+      "id": "xigai-ch00-q25",
+      "chapterId": "ch00",
+      "type": "single",
+      "stem": "振兴世界社会主义的中流砥柱是（ ）。",
+      "segments": [
+        {
+          "text": "振兴世界社会主义的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "中流砥柱",
+          "kind": "core"
+        },
+        {
+          "text": "是（ ）。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "中国特色社会主义"
+        },
+        {
+          "key": "B",
+          "text": "美国等资本主义的衰落"
+        },
+        {
+          "key": "C",
+          "text": "越南革新开放"
+        },
+        {
+          "key": "D",
+          "text": "朝鲜"
+        }
+      ],
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "id": "xigai-ch00-q26",
+      "chapterId": "ch00",
+      "type": "judge",
+      "stem": "“十四个坚持”是习近平新时代中国特色社会主义思想的重要组成部分，是在治国理政各方面作出的理论分析和政策指导，构成了新时代坚持和发展中国特色社会主义的基本方略。",
+      "segments": [
+        {
+          "text": "“十四个坚持”",
+          "kind": "core"
+        },
+        {
+          "text": "是习近平新时代中国特色社会主义思想的重要组成部分，是在治国理政各方面作出的理论分析和政策指导，构成了新时代坚持和发展中国特色社会主义的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "基本方略",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "T",
+          "text": "正确"
+        },
+        {
+          "key": "F",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "T"
       ]
     },
     {
@@ -2930,6 +3008,331 @@
       ]
     },
     {
+      "id": "xigai-ch01-q38",
+      "chapterId": "ch01",
+      "type": "single",
+      "stem": "党的（ ）是国家的生命线、人民的幸福线。",
+      "segments": [
+        {
+          "text": "党的（ ）是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "国家的生命线、人民的幸福线",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "基本路线"
+        },
+        {
+          "key": "B",
+          "text": "基本方略"
+        },
+        {
+          "key": "C",
+          "text": "基本理论"
+        },
+        {
+          "key": "D",
+          "text": "基本战略"
+        }
+      ],
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "id": "xigai-ch01-q39",
+      "chapterId": "ch01",
+      "type": "single",
+      "stem": "（ ）各方面相互联系、相互促进、不可分割，共同构筑起中国特色社会主义事业的全局。",
+      "segments": [
+        {
+          "text": "（ ）各方面相互联系、相互促进、不可分割，共同构筑起中国特色社会主义事业的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "全局",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "“四个全面”"
+        },
+        {
+          "key": "B",
+          "text": "“十四个坚持”"
+        },
+        {
+          "key": "C",
+          "text": "“十三个方面成就”"
+        },
+        {
+          "key": "D",
+          "text": "“五位一体”"
+        }
+      ],
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "id": "xigai-ch01-q40",
+      "chapterId": "ch01",
+      "type": "judge",
+      "stem": "新时代我国社会主要矛盾的变化，已改变对我国社会主义所处历史阶段的判断。",
+      "segments": [
+        {
+          "text": "新时代我国社会主要矛盾的变化，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "已改变",
+          "kind": "trap"
+        },
+        {
+          "text": "对我国社会主义所处历史阶段的判断。",
+          "kind": "skeleton"
+        }
+      ],
+      "wrongSpan": "已改变",
+      "correction": "新时代我国社会主要矛盾的变化，{{没有改变}}我们对我国社会主义所处历史阶段的判断（仍处于并将长期处于社会主义初级阶段）。",
+      "options": [
+        {
+          "key": "T",
+          "text": "正确"
+        },
+        {
+          "key": "F",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "F"
+      ]
+    },
+    {
+      "id": "xigai-ch01-q41",
+      "chapterId": "ch01",
+      "type": "judge",
+      "stem": "中国特色社会主义思想是实现途径，理论体系是行动指南，文化是根本保障，制度是精神力量，四者统一于中国特色社会主义伟大实践。",
+      "segments": [
+        {
+          "text": "中国特色社会主义",
+          "kind": "skeleton"
+        },
+        {
+          "text": "思想是实现途径，理论体系是行动指南，文化是根本保障，制度是精神力量",
+          "kind": "trap"
+        },
+        {
+          "text": "，四者统一于中国特色社会主义伟大实践。",
+          "kind": "filler"
+        }
+      ],
+      "wrongSpan": "思想是实现途径，理论体系是行动指南，文化是根本保障，制度是精神力量",
+      "correction": "应为：中国特色社会主义{{道路是实现途径}}，理论体系是行动指南，{{制度是根本保障}}，{{文化是精神力量}}。",
+      "options": [
+        {
+          "key": "T",
+          "text": "正确"
+        },
+        {
+          "key": "F",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "F"
+      ]
+    },
+    {
+      "id": "xigai-ch01-q42",
+      "chapterId": "ch01",
+      "type": "fill",
+      "stem": "中国特色社会主义进入新时代，我国社会主要矛盾已经转化为 ____ 和不平衡不充分的发展之间的矛盾。",
+      "segments": [
+        {
+          "text": "中国特色社会主义进入新时代，",
+          "kind": "filler"
+        },
+        {
+          "text": "我国社会主要矛盾",
+          "kind": "core"
+        },
+        {
+          "text": "已经转化为 ____ 和",
+          "kind": "skeleton"
+        },
+        {
+          "text": "不平衡不充分的发展",
+          "kind": "core"
+        },
+        {
+          "text": "之间的矛盾。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "人民"
+        },
+        {
+          "key": "W2",
+          "text": "日益增长的"
+        },
+        {
+          "key": "W3",
+          "text": "美好生活"
+        },
+        {
+          "key": "W4",
+          "text": "需要"
+        },
+        {
+          "key": "W5",
+          "text": "物质文化"
+        },
+        {
+          "key": "W6",
+          "text": "落后的"
+        },
+        {
+          "key": "W7",
+          "text": "社会生产"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3",
+        "W4"
+      ]
+    },
+    {
+      "id": "xigai-ch01-q43",
+      "chapterId": "ch01",
+      "type": "fill",
+      "stem": "我国社会主要矛盾的变化没有改变基本国情，我国仍处于并将长期处于 ____。",
+      "segments": [
+        {
+          "text": "我国社会主要矛盾的变化没有改变",
+          "kind": "filler"
+        },
+        {
+          "text": "基本国情",
+          "kind": "core"
+        },
+        {
+          "text": "，我国仍处于并将",
+          "kind": "skeleton"
+        },
+        {
+          "text": "长期处于",
+          "kind": "core"
+        },
+        {
+          "text": " ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "社会主义"
+        },
+        {
+          "key": "W2",
+          "text": "初级"
+        },
+        {
+          "key": "W3",
+          "text": "阶段"
+        },
+        {
+          "key": "W4",
+          "text": "基本"
+        },
+        {
+          "key": "W5",
+          "text": "高级"
+        },
+        {
+          "key": "W6",
+          "text": "现代"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
+      "id": "xigai-ch01-q44",
+      "chapterId": "ch01",
+      "type": "fill",
+      "stem": "百年未有之大变局正在加速演变，国际力量对比变化最突出的特点是 ____。",
+      "segments": [
+        {
+          "text": "百年未有之大变局正在加速演变，",
+          "kind": "filler"
+        },
+        {
+          "text": "国际力量对比变化",
+          "kind": "core"
+        },
+        {
+          "text": "最突出的特点是 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "东升"
+        },
+        {
+          "key": "W2",
+          "text": "西降"
+        },
+        {
+          "key": "W3",
+          "text": "南升"
+        },
+        {
+          "key": "W4",
+          "text": "北降"
+        },
+        {
+          "key": "W5",
+          "text": "多极"
+        },
+        {
+          "key": "W6",
+          "text": "单边"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2"
+      ]
+    },
+    {
       "id": "xigai-ch02-q01",
       "chapterId": "ch02",
       "type": "single",
@@ -3727,6 +4130,226 @@
       ],
       "answer": [
         "T"
+      ]
+    },
+    {
+      "id": "xigai-ch02-q18",
+      "chapterId": "ch02",
+      "type": "single",
+      "stem": "（ ）第一次使用了“小康”概念，还提出“小康社会”的概念。",
+      "segments": [
+        {
+          "text": "（ ）第一次使用了",
+          "kind": "skeleton"
+        },
+        {
+          "text": "“小康”概念",
+          "kind": "core"
+        },
+        {
+          "text": "，还提出“小康社会”的概念。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "毛泽东"
+        },
+        {
+          "key": "B",
+          "text": "周恩来"
+        },
+        {
+          "key": "C",
+          "text": "邓小平"
+        },
+        {
+          "key": "D",
+          "text": "江泽民"
+        }
+      ],
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "id": "xigai-ch02-q19",
+      "chapterId": "ch02",
+      "type": "fill",
+      "stem": "新时代坚持和发展中国特色社会主义的总任务，是实现社会主义现代化和 ____。",
+      "segments": [
+        {
+          "text": "新时代坚持和发展中国特色社会主义的",
+          "kind": "filler"
+        },
+        {
+          "text": "总任务",
+          "kind": "core"
+        },
+        {
+          "text": "，是实现",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义现代化",
+          "kind": "core"
+        },
+        {
+          "text": "和 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "中华民族"
+        },
+        {
+          "key": "W2",
+          "text": "伟大"
+        },
+        {
+          "key": "W3",
+          "text": "复兴"
+        },
+        {
+          "key": "W4",
+          "text": "全面"
+        },
+        {
+          "key": "W5",
+          "text": "小康"
+        },
+        {
+          "key": "W6",
+          "text": "中国梦"
+        },
+        {
+          "key": "W7",
+          "text": "强国"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
+      "id": "xigai-ch02-q20",
+      "chapterId": "ch02",
+      "type": "fill",
+      "stem": "实现中华民族伟大复兴的中国梦，本质上就是要实现国家富强、民族振兴和 ____。",
+      "segments": [
+        {
+          "text": "实现中华民族伟大复兴的",
+          "kind": "filler"
+        },
+        {
+          "text": "中国梦",
+          "kind": "core"
+        },
+        {
+          "text": "，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "本质",
+          "kind": "core"
+        },
+        {
+          "text": "上就是要实现国家富强、民族振兴和 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "人民"
+        },
+        {
+          "key": "W2",
+          "text": "幸福"
+        },
+        {
+          "key": "W3",
+          "text": "共同"
+        },
+        {
+          "key": "W4",
+          "text": "富裕"
+        },
+        {
+          "key": "W5",
+          "text": "社会"
+        },
+        {
+          "key": "W6",
+          "text": "和谐"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2"
+      ]
+    },
+    {
+      "id": "xigai-ch02-q21",
+      "chapterId": "ch02",
+      "type": "fill",
+      "stem": "实现中国梦必须弘扬以爱国主义为核心的民族精神和以 ____ 为核心的时代精神。",
+      "segments": [
+        {
+          "text": "实现中国梦必须弘扬以",
+          "kind": "filler"
+        },
+        {
+          "text": "爱国主义",
+          "kind": "core"
+        },
+        {
+          "text": "为核心的民族精神和以 ____ 为核心的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "时代精神",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "改革"
+        },
+        {
+          "key": "W2",
+          "text": "创新"
+        },
+        {
+          "key": "W3",
+          "text": "解放"
+        },
+        {
+          "key": "W4",
+          "text": "思想"
+        },
+        {
+          "key": "W5",
+          "text": "艰苦"
+        },
+        {
+          "key": "W6",
+          "text": "奋斗"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2"
       ]
     },
     {
@@ -4747,6 +5370,160 @@
       ]
     },
     {
+      "id": "xigai-ch03-q24",
+      "chapterId": "ch03",
+      "type": "multi",
+      "stem": "西方政治制度包含（ ）弊端。",
+      "segments": [
+        {
+          "text": "西方政治制度包含（ ）",
+          "kind": "skeleton"
+        },
+        {
+          "text": "弊端",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "议而不决"
+        },
+        {
+          "key": "B",
+          "text": "决而不行"
+        },
+        {
+          "key": "C",
+          "text": "相互掣肘"
+        },
+        {
+          "key": "D",
+          "text": "效率低下"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "xigai-ch03-q25",
+      "chapterId": "ch03",
+      "type": "fill",
+      "stem": "在中国特色社会主义国家政治生活中，党的领导的最高原则是 ____。",
+      "segments": [
+        {
+          "text": "在中国特色社会主义国家政治生活中，",
+          "kind": "filler"
+        },
+        {
+          "text": "党的领导的最高原则",
+          "kind": "core"
+        },
+        {
+          "text": "是 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "党中央"
+        },
+        {
+          "key": "W2",
+          "text": "集中"
+        },
+        {
+          "key": "W3",
+          "text": "统一"
+        },
+        {
+          "key": "W4",
+          "text": "领导"
+        },
+        {
+          "key": "W5",
+          "text": "集体"
+        },
+        {
+          "key": "W6",
+          "text": "民主"
+        },
+        {
+          "key": "W7",
+          "text": "全面"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3",
+        "W4"
+      ]
+    },
+    {
+      "id": "xigai-ch03-q26",
+      "chapterId": "ch03",
+      "type": "fill",
+      "stem": "党的领导是中国特色社会主义最本质的特征，是中国特色社会主义制度的 ____。",
+      "segments": [
+        {
+          "text": "党的领导",
+          "kind": "core"
+        },
+        {
+          "text": "是中国特色社会主义最本质的特征，是",
+          "kind": "filler"
+        },
+        {
+          "text": "中国特色社会主义制度",
+          "kind": "core"
+        },
+        {
+          "text": "的 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "最大"
+        },
+        {
+          "key": "W2",
+          "text": "优势"
+        },
+        {
+          "key": "W3",
+          "text": "根本"
+        },
+        {
+          "key": "W4",
+          "text": "保障"
+        },
+        {
+          "key": "W5",
+          "text": "核心"
+        },
+        {
+          "key": "W6",
+          "text": "要义"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2"
+      ]
+    },
+    {
       "id": "xigai-ch04-q01",
       "chapterId": "ch04",
       "type": "single",
@@ -5647,6 +6424,120 @@
       ],
       "answer": [
         "T"
+      ]
+    },
+    {
+      "id": "xigai-ch04-q22",
+      "chapterId": "ch04",
+      "type": "fill",
+      "stem": "中国共产党人的奋斗目标是 ____。",
+      "segments": [
+        {
+          "text": "中国共产党人",
+          "kind": "core"
+        },
+        {
+          "text": "的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "奋斗目标",
+          "kind": "core"
+        },
+        {
+          "text": "是 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "人民"
+        },
+        {
+          "key": "W2",
+          "text": "对美好生活的"
+        },
+        {
+          "key": "W3",
+          "text": "向往"
+        },
+        {
+          "key": "W4",
+          "text": "全体"
+        },
+        {
+          "key": "W5",
+          "text": "共同富裕"
+        },
+        {
+          "key": "W6",
+          "text": "基本需求"
+        },
+        {
+          "key": "W7",
+          "text": "理想"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
+      "id": "xigai-ch04-q23",
+      "chapterId": "ch04",
+      "type": "fill",
+      "stem": "我们党始终坚持的根本宗旨是 ____。",
+      "segments": [
+        {
+          "text": "我们党始终坚持的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "根本宗旨",
+          "kind": "core"
+        },
+        {
+          "text": "是 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "全心全意"
+        },
+        {
+          "key": "W2",
+          "text": "为人民"
+        },
+        {
+          "key": "W3",
+          "text": "服务"
+        },
+        {
+          "key": "W4",
+          "text": "坚持"
+        },
+        {
+          "key": "W5",
+          "text": "群众"
+        },
+        {
+          "key": "W6",
+          "text": "路线"
+        },
+        {
+          "key": "W7",
+          "text": "立党"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
       ]
     },
     {
@@ -6616,6 +7507,313 @@
       ],
       "answer": [
         "T"
+      ]
+    },
+    {
+      "id": "xigai-ch05-q23",
+      "chapterId": "ch05",
+      "type": "single",
+      "stem": "历史唯物主义认为，经济社会发展不停顿，（ ）就不止步。",
+      "segments": [
+        {
+          "text": "历史唯物主义认为，",
+          "kind": "filler"
+        },
+        {
+          "text": "经济社会发展不停顿",
+          "kind": "core"
+        },
+        {
+          "text": "，（ ）就不止步。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "生产力发展"
+        },
+        {
+          "key": "B",
+          "text": "社会关系变革"
+        },
+        {
+          "key": "C",
+          "text": "改革开放"
+        },
+        {
+          "key": "D",
+          "text": "社会结构变化"
+        }
+      ],
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "id": "xigai-ch05-q24",
+      "chapterId": "ch05",
+      "type": "single",
+      "stem": "要破解发展中面临的难题，化解风险挑战，推动经济社会持续健康发展，必须依靠（ ）。",
+      "segments": [
+        {
+          "text": "要破解发展中面临的难题，化解风险挑战，推动经济社会持续健康发展，",
+          "kind": "filler"
+        },
+        {
+          "text": "必须依靠",
+          "kind": "core"
+        },
+        {
+          "text": "（ ）。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "政府"
+        },
+        {
+          "key": "B",
+          "text": "领导干部"
+        },
+        {
+          "key": "C",
+          "text": "从严治党"
+        },
+        {
+          "key": "D",
+          "text": "全面深化改革"
+        }
+      ],
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "id": "xigai-ch05-q25",
+      "chapterId": "ch05",
+      "type": "judge",
+      "stem": "改革开放只有完成时，没有进行时，停顿和倒退没有出路。",
+      "segments": [
+        {
+          "text": "改革开放",
+          "kind": "skeleton"
+        },
+        {
+          "text": "只有完成时，没有进行时",
+          "kind": "trap"
+        },
+        {
+          "text": "，停顿和倒退没有出路。",
+          "kind": "filler"
+        }
+      ],
+      "wrongSpan": "只有完成时，没有进行时",
+      "correction": "改革开放{{只有进行时，没有完成时}}，停顿和倒退没有出路。",
+      "options": [
+        {
+          "key": "T",
+          "text": "正确"
+        },
+        {
+          "key": "F",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "F"
+      ]
+    },
+    {
+      "id": "xigai-ch05-q26",
+      "chapterId": "ch05",
+      "type": "judge",
+      "stem": "党的二十大围绕全面建成社会主义现代化强国、以中国式现代化全面推进中华民族伟大复兴的中心任务，对全面深化改革开放作出新的部署。",
+      "segments": [
+        {
+          "text": "党的二十大",
+          "kind": "core"
+        },
+        {
+          "text": "围绕全面建成社会主义现代化强国、以中国式现代化全面推进中华民族伟大复兴的中心任务，对",
+          "kind": "skeleton"
+        },
+        {
+          "text": "全面深化改革开放",
+          "kind": "core"
+        },
+        {
+          "text": "作出新的部署。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "T",
+          "text": "正确"
+        },
+        {
+          "key": "F",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "T"
+      ]
+    },
+    {
+      "id": "xigai-ch05-q27",
+      "chapterId": "ch05",
+      "type": "judge",
+      "stem": "推进国家治理体系和治理能力现代化，必须把中国特色社会主义制度优势转化为国家治理效能。",
+      "segments": [
+        {
+          "text": "推进国家治理体系和治理能力现代化，必须把",
+          "kind": "skeleton"
+        },
+        {
+          "text": "中国特色社会主义制度优势转化为国家治理效能",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "T",
+          "text": "正确"
+        },
+        {
+          "key": "F",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "T"
+      ]
+    },
+    {
+      "id": "xigai-ch05-q28",
+      "chapterId": "ch05",
+      "type": "fill",
+      "stem": "全面深化改革的总目标是完善和发展中国特色社会主义制度、推进 ____。",
+      "segments": [
+        {
+          "text": "全面深化改革",
+          "kind": "core"
+        },
+        {
+          "text": "的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "总目标",
+          "kind": "core"
+        },
+        {
+          "text": "是完善和发展中国特色社会主义制度、推进 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "国家"
+        },
+        {
+          "key": "W2",
+          "text": "治理体系"
+        },
+        {
+          "key": "W3",
+          "text": "和治理能力"
+        },
+        {
+          "key": "W4",
+          "text": "现代化"
+        },
+        {
+          "key": "W5",
+          "text": "社会主义"
+        },
+        {
+          "key": "W6",
+          "text": "法治"
+        },
+        {
+          "key": "W7",
+          "text": "全面"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3",
+        "W4"
+      ]
+    },
+    {
+      "id": "xigai-ch05-q29",
+      "chapterId": "ch05",
+      "type": "fill",
+      "stem": "全面深化改革必须牢牢把握正确方向，这个方向就是坚持 ____。",
+      "segments": [
+        {
+          "text": "全面深化改革",
+          "kind": "core"
+        },
+        {
+          "text": "必须牢牢把握",
+          "kind": "skeleton"
+        },
+        {
+          "text": "正确方向",
+          "kind": "core"
+        },
+        {
+          "text": "，这个方向就是坚持 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "中国"
+        },
+        {
+          "key": "W2",
+          "text": "特色"
+        },
+        {
+          "key": "W3",
+          "text": "社会主义"
+        },
+        {
+          "key": "W4",
+          "text": "制度"
+        },
+        {
+          "key": "W5",
+          "text": "道路"
+        },
+        {
+          "key": "W6",
+          "text": "理论"
+        },
+        {
+          "key": "W7",
+          "text": "文化"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3",
+        "W4"
       ]
     },
     {
@@ -7983,6 +9181,123 @@
       ],
       "answer": [
         "F"
+      ]
+    },
+    {
+      "id": "xigai-ch06-q31",
+      "chapterId": "ch06",
+      "type": "fill",
+      "stem": "深化供给侧结构性改革必须坚持的主线是提高供给体系质量，做到 ____。",
+      "segments": [
+        {
+          "text": "深化",
+          "kind": "skeleton"
+        },
+        {
+          "text": "供给侧结构性改革",
+          "kind": "core"
+        },
+        {
+          "text": "必须坚持的主线是",
+          "kind": "filler"
+        },
+        {
+          "text": "提高供给体系质量",
+          "kind": "core"
+        },
+        {
+          "text": "，做到 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "质量第一"
+        },
+        {
+          "key": "W2",
+          "text": "效益优先"
+        },
+        {
+          "key": "W3",
+          "text": "速度优先"
+        },
+        {
+          "key": "W4",
+          "text": "规模第一"
+        },
+        {
+          "key": "W5",
+          "text": "数量"
+        },
+        {
+          "key": "W6",
+          "text": "增长"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2"
+      ]
+    },
+    {
+      "id": "xigai-ch06-q32",
+      "chapterId": "ch06",
+      "type": "fill",
+      "stem": "我国社会主义基本经济制度包括公有制为主体多种所有制经济共同发展、按劳分配为主体多种分配方式并存和 ____。",
+      "segments": [
+        {
+          "text": "我国",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义基本经济制度",
+          "kind": "core"
+        },
+        {
+          "text": "包括公有制为主体多种所有制经济共同发展、按劳分配为主体多种分配方式并存",
+          "kind": "filler"
+        },
+        {
+          "text": "和 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "社会主义"
+        },
+        {
+          "key": "W2",
+          "text": "市场经济"
+        },
+        {
+          "key": "W3",
+          "text": "体制"
+        },
+        {
+          "key": "W4",
+          "text": "计划"
+        },
+        {
+          "key": "W5",
+          "text": "宏观"
+        },
+        {
+          "key": "W6",
+          "text": "调控"
+        },
+        {
+          "key": "W7",
+          "text": "治理"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
       ]
     },
     {
@@ -10125,6 +11440,114 @@
       ]
     },
     {
+      "id": "xigai-ch08-q27",
+      "chapterId": "ch08",
+      "type": "fill",
+      "stem": "走中国特色社会主义政治发展道路，必须坚持党的领导、人民当家作主和 ____ 有机统一。",
+      "segments": [
+        {
+          "text": "走",
+          "kind": "skeleton"
+        },
+        {
+          "text": "中国特色社会主义政治发展道路",
+          "kind": "core"
+        },
+        {
+          "text": "，必须坚持党的领导、人民当家作主和 ____ ",
+          "kind": "skeleton"
+        },
+        {
+          "text": "有机统一",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "依法"
+        },
+        {
+          "key": "W2",
+          "text": "治国"
+        },
+        {
+          "key": "W3",
+          "text": "以德"
+        },
+        {
+          "key": "W4",
+          "text": "从严"
+        },
+        {
+          "key": "W5",
+          "text": "治党"
+        },
+        {
+          "key": "W6",
+          "text": "依宪"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2"
+      ]
+    },
+    {
+      "id": "xigai-ch08-q28",
+      "chapterId": "ch08",
+      "type": "fill",
+      "stem": "我国社会主义民主是全过程人民民主，是最广泛、最真实、 ____ 的民主。",
+      "segments": [
+        {
+          "text": "我国社会主义民主是",
+          "kind": "filler"
+        },
+        {
+          "text": "全过程人民民主",
+          "kind": "core"
+        },
+        {
+          "text": "，是最广泛、最真实、 ____ 的民主。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "最"
+        },
+        {
+          "key": "W2",
+          "text": "管用"
+        },
+        {
+          "key": "W3",
+          "text": "完善"
+        },
+        {
+          "key": "W4",
+          "text": "直接"
+        },
+        {
+          "key": "W5",
+          "text": "根本"
+        },
+        {
+          "key": "W6",
+          "text": "有效"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2"
+      ]
+    },
+    {
       "id": "xigai-ch09-q01",
       "chapterId": "ch09",
       "type": "single",
@@ -11475,6 +12898,115 @@
       ],
       "answer": [
         "T"
+      ]
+    },
+    {
+      "id": "xigai-ch09-q32",
+      "chapterId": "ch09",
+      "type": "fill",
+      "stem": "全面推进依法治国的总目标是建设中国特色社会主义法治体系和建设 ____。",
+      "segments": [
+        {
+          "text": "全面推进",
+          "kind": "skeleton"
+        },
+        {
+          "text": "依法治国的总目标",
+          "kind": "core"
+        },
+        {
+          "text": "是建设中国特色社会主义法治体系和建设 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "社会主义"
+        },
+        {
+          "key": "W2",
+          "text": "法治"
+        },
+        {
+          "key": "W3",
+          "text": "国家"
+        },
+        {
+          "key": "W4",
+          "text": "法制"
+        },
+        {
+          "key": "W5",
+          "text": "现代化"
+        },
+        {
+          "key": "W6",
+          "text": "体系"
+        },
+        {
+          "key": "W7",
+          "text": "民主"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
+      "id": "xigai-ch09-q33",
+      "chapterId": "ch09",
+      "type": "fill",
+      "stem": "全面依法治国的基本方略要求推进科学立法、严格执法、公正司法和 ____。",
+      "segments": [
+        {
+          "text": "全面依法治国",
+          "kind": "core"
+        },
+        {
+          "text": "的基本方略要求推进",
+          "kind": "filler"
+        },
+        {
+          "text": "科学立法、严格执法、公正司法",
+          "kind": "core"
+        },
+        {
+          "text": "和 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "全民"
+        },
+        {
+          "key": "W2",
+          "text": "守法"
+        },
+        {
+          "key": "W3",
+          "text": "依法"
+        },
+        {
+          "key": "W4",
+          "text": "执政"
+        },
+        {
+          "key": "W5",
+          "text": "民主"
+        },
+        {
+          "key": "W6",
+          "text": "用法"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2"
       ]
     },
     {
@@ -12895,6 +14427,99 @@
       ]
     },
     {
+      "id": "xigai-ch10-q33",
+      "chapterId": "ch10",
+      "type": "judge",
+      "stem": "实现中华民族伟大复兴，不需要推动中华文化繁荣兴盛。",
+      "segments": [
+        {
+          "text": "实现中华民族伟大复兴，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "不需要",
+          "kind": "trap"
+        },
+        {
+          "text": "推动中华文化繁荣兴盛。",
+          "kind": "skeleton"
+        }
+      ],
+      "wrongSpan": "不需要",
+      "correction": "实现中华民族伟大复兴，{{必须}}推动中华文化繁荣兴盛（没有文化繁荣兴盛就没有中华民族伟大复兴）。",
+      "options": [
+        {
+          "key": "T",
+          "text": "正确"
+        },
+        {
+          "key": "F",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "F"
+      ]
+    },
+    {
+      "id": "xigai-ch10-q34",
+      "chapterId": "ch10",
+      "type": "fill",
+      "stem": "推动中华优秀传统文化焕发新时代生命力，必须坚持创造性转化和 ____。",
+      "segments": [
+        {
+          "text": "推动",
+          "kind": "skeleton"
+        },
+        {
+          "text": "中华优秀传统文化",
+          "kind": "core"
+        },
+        {
+          "text": "焕发新时代生命力，必须坚持",
+          "kind": "filler"
+        },
+        {
+          "text": "创造性转化",
+          "kind": "core"
+        },
+        {
+          "text": "和 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "创新性"
+        },
+        {
+          "key": "W2",
+          "text": "发展"
+        },
+        {
+          "key": "W3",
+          "text": "全面"
+        },
+        {
+          "key": "W4",
+          "text": "继承"
+        },
+        {
+          "key": "W5",
+          "text": "批判性"
+        },
+        {
+          "key": "W6",
+          "text": "改造"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2"
+      ]
+    },
+    {
       "id": "xigai-ch11-q01",
       "chapterId": "ch11",
       "type": "single",
@@ -14088,6 +15713,64 @@
       ]
     },
     {
+      "id": "xigai-ch11-q27",
+      "chapterId": "ch11",
+      "type": "fill",
+      "stem": "加强和创新社会治理，要完善党委领导、政府负责、社会协同、公众参与、 ____ 的社会治理体制。",
+      "segments": [
+        {
+          "text": "加强和创新",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会治理",
+          "kind": "core"
+        },
+        {
+          "text": "，要完善党委领导、政府负责、社会协同、公众参与、 ____ 的",
+          "kind": "filler"
+        },
+        {
+          "text": "社会治理体制",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "法治"
+        },
+        {
+          "key": "W2",
+          "text": "保障"
+        },
+        {
+          "key": "W3",
+          "text": "科技"
+        },
+        {
+          "key": "W4",
+          "text": "支撑"
+        },
+        {
+          "key": "W5",
+          "text": "民主"
+        },
+        {
+          "key": "W6",
+          "text": "协商"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2"
+      ]
+    },
+    {
       "id": "xigai-ch12-q01",
       "chapterId": "ch12",
       "type": "single",
@@ -15094,6 +16777,243 @@
       ],
       "answer": [
         "T"
+      ]
+    },
+    {
+      "id": "xigai-ch12-q24",
+      "chapterId": "ch12",
+      "type": "single",
+      "stem": "（ ）提出：“要像保护眼睛一样保护生态环境，像对待生命一样对待生态环境”。",
+      "segments": [
+        {
+          "text": "（ ）提出：“要",
+          "kind": "skeleton"
+        },
+        {
+          "text": "像保护眼睛一样保护生态环境",
+          "kind": "core"
+        },
+        {
+          "text": "，像对待生命一样对待生态环境”。",
+          "kind": "filler"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "邓小平"
+        },
+        {
+          "key": "B",
+          "text": "江泽民"
+        },
+        {
+          "key": "C",
+          "text": "胡锦涛"
+        },
+        {
+          "key": "D",
+          "text": "习近平"
+        }
+      ],
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "id": "xigai-ch12-q25",
+      "chapterId": "ch12",
+      "type": "single",
+      "stem": "（ ）是工业文明发展到一定阶段的产物。",
+      "segments": [
+        {
+          "text": "（ ）是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "工业文明发展到一定阶段",
+          "kind": "core"
+        },
+        {
+          "text": "的产物。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "农业文明"
+        },
+        {
+          "key": "B",
+          "text": "中华文明"
+        },
+        {
+          "key": "C",
+          "text": "生态文明"
+        },
+        {
+          "key": "D",
+          "text": "文明交流"
+        }
+      ],
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "id": "xigai-ch12-q26",
+      "chapterId": "ch12",
+      "type": "single",
+      "stem": "习近平指出：“（ ）是最公平的公共产品，是最普惠的民生福祉。”",
+      "segments": [
+        {
+          "text": "习近平指出：“（ ）是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "最公平的公共产品，是最普惠的民生福祉",
+          "kind": "core"
+        },
+        {
+          "text": "。”",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "一带一路"
+        },
+        {
+          "key": "B",
+          "text": "法律面前人人平等"
+        },
+        {
+          "key": "C",
+          "text": "良好的生态环境"
+        },
+        {
+          "key": "D",
+          "text": "按劳分配"
+        }
+      ],
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "id": "xigai-ch12-q27",
+      "chapterId": "ch12",
+      "type": "fill",
+      "stem": "习近平生态文明思想的核心理念之一，是坚持 ____。",
+      "segments": [
+        {
+          "text": "习近平生态文明思想",
+          "kind": "core"
+        },
+        {
+          "text": "的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "核心理念",
+          "kind": "core"
+        },
+        {
+          "text": "之一，是坚持 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "人与自然"
+        },
+        {
+          "key": "W2",
+          "text": "和谐"
+        },
+        {
+          "key": "W3",
+          "text": "共生"
+        },
+        {
+          "key": "W4",
+          "text": "共同"
+        },
+        {
+          "key": "W5",
+          "text": "发展"
+        },
+        {
+          "key": "W6",
+          "text": "优先"
+        },
+        {
+          "key": "W7",
+          "text": "保护"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
+      "id": "xigai-ch12-q28",
+      "chapterId": "ch12",
+      "type": "fill",
+      "stem": "深刻揭示经济发展与生态环境保护辩证关系的科学论断是 ____。",
+      "segments": [
+        {
+          "text": "深刻揭示",
+          "kind": "filler"
+        },
+        {
+          "text": "经济发展与生态环境保护辩证关系",
+          "kind": "core"
+        },
+        {
+          "text": "的科学论断是 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "绿水青山"
+        },
+        {
+          "key": "W2",
+          "text": "就是"
+        },
+        {
+          "key": "W3",
+          "text": "金山银山"
+        },
+        {
+          "key": "W4",
+          "text": "生态"
+        },
+        {
+          "key": "W5",
+          "text": "文明"
+        },
+        {
+          "key": "W6",
+          "text": "环境"
+        },
+        {
+          "key": "W7",
+          "text": "资源"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
       ]
     },
     {
@@ -16122,6 +18042,204 @@
       ]
     },
     {
+      "id": "xigai-ch13-q24",
+      "chapterId": "ch13",
+      "type": "single",
+      "stem": "（ ）将“坚持总体国家安全观”纳入新时代坚持和发展中国特色社会主义的基本方略，并写入党章。",
+      "segments": [
+        {
+          "text": "（ ）将",
+          "kind": "skeleton"
+        },
+        {
+          "text": "“坚持总体国家安全观”纳入新时代坚持和发展中国特色社会主义的基本方略，并写入党章",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "党的十八届三中全会"
+        },
+        {
+          "key": "B",
+          "text": "党的十九届六中全会"
+        },
+        {
+          "key": "C",
+          "text": "党的十九大"
+        },
+        {
+          "key": "D",
+          "text": "党的二十大"
+        }
+      ],
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "id": "xigai-ch13-q25",
+      "chapterId": "ch13",
+      "type": "single",
+      "stem": "维护意识形态安全，最主要是（ ）。",
+      "segments": [
+        {
+          "text": "维护",
+          "kind": "skeleton"
+        },
+        {
+          "text": "意识形态安全",
+          "kind": "core"
+        },
+        {
+          "text": "，最主要是（ ）。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "落实意识形态工作责任制"
+        },
+        {
+          "key": "B",
+          "text": "把意识形态工作的领导权、管理权、话语权牢牢掌握在党的手中"
+        },
+        {
+          "key": "C",
+          "text": "及时掌握意识形态形势和动态"
+        },
+        {
+          "key": "D",
+          "text": "坚持和巩固马克思主义在意识形态领域的指导地位"
+        }
+      ],
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "id": "xigai-ch13-q26",
+      "chapterId": "ch13",
+      "type": "single",
+      "stem": "维护制度安全，最主要是（ ）。",
+      "segments": [
+        {
+          "text": "维护",
+          "kind": "skeleton"
+        },
+        {
+          "text": "制度安全",
+          "kind": "core"
+        },
+        {
+          "text": "，最主要是（ ）。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "坚持和完善中国特色社会主义制度"
+        },
+        {
+          "key": "B",
+          "text": "坚持和完善人民代表大会制度"
+        },
+        {
+          "key": "C",
+          "text": "推进国家治理体系和治理能力现代化"
+        },
+        {
+          "key": "D",
+          "text": "全面深化改革"
+        }
+      ],
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "id": "xigai-ch13-q27",
+      "chapterId": "ch13",
+      "type": "multi",
+      "stem": "进入新时代，我国面临更为严峻复杂的国家安全形势，从内部环境来看，主要是（ ）。",
+      "segments": [
+        {
+          "text": "进入新时代，我国面临更为严峻复杂的国家安全形势，从",
+          "kind": "filler"
+        },
+        {
+          "text": "内部环境",
+          "kind": "core"
+        },
+        {
+          "text": "来看，主要是（ ）。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "重点领域关键环节改革任务仍然艰巨，科技创新能力存在卡点瓶颈"
+        },
+        {
+          "key": "B",
+          "text": "粮食、能源、资源、金融和产业链供应链安全面临重大考验"
+        },
+        {
+          "key": "C",
+          "text": "意识形态领域存在不少挑战，重点领域风险敞口加大"
+        },
+        {
+          "key": "D",
+          "text": "风险呈现形态更加复杂，既有显性风险又有隐性风险"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "xigai-ch13-q28",
+      "chapterId": "ch13",
+      "type": "judge",
+      "stem": "政治安全是立国之基，是国家生存和发展的基本条件。",
+      "segments": [
+        {
+          "text": "政治安全",
+          "kind": "trap"
+        },
+        {
+          "text": "是立国之基，是国家生存和发展的基本条件。",
+          "kind": "skeleton"
+        }
+      ],
+      "wrongSpan": "政治安全",
+      "correction": "应为：{{国土安全}}是立国之基，是国家生存和发展的基本条件（政治安全是国家安全的根本）。",
+      "options": [
+        {
+          "key": "T",
+          "text": "正确"
+        },
+        {
+          "key": "F",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "F"
+      ]
+    },
+    {
       "id": "xigai-ch14-q01",
       "chapterId": "ch14",
       "type": "single",
@@ -16917,6 +19035,90 @@
       ],
       "answer": [
         "T"
+      ]
+    },
+    {
+      "id": "xigai-ch14-q19",
+      "chapterId": "ch14",
+      "type": "judge",
+      "stem": "习近平强军思想深刻回答了“新时代建设一支什么样的强大人民军队、怎样建设强大人民军队”的时代课题。",
+      "segments": [
+        {
+          "text": "习近平强军思想",
+          "kind": "core"
+        },
+        {
+          "text": "深刻回答了“新时代建设一支什么样的强大人民军队、怎样建设强大人民军队”的时代课题。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "T",
+          "text": "正确"
+        },
+        {
+          "key": "F",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "T"
+      ]
+    },
+    {
+      "id": "xigai-ch14-q20",
+      "chapterId": "ch14",
+      "type": "fill",
+      "stem": "人民军队的建军之本、强军之魂是 ____。",
+      "segments": [
+        {
+          "text": "人民军队的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "建军之本、强军之魂",
+          "kind": "core"
+        },
+        {
+          "text": "是 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "党对"
+        },
+        {
+          "key": "W2",
+          "text": "人民军队的"
+        },
+        {
+          "key": "W3",
+          "text": "绝对领导"
+        },
+        {
+          "key": "W4",
+          "text": "相对"
+        },
+        {
+          "key": "W5",
+          "text": "全面"
+        },
+        {
+          "key": "W6",
+          "text": "军委"
+        },
+        {
+          "key": "W7",
+          "text": "指挥"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
       ]
     },
     {
@@ -19490,6 +21692,115 @@
       ]
     },
     {
+      "id": "xigai-ch16-q32",
+      "chapterId": "ch16",
+      "type": "fill",
+      "stem": "习近平外交思想坚持以维护世界和平、促进共同发展为宗旨，推动构建 ____。",
+      "segments": [
+        {
+          "text": "习近平外交思想",
+          "kind": "core"
+        },
+        {
+          "text": "坚持以维护世界和平、促进共同发展为宗旨，",
+          "kind": "filler"
+        },
+        {
+          "text": "推动构建",
+          "kind": "core"
+        },
+        {
+          "text": " ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "人类"
+        },
+        {
+          "key": "W2",
+          "text": "命运"
+        },
+        {
+          "key": "W3",
+          "text": "共同体"
+        },
+        {
+          "key": "W4",
+          "text": "全球"
+        },
+        {
+          "key": "W5",
+          "text": "利益"
+        },
+        {
+          "key": "W6",
+          "text": "伙伴"
+        },
+        {
+          "key": "W7",
+          "text": "关系"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
+      "id": "xigai-ch16-q33",
+      "chapterId": "ch16",
+      "type": "fill",
+      "stem": "构建人类命运共同体的世界愿景包括持久和平、普遍安全、共同繁荣、开放包容和 ____。",
+      "segments": [
+        {
+          "text": "构建",
+          "kind": "skeleton"
+        },
+        {
+          "text": "人类命运共同体的世界愿景",
+          "kind": "core"
+        },
+        {
+          "text": "包括持久和平、普遍安全、共同繁荣、开放包容和 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "清洁"
+        },
+        {
+          "key": "W2",
+          "text": "美丽"
+        },
+        {
+          "key": "W3",
+          "text": "绿色"
+        },
+        {
+          "key": "W4",
+          "text": "低碳"
+        },
+        {
+          "key": "W5",
+          "text": "和谐"
+        },
+        {
+          "key": "W6",
+          "text": "友好"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2"
+      ]
+    },
+    {
       "id": "xigai-ch17-q01",
       "chapterId": "ch17",
       "type": "single",
@@ -20681,6 +22992,184 @@
       ],
       "answer": [
         "T"
+      ]
+    },
+    {
+      "id": "xigai-ch17-q29",
+      "chapterId": "ch17",
+      "type": "single",
+      "stem": "（ ）是党的基础性建设。",
+      "segments": [
+        {
+          "text": "（ ）是党的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "基础性建设",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "思想建设"
+        },
+        {
+          "key": "B",
+          "text": "组织建设"
+        },
+        {
+          "key": "C",
+          "text": "作风建设"
+        },
+        {
+          "key": "D",
+          "text": "政治建设"
+        }
+      ],
+      "answer": [
+        "A"
+      ]
+    },
+    {
+      "id": "xigai-ch17-q30",
+      "chapterId": "ch17",
+      "type": "single",
+      "stem": "全面建设社会主义现代化国家、全面推进中华民族伟大复兴，关键在党，关键在（ ）。",
+      "segments": [
+        {
+          "text": "全面建设社会主义现代化国家、全面推进中华民族伟大复兴，",
+          "kind": "filler"
+        },
+        {
+          "text": "关键在党，关键在",
+          "kind": "core"
+        },
+        {
+          "text": "（ ）。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "全面深化改革"
+        },
+        {
+          "key": "B",
+          "text": "全面依法治国"
+        },
+        {
+          "key": "C",
+          "text": "全面建设社会主义现代化强国"
+        },
+        {
+          "key": "D",
+          "text": "全面从严治党"
+        }
+      ],
+      "answer": [
+        "D"
+      ]
+    },
+    {
+      "id": "xigai-ch17-q31",
+      "chapterId": "ch17",
+      "type": "judge",
+      "stem": "党的十八大以来，以习近平同志为核心的党中央把全面从严治党纳入“四个全面”战略布局，深入推进新时代党的建设新的伟大工程，提出一系列新理念新思想新战略，形成习近平关于党的建设的重要思想。",
+      "segments": [
+        {
+          "text": "党的十八大以来，以习近平同志为核心的党中央把全面从严治党纳入“四个全面”战略布局，深入推进新时代党的建设新的伟大工程，提出一系列新理念新思想新战略，形成",
+          "kind": "filler"
+        },
+        {
+          "text": "习近平关于党的建设的重要思想",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "T",
+          "text": "正确"
+        },
+        {
+          "key": "F",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "T"
+      ]
+    },
+    {
+      "id": "xigai-ch17-q32",
+      "chapterId": "ch17",
+      "type": "fill",
+      "stem": "新时代党的建设总要求明确指出，推进党的建设必须以 ____ 为统领。",
+      "segments": [
+        {
+          "text": "新时代",
+          "kind": "skeleton"
+        },
+        {
+          "text": "党的建设总要求",
+          "kind": "core"
+        },
+        {
+          "text": "明确指出，推进党的建设必须以 ____ 为",
+          "kind": "skeleton"
+        },
+        {
+          "text": "统领",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "党的"
+        },
+        {
+          "key": "W2",
+          "text": "政治"
+        },
+        {
+          "key": "W3",
+          "text": "建设"
+        },
+        {
+          "key": "W4",
+          "text": "思想"
+        },
+        {
+          "key": "W5",
+          "text": "组织"
+        },
+        {
+          "key": "W6",
+          "text": "作风"
+        },
+        {
+          "key": "W7",
+          "text": "制度"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
       ]
     }
   ]

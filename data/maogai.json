@@ -2,32 +2,32 @@
   "courseKey": "maogai",
   "courseTitle": "毛概",
   "version": "2026.12",
-  "totalQuestions": 211,
+  "totalQuestions": 238,
   "chapters": [
     {
       "id": "ch00",
       "title": "导论",
-      "questionCount": 19
+      "questionCount": 20
     },
     {
       "id": "ch01",
       "title": "第一章 毛泽东思想及其历史地位",
-      "questionCount": 26
+      "questionCount": 30
     },
     {
       "id": "ch02",
       "title": "第二章 新民主主义革命理论",
-      "questionCount": 23
+      "questionCount": 28
     },
     {
       "id": "ch03",
       "title": "第三章 社会主义改造理论",
-      "questionCount": 21
+      "questionCount": 24
     },
     {
       "id": "ch04",
       "title": "第四章 社会主义建设道路初步探索",
-      "questionCount": 35
+      "questionCount": 38
     },
     {
       "id": "ch05",
@@ -37,17 +37,17 @@
     {
       "id": "ch06",
       "title": "第六章 邓小平理论",
-      "questionCount": 25
+      "questionCount": 28
     },
     {
       "id": "ch07",
       "title": "第七章 “三个代表”重要思想",
-      "questionCount": 21
+      "questionCount": 25
     },
     {
       "id": "ch08",
       "title": "第八章 科学发展观",
-      "questionCount": 21
+      "questionCount": 25
     }
   ],
   "questions": [
@@ -894,6 +894,41 @@
       ],
       "wrongSpan": "改革开放和社会主义现代化建设新时期",
       "correction": "毛泽东思想形成和发展于{{新民主主义革命、社会主义革命和建设时期}}（改革开放新时期形成的是中国特色社会主义理论体系）。",
+      "options": [
+        {
+          "key": "T",
+          "text": "正确"
+        },
+        {
+          "key": "F",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "F"
+      ]
+    },
+    {
+      "id": "maogai-ch00-q20",
+      "chapterId": "ch00",
+      "type": "judge",
+      "stem": "毛泽东思想形成于社会主义革命和建设时期。",
+      "segments": [
+        {
+          "text": "毛泽东思想形成于",
+          "kind": "skeleton"
+        },
+        {
+          "text": "社会主义革命和建设时期",
+          "kind": "trap"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
+      "wrongSpan": "社会主义革命和建设时期",
+      "correction": "毛泽东思想形成于{{土地革命战争时期}}，在抗日战争时期趋于成熟（而非社会主义革命和建设时期）。",
       "options": [
         {
           "key": "T",
@@ -2051,6 +2086,238 @@
       ]
     },
     {
+      "id": "maogai-ch01-q27",
+      "chapterId": "ch01",
+      "type": "fill",
+      "stem": "毛泽东思想产生和形成的实践基础是 ____。",
+      "segments": [
+        {
+          "text": "毛泽东思想",
+          "kind": "core"
+        },
+        {
+          "text": "产生和形成的",
+          "kind": "filler"
+        },
+        {
+          "text": "实践基础",
+          "kind": "core"
+        },
+        {
+          "text": "是 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "中国共产党"
+        },
+        {
+          "key": "W2",
+          "text": "领导的"
+        },
+        {
+          "key": "W3",
+          "text": "人民革命"
+        },
+        {
+          "key": "W4",
+          "text": "工人运动"
+        },
+        {
+          "key": "W5",
+          "text": "新文化运动"
+        },
+        {
+          "key": "W6",
+          "text": "武装斗争"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
+      "id": "maogai-ch01-q28",
+      "chapterId": "ch01",
+      "type": "fill",
+      "stem": "毛泽东思想产生和形成的思想理论条件是新文化运动的兴起和 ____。",
+      "segments": [
+        {
+          "text": "毛泽东思想",
+          "kind": "core"
+        },
+        {
+          "text": "产生和形成的",
+          "kind": "filler"
+        },
+        {
+          "text": "思想理论条件",
+          "kind": "core"
+        },
+        {
+          "text": "是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "新文化运动的兴起",
+          "kind": "core"
+        },
+        {
+          "text": "和 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "马克思列宁主义"
+        },
+        {
+          "key": "W2",
+          "text": "的传入"
+        },
+        {
+          "key": "W3",
+          "text": "和传播"
+        },
+        {
+          "key": "W4",
+          "text": "社会主义"
+        },
+        {
+          "key": "W5",
+          "text": "启蒙运动"
+        },
+        {
+          "key": "W6",
+          "text": "十月革命"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
+      "id": "maogai-ch01-q29",
+      "chapterId": "ch01",
+      "type": "fill",
+      "stem": "贯穿毛泽东思想各个组成部分、作为活的灵魂中思想路线核心的是 ____。",
+      "segments": [
+        {
+          "text": "贯穿毛泽东思想各个组成部分、作为",
+          "kind": "filler"
+        },
+        {
+          "text": "活的灵魂",
+          "kind": "core"
+        },
+        {
+          "text": "中",
+          "kind": "skeleton"
+        },
+        {
+          "text": "思想路线核心",
+          "kind": "core"
+        },
+        {
+          "text": "的是 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "一切"
+        },
+        {
+          "key": "W2",
+          "text": "从实际"
+        },
+        {
+          "key": "W3",
+          "text": "出发"
+        },
+        {
+          "key": "W4",
+          "text": "依靠"
+        },
+        {
+          "key": "W5",
+          "text": "为了"
+        },
+        {
+          "key": "W6",
+          "text": "群众"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
+      "id": "maogai-ch01-q30",
+      "chapterId": "ch01",
+      "type": "fill",
+      "stem": "毛泽东思想的历史地位之一，是马克思主义中国化 ____。",
+      "segments": [
+        {
+          "text": "毛泽东思想",
+          "kind": "core"
+        },
+        {
+          "text": "的历史地位之一，是",
+          "kind": "skeleton"
+        },
+        {
+          "text": "马克思主义中国化",
+          "kind": "core"
+        },
+        {
+          "text": " ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "第一个"
+        },
+        {
+          "key": "W2",
+          "text": "重大"
+        },
+        {
+          "key": "W3",
+          "text": "理论成果"
+        },
+        {
+          "key": "W4",
+          "text": "第二个"
+        },
+        {
+          "key": "W5",
+          "text": "科学指南"
+        },
+        {
+          "key": "W6",
+          "text": "最新"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
       "id": "maogai-ch02-q01",
       "chapterId": "ch02",
       "type": "single",
@@ -3116,6 +3383,304 @@
       ]
     },
     {
+      "id": "maogai-ch02-q24",
+      "chapterId": "ch02",
+      "type": "fill",
+      "stem": "新民主主义革命理论的核心问题和中国革命的中心问题是 ____。",
+      "segments": [
+        {
+          "text": "新民主主义革命理论",
+          "kind": "core"
+        },
+        {
+          "text": "的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "核心问题",
+          "kind": "core"
+        },
+        {
+          "text": "和",
+          "kind": "skeleton"
+        },
+        {
+          "text": "中国革命的中心问题",
+          "kind": "core"
+        },
+        {
+          "text": "是 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "无产阶级"
+        },
+        {
+          "key": "W2",
+          "text": "的"
+        },
+        {
+          "key": "W3",
+          "text": "领导权"
+        },
+        {
+          "key": "W4",
+          "text": "资产阶级"
+        },
+        {
+          "key": "W5",
+          "text": "工农联盟"
+        },
+        {
+          "key": "W6",
+          "text": "政权"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
+      "id": "maogai-ch02-q25",
+      "chapterId": "ch02",
+      "type": "fill",
+      "stem": "无产阶级实现对各革命阶级领导的关键，是建立以 ____ 为基础的广泛的统一战线。",
+      "segments": [
+        {
+          "text": "无产阶级实现对各革命阶级领导的关键，是",
+          "kind": "filler"
+        },
+        {
+          "text": "建立以 ____ 为基础的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "广泛的统一战线",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "工农"
+        },
+        {
+          "key": "W2",
+          "text": "联盟"
+        },
+        {
+          "key": "W3",
+          "text": "工人"
+        },
+        {
+          "key": "W4",
+          "text": "阶级"
+        },
+        {
+          "key": "W5",
+          "text": "统一"
+        },
+        {
+          "key": "W6",
+          "text": "战线"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2"
+      ]
+    },
+    {
+      "id": "maogai-ch02-q26",
+      "chapterId": "ch02",
+      "type": "fill",
+      "stem": "无产阶级保持在民主革命中的领导权，在武装力量建设上必须坚持 ____ 的原则。",
+      "segments": [
+        {
+          "text": "无产阶级保持在民主革命中的领导权，在",
+          "kind": "filler"
+        },
+        {
+          "text": "武装力量建设",
+          "kind": "core"
+        },
+        {
+          "text": "上必须坚持 ____ 的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "原则",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "党"
+        },
+        {
+          "key": "W2",
+          "text": "指挥"
+        },
+        {
+          "key": "W3",
+          "text": "枪"
+        },
+        {
+          "key": "W4",
+          "text": "军委"
+        },
+        {
+          "key": "W5",
+          "text": "群众"
+        },
+        {
+          "key": "W6",
+          "text": "路线"
+        },
+        {
+          "key": "W7",
+          "text": "统一"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
+      "id": "maogai-ch02-q27",
+      "chapterId": "ch02",
+      "type": "fill",
+      "stem": "新民主主义文化是无产阶级领导的人民大众的反帝反封建的文化，即 ____ 的文化。",
+      "segments": [
+        {
+          "text": "新民主主义文化",
+          "kind": "core"
+        },
+        {
+          "text": "是无产阶级领导的人民大众的",
+          "kind": "filler"
+        },
+        {
+          "text": "反帝反封建",
+          "kind": "core"
+        },
+        {
+          "text": "的文化，即 ____ 的文化。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "民族的"
+        },
+        {
+          "key": "W2",
+          "text": "科学的"
+        },
+        {
+          "key": "W3",
+          "text": "大众"
+        },
+        {
+          "key": "W4",
+          "text": "民主的"
+        },
+        {
+          "key": "W5",
+          "text": "先进的"
+        },
+        {
+          "key": "W6",
+          "text": "革命的"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
+      "id": "maogai-ch02-q28",
+      "chapterId": "ch02",
+      "type": "fill",
+      "stem": "中国共产党在革命斗争中形成、作为掌握统一战线和武装斗争这两个武器之关键的法宝是 ____。",
+      "segments": [
+        {
+          "text": "中国共产党在革命斗争中形成、作为",
+          "kind": "filler"
+        },
+        {
+          "text": "掌握统一战线和武装斗争",
+          "kind": "core"
+        },
+        {
+          "text": "这两个武器之",
+          "kind": "skeleton"
+        },
+        {
+          "text": "关键的法宝",
+          "kind": "core"
+        },
+        {
+          "text": "是 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "加强"
+        },
+        {
+          "key": "W2",
+          "text": "党的"
+        },
+        {
+          "key": "W3",
+          "text": "建设"
+        },
+        {
+          "key": "W4",
+          "text": "坚持"
+        },
+        {
+          "key": "W5",
+          "text": "武装"
+        },
+        {
+          "key": "W6",
+          "text": "斗争"
+        },
+        {
+          "key": "W7",
+          "text": "作风"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
       "id": "maogai-ch03-q01",
       "chapterId": "ch03",
       "type": "single",
@@ -4053,6 +4618,185 @@
       ],
       "answer": [
         "T"
+      ]
+    },
+    {
+      "id": "maogai-ch03-q22",
+      "chapterId": "ch03",
+      "type": "fill",
+      "stem": "我国新民主主义社会属于社会主义体系，是逐步过渡到社会主义社会的 ____。",
+      "segments": [
+        {
+          "text": "我国",
+          "kind": "skeleton"
+        },
+        {
+          "text": "新民主主义社会",
+          "kind": "core"
+        },
+        {
+          "text": "属于社会主义体系，是",
+          "kind": "filler"
+        },
+        {
+          "text": "逐步过渡到社会主义社会",
+          "kind": "core"
+        },
+        {
+          "text": "的 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "过渡"
+        },
+        {
+          "key": "W2",
+          "text": "性质的"
+        },
+        {
+          "key": "W3",
+          "text": "社会"
+        },
+        {
+          "key": "W4",
+          "text": "初级"
+        },
+        {
+          "key": "W5",
+          "text": "阶段"
+        },
+        {
+          "key": "W6",
+          "text": "发达"
+        },
+        {
+          "key": "W7",
+          "text": "现代"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
+      "id": "maogai-ch03-q23",
+      "chapterId": "ch03",
+      "type": "fill",
+      "stem": "党在过渡时期的总路线要求逐步实现国家的 ____，并逐步实现三大改造。",
+      "segments": [
+        {
+          "text": "党在",
+          "kind": "skeleton"
+        },
+        {
+          "text": "过渡时期的总路线",
+          "kind": "core"
+        },
+        {
+          "text": "要求逐步实现国家的 ____，并逐步实现",
+          "kind": "skeleton"
+        },
+        {
+          "text": "三大改造",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "社会主义"
+        },
+        {
+          "key": "W2",
+          "text": "工业化"
+        },
+        {
+          "key": "W3",
+          "text": "农业"
+        },
+        {
+          "key": "W4",
+          "text": "现代化"
+        },
+        {
+          "key": "W5",
+          "text": "资本主义"
+        },
+        {
+          "key": "W6",
+          "text": "改造"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2"
+      ]
+    },
+    {
+      "id": "maogai-ch03-q24",
+      "chapterId": "ch03",
+      "type": "fill",
+      "stem": "我国对农业、手工业和资本主义工商业的社会主义改造，坚持与工业化建设 ____。",
+      "segments": [
+        {
+          "text": "我国对农业、手工业和资本主义工商业的",
+          "kind": "filler"
+        },
+        {
+          "text": "社会主义改造",
+          "kind": "core"
+        },
+        {
+          "text": "，坚持与",
+          "kind": "skeleton"
+        },
+        {
+          "text": "工业化建设",
+          "kind": "core"
+        },
+        {
+          "text": " ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "同时"
+        },
+        {
+          "key": "W2",
+          "text": "并举"
+        },
+        {
+          "key": "W3",
+          "text": "先后"
+        },
+        {
+          "key": "W4",
+          "text": "分开"
+        },
+        {
+          "key": "W5",
+          "text": "替代"
+        },
+        {
+          "key": "W6",
+          "text": "逐步"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2"
       ]
     },
     {
@@ -5635,6 +6379,184 @@
       ],
       "answer": [
         "T"
+      ]
+    },
+    {
+      "id": "maogai-ch04-q36",
+      "chapterId": "ch04",
+      "type": "fill",
+      "stem": "毛泽东在《论十大关系》中提出的党关于社会主义建设的一个极为重要的基本方针是 ____。",
+      "segments": [
+        {
+          "text": "毛泽东在",
+          "kind": "filler"
+        },
+        {
+          "text": "《论十大关系》",
+          "kind": "core"
+        },
+        {
+          "text": "中提出的党关于社会主义建设的一个极为重要的",
+          "kind": "filler"
+        },
+        {
+          "text": "基本方针",
+          "kind": "core"
+        },
+        {
+          "text": "是 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "调动"
+        },
+        {
+          "key": "W2",
+          "text": "一切"
+        },
+        {
+          "key": "W3",
+          "text": "积极因素"
+        },
+        {
+          "key": "W4",
+          "text": "团结"
+        },
+        {
+          "key": "W5",
+          "text": "全部"
+        },
+        {
+          "key": "W6",
+          "text": "主要矛盾"
+        },
+        {
+          "key": "W7",
+          "text": "发展"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
+      "id": "maogai-ch04-q37",
+      "chapterId": "ch04",
+      "type": "fill",
+      "stem": "毛泽东在初步探索中强调正确处理重工业、轻工业和农业的关系，核心思想是 ____。",
+      "segments": [
+        {
+          "text": "毛泽东在初步探索中强调正确处理",
+          "kind": "filler"
+        },
+        {
+          "text": "重工业、轻工业和农业",
+          "kind": "core"
+        },
+        {
+          "text": "的关系，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "核心思想",
+          "kind": "core"
+        },
+        {
+          "text": "是 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "走"
+        },
+        {
+          "key": "W2",
+          "text": "中国"
+        },
+        {
+          "key": "W3",
+          "text": "工业化"
+        },
+        {
+          "key": "W4",
+          "text": "道路"
+        },
+        {
+          "key": "W5",
+          "text": "社会主义"
+        },
+        {
+          "key": "W6",
+          "text": "农业"
+        },
+        {
+          "key": "W7",
+          "text": "发展"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3",
+        "W4"
+      ]
+    },
+    {
+      "id": "maogai-ch04-q38",
+      "chapterId": "ch04",
+      "type": "fill",
+      "stem": "初步探索中，党关于正确认识和处理社会主义社会矛盾的重要理论，明确提出了 ____ 的理论。",
+      "segments": [
+        {
+          "text": "初步探索中，党关于正确认识和处理",
+          "kind": "filler"
+        },
+        {
+          "text": "社会主义社会矛盾",
+          "kind": "core"
+        },
+        {
+          "text": "的重要理论，明确提出了 ____ 的理论。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "两类"
+        },
+        {
+          "key": "W2",
+          "text": "不同性质"
+        },
+        {
+          "key": "W3",
+          "text": "矛盾"
+        },
+        {
+          "key": "W4",
+          "text": "敌我"
+        },
+        {
+          "key": "W5",
+          "text": "主要"
+        },
+        {
+          "key": "W6",
+          "text": "基本"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
       ]
     },
     {
@@ -7692,6 +8614,196 @@
       ]
     },
     {
+      "id": "maogai-ch06-q26",
+      "chapterId": "ch06",
+      "type": "fill",
+      "stem": "邓小平理论形成的时代背景，是 ____ 成为时代主题。",
+      "segments": [
+        {
+          "text": "邓小平理论",
+          "kind": "core"
+        },
+        {
+          "text": "形成的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "时代背景",
+          "kind": "core"
+        },
+        {
+          "text": "，是 ____ 成为",
+          "kind": "skeleton"
+        },
+        {
+          "text": "时代主题",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "和平"
+        },
+        {
+          "key": "W2",
+          "text": "与"
+        },
+        {
+          "key": "W3",
+          "text": "发展"
+        },
+        {
+          "key": "W4",
+          "text": "战争"
+        },
+        {
+          "key": "W5",
+          "text": "革命"
+        },
+        {
+          "key": "W6",
+          "text": "合作"
+        },
+        {
+          "key": "W7",
+          "text": "共赢"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
+      "id": "maogai-ch06-q27",
+      "chapterId": "ch06",
+      "type": "fill",
+      "stem": "贯彻党在社会主义初级阶段的基本路线不动摇，关键是坚持 ____ 不动摇。",
+      "segments": [
+        {
+          "text": "贯彻党在社会主义初级阶段的",
+          "kind": "filler"
+        },
+        {
+          "text": "基本路线",
+          "kind": "core"
+        },
+        {
+          "text": "不动摇，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "关键",
+          "kind": "core"
+        },
+        {
+          "text": "是坚持 ____ 不动摇。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "以"
+        },
+        {
+          "key": "W2",
+          "text": "经济建设"
+        },
+        {
+          "key": "W3",
+          "text": "为"
+        },
+        {
+          "key": "W4",
+          "text": "中心"
+        },
+        {
+          "key": "W5",
+          "text": "政治"
+        },
+        {
+          "key": "W6",
+          "text": "改革"
+        },
+        {
+          "key": "W7",
+          "text": "四项"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3",
+        "W4"
+      ]
+    },
+    {
+      "id": "maogai-ch06-q28",
+      "chapterId": "ch06",
+      "type": "fill",
+      "stem": "在党的基本路线“两个基本点”中，作为立国之本、改革开放健康发展保证的是 ____。",
+      "segments": [
+        {
+          "text": "在党的基本路线“两个基本点”中，作为",
+          "kind": "filler"
+        },
+        {
+          "text": "立国之本",
+          "kind": "core"
+        },
+        {
+          "text": "、",
+          "kind": "skeleton"
+        },
+        {
+          "text": "改革开放健康发展保证",
+          "kind": "core"
+        },
+        {
+          "text": "的是 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "坚持"
+        },
+        {
+          "key": "W2",
+          "text": "四项"
+        },
+        {
+          "key": "W3",
+          "text": "基本原则"
+        },
+        {
+          "key": "W4",
+          "text": "扩大"
+        },
+        {
+          "key": "W5",
+          "text": "改革开放"
+        },
+        {
+          "key": "W6",
+          "text": "经济建设"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
       "id": "maogai-ch07-q01",
       "chapterId": "ch07",
       "type": "single",
@@ -8607,6 +9719,201 @@
       ],
       "answer": [
         "F"
+      ]
+    },
+    {
+      "id": "maogai-ch07-q22",
+      "chapterId": "ch07",
+      "type": "single",
+      "stem": "江泽民指出，“三个代表”要求，是我们党的（ ）。",
+      "segments": [
+        {
+          "text": "江泽民指出，",
+          "kind": "filler"
+        },
+        {
+          "text": "“三个代表”要求",
+          "kind": "core"
+        },
+        {
+          "text": "，是我们党的（ ）。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "立党之根、执政之本、力量之基"
+        },
+        {
+          "key": "B",
+          "text": "立国之本、立党之基、力量之源"
+        },
+        {
+          "key": "C",
+          "text": "立党之本、执政之基、力量之源"
+        },
+        {
+          "key": "D",
+          "text": "立国之根、立党之基、力量之基"
+        }
+      ],
+      "answer": [
+        "C"
+      ]
+    },
+    {
+      "id": "maogai-ch07-q23",
+      "chapterId": "ch07",
+      "type": "fill",
+      "stem": "“三个代表”重要思想核心观点要求，中国共产党要始终代表中国 ____ 的发展要求。",
+      "segments": [
+        {
+          "text": "“三个代表”重要思想",
+          "kind": "core"
+        },
+        {
+          "text": "核心观点要求，中国共产党要始终代表中国 ____ 的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "发展要求",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "先进"
+        },
+        {
+          "key": "W2",
+          "text": "生产力"
+        },
+        {
+          "key": "W3",
+          "text": "落后"
+        },
+        {
+          "key": "W4",
+          "text": "先进文化"
+        },
+        {
+          "key": "W5",
+          "text": "根本利益"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2"
+      ]
+    },
+    {
+      "id": "maogai-ch07-q24",
+      "chapterId": "ch07",
+      "type": "fill",
+      "stem": "“三个代表”重要思想核心观点要求，中国共产党要始终代表中国 ____ 的前进方向。",
+      "segments": [
+        {
+          "text": "“三个代表”重要思想",
+          "kind": "core"
+        },
+        {
+          "text": "核心观点要求，中国共产党要始终代表中国 ____ 的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "前进方向",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "先进"
+        },
+        {
+          "key": "W2",
+          "text": "文化"
+        },
+        {
+          "key": "W3",
+          "text": "经济"
+        },
+        {
+          "key": "W4",
+          "text": "生产关系"
+        },
+        {
+          "key": "W5",
+          "text": "根本利益"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2"
+      ]
+    },
+    {
+      "id": "maogai-ch07-q25",
+      "chapterId": "ch07",
+      "type": "fill",
+      "stem": "“三个代表”重要思想核心观点要求，中国共产党要始终代表中国 ____ 的根本利益。",
+      "segments": [
+        {
+          "text": "“三个代表”重要思想",
+          "kind": "core"
+        },
+        {
+          "text": "核心观点要求，中国共产党要始终代表中国 ____ 的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "根本利益",
+          "kind": "core"
+        },
+        {
+          "text": "。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "最广大"
+        },
+        {
+          "key": "W2",
+          "text": "人民"
+        },
+        {
+          "key": "W3",
+          "text": "工人阶级"
+        },
+        {
+          "key": "W4",
+          "text": "全体"
+        },
+        {
+          "key": "W5",
+          "text": "公民"
+        },
+        {
+          "key": "W6",
+          "text": "群众"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2"
       ]
     },
     {
@@ -9531,6 +10838,212 @@
       ],
       "answer": [
         "T"
+      ]
+    },
+    {
+      "id": "maogai-ch08-q22",
+      "chapterId": "ch08",
+      "type": "judge",
+      "stem": "科学发展观是在深刻把握我国基本国情和新的阶段性特征的基础上形成和发展起来的。",
+      "segments": [
+        {
+          "text": "科学发展观是在深刻把握",
+          "kind": "skeleton"
+        },
+        {
+          "text": "我国基本国情和新的阶段性特征",
+          "kind": "core"
+        },
+        {
+          "text": "的基础上形成和发展起来的。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "T",
+          "text": "正确"
+        },
+        {
+          "key": "F",
+          "text": "错误"
+        }
+      ],
+      "answer": [
+        "T"
+      ]
+    },
+    {
+      "id": "maogai-ch08-q23",
+      "chapterId": "ch08",
+      "type": "fill",
+      "stem": "科学发展观的第一要务是发展，核心立场是 ____。",
+      "segments": [
+        {
+          "text": "科学发展观",
+          "kind": "core"
+        },
+        {
+          "text": "的第一要务是发展，",
+          "kind": "skeleton"
+        },
+        {
+          "text": "核心立场",
+          "kind": "core"
+        },
+        {
+          "text": "是 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "以"
+        },
+        {
+          "key": "W2",
+          "text": "人"
+        },
+        {
+          "key": "W3",
+          "text": "为"
+        },
+        {
+          "key": "W4",
+          "text": "本"
+        },
+        {
+          "key": "W5",
+          "text": "民"
+        },
+        {
+          "key": "W6",
+          "text": "经济"
+        },
+        {
+          "key": "W7",
+          "text": "生态"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3",
+        "W4"
+      ]
+    },
+    {
+      "id": "maogai-ch08-q24",
+      "chapterId": "ch08",
+      "type": "fill",
+      "stem": "科学发展观的基本要求是 ____。",
+      "segments": [
+        {
+          "text": "科学发展观",
+          "kind": "core"
+        },
+        {
+          "text": "的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "基本要求",
+          "kind": "core"
+        },
+        {
+          "text": "是 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "全面"
+        },
+        {
+          "key": "W2",
+          "text": "协调"
+        },
+        {
+          "key": "W3",
+          "text": "可持续"
+        },
+        {
+          "key": "W4",
+          "text": "统筹"
+        },
+        {
+          "key": "W5",
+          "text": "兼顾"
+        },
+        {
+          "key": "W6",
+          "text": "高速"
+        },
+        {
+          "key": "W7",
+          "text": "优先"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2",
+        "W3"
+      ]
+    },
+    {
+      "id": "maogai-ch08-q25",
+      "chapterId": "ch08",
+      "type": "fill",
+      "stem": "科学发展观最鲜明的精神实质是解放思想、实事求是、与时俱进和 ____。",
+      "segments": [
+        {
+          "text": "科学发展观",
+          "kind": "core"
+        },
+        {
+          "text": "最鲜明的",
+          "kind": "skeleton"
+        },
+        {
+          "text": "精神实质",
+          "kind": "core"
+        },
+        {
+          "text": "是解放思想、实事求是、与时俱进和 ____。",
+          "kind": "skeleton"
+        }
+      ],
+      "options": [
+        {
+          "key": "W1",
+          "text": "求真"
+        },
+        {
+          "key": "W2",
+          "text": "务实"
+        },
+        {
+          "key": "W3",
+          "text": "开拓"
+        },
+        {
+          "key": "W4",
+          "text": "创新"
+        },
+        {
+          "key": "W5",
+          "text": "敢于"
+        },
+        {
+          "key": "W6",
+          "text": "担当"
+        }
+      ],
+      "answer": [
+        "W1",
+        "W2"
       ]
     }
   ]
