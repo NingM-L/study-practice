@@ -277,7 +277,11 @@
           metaColorScheme.setAttribute('content', isDark ? 'dark' : 'only light');
         }
         if (metaThemeColor) {
-          metaThemeColor.setAttribute('content', isDark ? '#15171C' : '#F6F6F3');
+          var isPixel = document.documentElement.dataset.skin === 'pixel';
+          metaThemeColor.setAttribute(
+            'content',
+            isPixel ? (isDark ? '#131833' : '#EFE6D1') : (isDark ? '#15171C' : '#F6F6F3')
+          );
         }
         try {
           if (window.StudyAppBridge && typeof window.StudyAppBridge.setSystemBarTheme === 'function') {
@@ -286,12 +290,15 @@
         } catch (_) {}
       }
       try {
+        var savedSkin = localStorage.getItem('study-practice:skin');
+        document.documentElement.dataset.skin = savedSkin === 'pixel' ? 'pixel' : 'classic';
         var saved = localStorage.getItem('study-practice:theme');
         var dark = saved === 'dark' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
         applyBootTheme(dark);
         var savedAccent = localStorage.getItem('study-practice:accent');
         document.documentElement.dataset.accent = savedAccent === 'rose' ? 'rose' : 'blue';
       } catch (_) {
+        document.documentElement.dataset.skin = 'classic';
         applyBootTheme(false);
         document.documentElement.dataset.accent = 'blue';
       }
@@ -318,8 +325,8 @@
       );
     })();
   </script>
-  <script type="module" crossorigin src="/study-practice/assets/index-LRDFd9nn.js"></script>
-  <link rel="stylesheet" crossorigin href="/study-practice/assets/index-PoiVkWll.css">
+  <script type="module" crossorigin src="/study-practice/assets/index-CjyQ-Q1_.js"></script>
+  <link rel="stylesheet" crossorigin href="/study-practice/assets/index-uREb45NG.css">
 </head>
 <body>
   <a href="#main-content" class="skip-link">跳至主要内容</a>
