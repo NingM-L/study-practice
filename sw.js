@@ -110,6 +110,7 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+  if (url.pathname.includes('/functions/v1/')) return;
 
   const basePath = getBasePath();
   if (!url.pathname.startsWith(basePath)) return;
