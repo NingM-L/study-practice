@@ -3,6 +3,20 @@ const SHELL_CACHE = 'study-practice-shell-v1';
 const ASSETS_CACHE = 'study-practice-assets-v1';
 const DATA_CACHE = 'study-practice-data-v1';
 const ACTIVE_CACHES = new Set([SHELL_CACHE, ASSETS_CACHE, DATA_CACHE]);
+const NETWORK_FALLBACK_TIMEOUT_MS = 2500;
+
+async function fetchWithTimeout(request, init, timeoutMs) {
+  if (!timeoutMs || typeof AbortController === 'undefined') {
+    return fetch(request, init);
+  }
+  const controller = new AbortController();
+  const timerId = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    return await fetch(request, { ...(init || {}), signal: controller.signal });
+  } finally {
+    clearTimeout(timerId);
+  }
+}
 
 function getBasePath() {
   try {
@@ -35,15 +49,22 @@ self.addEventListener('activate', (event) => {
 
 async function networkFirstShell(request) {
   const shellUrl = getShellUrl();
+  const cached = (await caches.match(request)) || (await caches.match(shellUrl));
   try {
-    const response = await fetch(request, { cache: 'no-cache' });
+    const response = await fetchWithTimeout(
+      request,
+      { cache: 'no-cache' },
+      cached ? NETWORK_FALLBACK_TIMEOUT_MS : 0,
+    );
     if (response && response.ok && response.type === 'basic') {
       const cache = await caches.open(SHELL_CACHE);
       await cache.put(shellUrl, response.clone());
     }
+    if (response && !response.ok && cached) {
+      return cached;
+    }
     return response;
   } catch {
-    const cached = (await caches.match(request)) || (await caches.match(shellUrl));
     if (cached) return cached;
     throw new Error('Offline and no cached shell available');
   }
@@ -61,18 +82,24 @@ async function cacheFirstAsset(request) {
 }
 
 async function networkFirstData(request) {
+  const cached =
+    (await caches.match(request)) || (await caches.match(request, { ignoreSearch: true }));
   try {
-    const response = await fetch(request);
+    const response = await fetchWithTimeout(
+      request,
+      undefined,
+      cached ? NETWORK_FALLBACK_TIMEOUT_MS : 0,
+    );
     if (response && response.ok && response.type === 'basic') {
       const cache = await caches.open(DATA_CACHE);
       await cache.put(request, response.clone());
     }
+    if (response && !response.ok && cached) {
+      return cached;
+    }
     return response;
   } catch {
-    const exact = await caches.match(request);
-    if (exact) return exact;
-    const byPath = await caches.match(request, { ignoreSearch: true });
-    if (byPath) return byPath;
+    if (cached) return cached;
     throw new Error('Offline and no cached data available');
   }
 }
