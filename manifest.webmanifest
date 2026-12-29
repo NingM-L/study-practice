@@ -2,7 +2,7 @@
   "id": "/study-practice/",
   "name": "刷题本",
   "short_name": "刷题本",
-  "description": "毛概、习概多科目极简护眼刷题本，支持模拟考试、自动续刷、错题攻克与学习统计。",
+  "description": "习概极简护眼刷题本，支持模拟考试、自动续刷、错题攻克与学习统计。",
   "start_url": "/study-practice/",
   "scope": "/study-practice/",
   "display": "standalone",
