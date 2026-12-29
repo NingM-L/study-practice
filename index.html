@@ -48,7 +48,7 @@ html[data-skin="pixel"] .boot-splash{background:var(--sp-bg);background-image:li
 html[data-skin="pixel"] .sp-emblem,html[data-skin="pixel"] .sp-title,html[data-skin="pixel"] .sp-pill{display:none}
 html[data-skin="pixel"] .sp-canvas{image-rendering:pixelated;image-rendering:crisp-edges}
 html[data-skin="pixel"] .boot-splash.is-exiting{transition:opacity 320ms cubic-bezier(.22,1,.36,1);opacity:0;transform:none}
-.skip-link{position:fixed;left:12px;top:8px;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%)}
+.skip-link{position:fixed;left:12px;top:8px;padding:8px 14px;transform:translate3d(0,-160%,0);opacity:0;pointer-events:none}
 #app:empty{min-height:100dvh}
 .boot-splash{--sp-dur:1600ms;position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;background:var(--sp-bg);color:var(--sp-text);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Segoe UI',Roboto,sans-serif;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-tap-highlight-color:transparent;padding:0 env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
 .boot-splash.is-exiting{pointer-events:none;transition:opacity 360ms cubic-bezier(.22,1,.36,1),transform 360ms cubic-bezier(.22,1,.36,1);opacity:0;transform:scale3d(1.028,1.028,1)}
@@ -80,6 +80,14 @@ window.__shuaMask=M;
 try{
 if((window.matchMedia&&(matchMedia('(display-mode: standalone)').matches||matchMedia('(display-mode: minimal-ui)').matches||matchMedia('(display-mode: fullscreen)').matches))||navigator.standalone)r.dataset.standalone='true';
 var ua=navigator.userAgent||'';if(/iPhone|iPad|iPod/i.test(ua)&&!/StudyPracticeApp\//i.test(ua))r.dataset.iosBrowser='true';
+if(/MicroMessenger/i.test(ua)){
+r.dataset.wechat='true';
+function lockWxFont(){try{if(window.WeixinJSBridge){WeixinJSBridge.invoke('setFontSizeCallback',{fontSize:0});WeixinJSBridge.on('menu:setfont',function(){WeixinJSBridge.invoke('setFontSizeCallback',{fontSize:0})})}}catch(_){}}
+if(typeof WeixinJSBridge==='object'&&typeof WeixinJSBridge.invoke==='function')lockWxFont();
+else d.addEventListener('WeixinJSBridgeReady',lockWxFont,false);
+}
+function setVh(){try{r.style.setProperty('--vh',(window.innerHeight*0.01)+'px')}catch(_){}}
+setVh();window.addEventListener('resize',setVh,{passive:true});window.addEventListener('orientationchange',function(){setTimeout(setVh,180)},{passive:true});
 }catch(_){}
 function apply(dk){
 r.classList.add(dk?'app-dark':'app-light');
@@ -113,8 +121,8 @@ var u=new URL(location.href);u.searchParams.set('_v',String(Date.now()));locatio
 },true);
 })();
 </script>
-  <script type="module" crossorigin src="/study-practice/assets/index-BBcVN57N.js"></script>
-  <link rel="stylesheet" crossorigin href="/study-practice/assets/index-Bwdoz8UY.css">
+  <script type="module" crossorigin src="/study-practice/assets/index-B47wffkQ.js"></script>
+  <link rel="stylesheet" crossorigin href="/study-practice/assets/index-DBcc-Er8.css">
 </head>
 <body>
 <a href="#main-content" class="skip-link">跳至主要内容</a>
@@ -152,6 +160,7 @@ var u=new URL(location.href);u.searchParams.set('_v',String(Date.now()));locatio
 <div id="tour-overlay-root"></div>
 <div id="install-overlay-root"></div>
 <div id="share-overlay-root"></div>
+<div id="feedback-overlay-root"></div>
 <div id="auth-overlay-root"></div>
 <div id="toast-root" role="status" aria-live="polite" aria-atomic="true"></div>
 <script>
