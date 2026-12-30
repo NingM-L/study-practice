@@ -1,4 +1,4 @@
-import{i as o,e as i,r as u}from"./index-CFlu1Ywm.js";const v={single:"单选",multi:"多选",judge:"判断",fill:"填空"},m={xigai:"习概",maogai:"毛概"},p={mock_exam:"模拟考试",community_hard:"全站易错",all_random:"全库随机",stats:"学习统计",memorize:"背题模式",wrong_book:"错题重刷"},$=[{value:"off",label:"关闭"},{value:"strict",label:"严格"},{value:"standard",label:"标准"},{value:"relaxed",label:"宽松"}],h=[{value:"open",label:"自由注册"},{value:"invite_code",label:"邀请码"},{value:"closed",label:"暂停注册"}];function r(a){if(!a)return"—";const t=new Date(a);if(Number.isNaN(t.getTime()))return"—";const e=String(t.getMonth()+1).padStart(2,"0"),s=String(t.getDate()).padStart(2,"0"),l=String(t.getHours()).padStart(2,"0"),d=String(t.getMinutes()).padStart(2,"0");return`${e}-${s} ${l}:${d}`}function c(a,t,e){return`
+import{i as o,e as i,r as u}from"./index-CpytcbAU.js";const v={single:"单选",multi:"多选",judge:"判断",fill:"填空"},m={xigai:"习概",maogai:"毛概"},p={mock_exam:"模拟考试",community_hard:"全站易错",all_random:"全库随机",stats:"学习统计",memorize:"背题模式",wrong_book:"错题重刷"},h=[{value:"off",label:"关闭"},{value:"strict",label:"严格"},{value:"standard",label:"标准"},{value:"relaxed",label:"宽松"}],$=[{value:"open",label:"自由注册"},{value:"invite_code",label:"邀请码"},{value:"closed",label:"暂停注册"}];function r(a){if(!a)return"—";const t=new Date(a);if(Number.isNaN(t.getTime()))return"—";const e=String(t.getMonth()+1).padStart(2,"0"),s=String(t.getDate()).padStart(2,"0"),l=String(t.getHours()).padStart(2,"0"),d=String(t.getMinutes()).padStart(2,"0");return`${e}-${s} ${l}:${d}`}function c(a,t,e){return`
     <button
       type="button"
       role="switch"
@@ -278,6 +278,10 @@ import{i as o,e as i,r as u}from"./index-CFlu1Ywm.js";const v={single:"单选",m
         <h3>站点公告</h3>
         ${c(a.announcement_enabled,"公告开关",`id="admin-site-ann-switch" data-next-enabled="${!a.announcement_enabled}"`)}
       </div>
+      <div class="admin-toggle-row">
+        <span class="admin-field-label">开屏弹窗</span>
+        ${c(!!a.announcement_splash_enabled,"开屏弹窗",`id="admin-site-ann-splash-switch" data-next-enabled="${!a.announcement_splash_enabled}"`)}
+      </div>
       <div class="admin-seg-row" role="radiogroup" aria-label="公告语义色">
         ${f.map(e=>`
           <button
@@ -303,7 +307,7 @@ import{i as o,e as i,r as u}from"./index-CFlu1Ywm.js";const v={single:"单选",m
         <h3>注册策略</h3>
       </div>
       <div class="admin-seg-row" role="radiogroup" aria-label="注册策略">
-        ${h.map(e=>`
+        ${$.map(e=>`
           <button
             type="button"
             class="admin-seg-btn ${a.registration_mode===e.value?"is-active":""}"
@@ -336,7 +340,7 @@ import{i as o,e as i,r as u}from"./index-CFlu1Ywm.js";const v={single:"单选",m
         </div>
       </div>
       <div class="admin-seg-row" role="radiogroup" aria-label="防爬限流档位">
-        ${$.map(e=>`
+        ${h.map(e=>`
           <button
             type="button"
             class="admin-seg-btn ${a.rate_limit_level===e.value?"is-active":""}"
