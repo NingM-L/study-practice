@@ -1,15 +1,15 @@
-import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",multi:"多选",judge:"判断",fill:"填空"},c={xigai:"习概",maogai:"毛概"},u={mock_exam:"模拟考试",community_hard:"全站易错",all_random:"全库随机",stats:"学习统计",memorize:"背题模式",wrong_book:"错题重刷"},v=[{value:"off",label:"关闭"},{value:"strict",label:"严格"},{value:"standard",label:"标准"},{value:"relaxed",label:"宽松"}],p=[{value:"open",label:"自由注册"},{value:"invite_code",label:"邀请码"},{value:"closed",label:"暂停注册"}];function b(a){if(!a)return"—";const n=new Date(a);if(Number.isNaN(n.getTime()))return"—";const e=String(n.getMonth()+1).padStart(2,"0"),d=String(n.getDate()).padStart(2,"0"),s=String(n.getHours()).padStart(2,"0"),t=String(n.getMinutes()).padStart(2,"0");return`${e}-${d} ${s}:${t}`}function o(a,n,e){return`
+import{i as o,e as i,r as u}from"./index-CFlu1Ywm.js";const v={single:"单选",multi:"多选",judge:"判断",fill:"填空"},m={xigai:"习概",maogai:"毛概"},p={mock_exam:"模拟考试",community_hard:"全站易错",all_random:"全库随机",stats:"学习统计",memorize:"背题模式",wrong_book:"错题重刷"},$=[{value:"off",label:"关闭"},{value:"strict",label:"严格"},{value:"standard",label:"标准"},{value:"relaxed",label:"宽松"}],h=[{value:"open",label:"自由注册"},{value:"invite_code",label:"邀请码"},{value:"closed",label:"暂停注册"}];function r(a){if(!a)return"—";const t=new Date(a);if(Number.isNaN(t.getTime()))return"—";const e=String(t.getMonth()+1).padStart(2,"0"),s=String(t.getDate()).padStart(2,"0"),l=String(t.getHours()).padStart(2,"0"),d=String(t.getMinutes()).padStart(2,"0");return`${e}-${s} ${l}:${d}`}function c(a,t,e){return`
     <button
       type="button"
       role="switch"
       aria-checked="${a?"true":"false"}"
-      aria-label="${i(n)}"
+      aria-label="${i(t)}"
       class="admin-switch ${a?"is-on":""}"
       ${e}
     >
       <span class="admin-switch-thumb" aria-hidden="true"></span>
     </button>
-  `}function h(a){return a?`
+  `}function k(a){return a?`
     <div class="admin-kpi-grid">
       <div class="admin-kpi-card is-primary">
         <span class="admin-kpi-label">总用户</span>
@@ -38,13 +38,13 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
         <h3>科目状态</h3>
       </div>
       <div class="admin-course-pills">
-        ${a.courseCounts.map(n=>`
+        ${a.courseCounts.map(t=>`
           <div class="admin-course-stat">
             <div class="admin-course-stat-left">
-              <span class="admin-course-name">${i(n.title)}</span>
-              <span class="admin-mono admin-course-count">${n.enabledQuestions}/${n.totalQuestions} 题</span>
+              <span class="admin-course-name">${i(t.title)}</span>
+              <span class="admin-mono admin-course-count">${t.enabledQuestions}/${t.totalQuestions} 题</span>
             </div>
-            <span class="admin-status-tag ${n.enabled?"is-ok":"is-off"}">${n.enabled?"已开启":"已停用"}</span>
+            <span class="admin-status-tag ${t.enabled?"is-ok":"is-off"}">${t.enabled?"已开启":"已停用"}</span>
           </div>
         `).join("")}
       </div>
@@ -66,12 +66,12 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
             </tr>
           </thead>
           <tbody>
-            ${a.featureStats.map(n=>`
+            ${a.featureStats.map(t=>`
               <tr>
-                <td data-label="科目">${i(c[n.course_key]||n.course_key)}</td>
-                <td data-label="功能">${i(u[n.feature_key]||n.feature_key)}</td>
-                <td data-label="人数" class="admin-mono is-num">${n.user_count}</td>
-                <td data-label="进入次数" class="admin-mono is-num">${n.enter_count}</td>
+                <td data-label="科目">${i(m[t.course_key]||t.course_key)}</td>
+                <td data-label="功能">${i(p[t.feature_key]||t.feature_key)}</td>
+                <td data-label="人数" class="admin-mono is-num">${t.user_count}</td>
+                <td data-label="进入次数" class="admin-mono is-num">${t.enter_count}</td>
               </tr>
             `).join("")}
           </tbody>
@@ -96,15 +96,15 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
             </tr>
           </thead>
           <tbody>
-            ${a.recentLogs.length===0?'<tr><td colspan="5" class="admin-td-empty">暂无日志</td></tr>':a.recentLogs.map(n=>`
+            ${a.recentLogs.length===0?'<tr><td colspan="5" class="admin-td-empty">暂无日志</td></tr>':a.recentLogs.map(t=>`
               <tr>
-                <td data-label="时间" class="admin-mono admin-muted-cell">${b(n.createdAt)}</td>
-                <td data-label="用户" class="admin-mono">${i(n.email)}</td>
-                <td data-label="科目">${i(n.courseKey&&c[n.courseKey]||n.courseKey||"—")}</td>
-                <td data-label="题数" class="admin-mono is-num">${n.questionCount}</td>
+                <td data-label="时间" class="admin-mono admin-muted-cell">${r(t.createdAt)}</td>
+                <td data-label="用户" class="admin-mono">${i(t.email)}</td>
+                <td data-label="科目">${i(t.courseKey&&m[t.courseKey]||t.courseKey||"—")}</td>
+                <td data-label="题数" class="admin-mono is-num">${t.questionCount}</td>
                 <td data-label="状态">
-                  <span class="admin-status-tag ${n.blocked?"is-danger":"is-ok"}">
-                    ${n.blocked?i(n.blockReason||"已拦截"):"正常"}
+                  <span class="admin-status-tag ${t.blocked?"is-danger":"is-ok"}">
+                    ${t.blocked?i(t.blockReason||"已拦截"):"正常"}
                   </span>
                 </td>
               </tr>
@@ -113,25 +113,25 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
         </table>
       </div>
     </div>
-  `:'<div class="admin-empty">正在读取运行数据…</div>'}function $(a){const n=a.bankTree;if(!n)return'<div class="admin-empty">正在读取题库结构…</div>';const e=n.courses.find(t=>t.course_key===a.bankCourseKey),d=a.bankSearch.trim().toLowerCase(),s=n.questions.filter(t=>!(a.bankChapterFilter!=="all"&&t.chapter_id!==a.bankChapterFilter||d&&!t.stem.toLowerCase().includes(d)&&!t.question_id.toLowerCase().includes(d)));return`
+  `:'<div class="admin-empty">正在读取运行数据…</div>'}function y(a){const t=a.bankTree;if(!t)return'<div class="admin-empty">正在读取题库结构…</div>';const e=t.courses.find(n=>n.course_key===a.bankCourseKey),s=t.courses.filter(n=>n.enabled).length,l=a.bankSearch.trim().toLowerCase(),d=t.questions.filter(n=>!(a.bankChapterFilter!=="all"&&n.chapter_id!==a.bankChapterFilter||l&&!n.stem.toLowerCase().includes(l)&&!n.question_id.toLowerCase().includes(l)));return`
     <div class="admin-panel-block">
       <div class="admin-block-head">
         <h3>科目开关</h3>
       </div>
       <div class="admin-toggle-list">
-        ${n.courses.map(t=>`
+        ${t.courses.map(n=>{const b=n.enabled&&s<=1;return`
           <div class="admin-toggle-row">
             <button
               type="button"
-              class="admin-course-select ${t.course_key===a.bankCourseKey?"is-active":""}"
-              data-admin-bank-course="${i(t.course_key)}"
+              class="admin-course-select ${n.course_key===a.bankCourseKey?"is-active":""}"
+              data-admin-bank-course="${i(n.course_key)}"
             >
-              <span>${i(t.title)}</span>
-              <span class="admin-status-tag ${t.enabled?"is-ok":"is-off"}">${t.enabled?"开启":"停用"}</span>
+              <span>${i(n.title)}</span>
+              <span class="admin-status-tag ${n.enabled?"is-ok":"is-off"}">${n.enabled?"开启":"停用"}</span>
             </button>
-            ${o(t.enabled,`${t.title}总开关`,`data-admin-toggle-course="${i(t.course_key)}" data-next-enabled="${!t.enabled}"`)}
+            ${c(n.enabled,b?`${n.title}总开关（至少保留一个开启的科目）`:`${n.title}总开关`,`data-admin-toggle-course="${i(n.course_key)}" data-next-enabled="${!n.enabled}"${b?' disabled aria-disabled="true" title="至少保留一个开启的科目"':""}`)}
           </div>
-        `).join("")}
+        `}).join("")}
       </div>
     </div>
 
@@ -140,17 +140,17 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
         <h3>${i(e?.title??"")}章节开关</h3>
       </div>
       <div class="admin-chapter-grid">
-        ${n.chapters.map(t=>`
+        ${t.chapters.map(n=>`
           <div class="admin-chapter-item">
             <button
               type="button"
-              class="admin-chapter-link ${a.bankChapterFilter===t.chapter_id?"is-active":""}"
-              data-admin-chapter-filter="${i(t.chapter_id)}"
+              class="admin-chapter-link ${a.bankChapterFilter===n.chapter_id?"is-active":""}"
+              data-admin-chapter-filter="${i(n.chapter_id)}"
             >
-              <span class="admin-mono">${i(t.chapter_id)}</span>
-              <span class="admin-chapter-name">${i(t.title)}</span>
+              <span class="admin-mono">${i(n.chapter_id)}</span>
+              <span class="admin-chapter-name">${i(n.title)}</span>
             </button>
-            ${o(t.enabled,`${t.title}开关`,`data-admin-toggle-chapter="${i(t.chapter_id)}" data-course-key="${i(t.course_key)}" data-next-enabled="${!t.enabled}"`)}
+            ${c(n.enabled,`${n.title}开关`,`data-admin-toggle-chapter="${i(n.chapter_id)}" data-course-key="${i(n.course_key)}" data-next-enabled="${!n.enabled}"`)}
           </div>
         `).join("")}
       </div>
@@ -158,7 +158,7 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
 
     <div class="admin-panel-block">
       <div class="admin-block-head">
-        <h3>题目开关 <span class="admin-mono">(${s.length})</span></h3>
+        <h3>题目开关 <span class="admin-mono">(${d.length})</span></h3>
         <div class="admin-inline-actions">
           <button type="button" class="btn btn-outline btn-xs" data-admin-batch-enable="true">全部开启</button>
           <button type="button" class="btn btn-outline btn-xs" data-admin-batch-enable="false">全部停用</button>
@@ -168,7 +168,7 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
       <div class="admin-filter-bar">
         <select class="admin-select" id="admin-chapter-select" aria-label="筛选章节">
           <option value="all" ${a.bankChapterFilter==="all"?"selected":""}>全部章节</option>
-          ${n.chapters.map(t=>`<option value="${i(t.chapter_id)}" ${a.bankChapterFilter===t.chapter_id?"selected":""}>${i(t.chapter_id)} ${i(t.title)}</option>`).join("")}
+          ${t.chapters.map(n=>`<option value="${i(n.chapter_id)}" ${a.bankChapterFilter===n.chapter_id?"selected":""}>${i(n.chapter_id)} ${i(n.title)}</option>`).join("")}
         </select>
         <input
           type="search"
@@ -180,20 +180,20 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
       </div>
 
       <div class="admin-question-list">
-        ${s.length===0?'<div class="admin-empty">无匹配题目</div>':s.slice(0,120).map(t=>`
-          <div class="admin-question-row ${t.enabled?"":"is-disabled"}">
+        ${d.length===0?'<div class="admin-empty">无匹配题目</div>':d.slice(0,120).map(n=>`
+          <div class="admin-question-row ${n.enabled?"":"is-disabled"}">
             <div class="admin-q-meta">
-              <span class="admin-mono">${i(t.question_id)}</span>
-              <span class="admin-q-type">${i(r[t.q_type]||t.q_type)}</span>
+              <span class="admin-mono">${i(n.question_id)}</span>
+              <span class="admin-q-type">${i(v[n.q_type]||n.q_type)}</span>
             </div>
-            <div class="admin-q-stem">${i(t.stem)}</div>
-            ${o(t.enabled,`题目${t.question_id}开关`,`data-admin-toggle-question="${i(t.question_id)}" data-next-enabled="${!t.enabled}"`)}
+            <div class="admin-q-stem">${i(n.stem)}</div>
+            ${c(n.enabled,`题目${n.question_id}开关`,`data-admin-toggle-question="${i(n.question_id)}" data-next-enabled="${!n.enabled}"`)}
           </div>
         `).join("")}
-        ${s.length>120?'<div class="admin-more-hint">仅展示前 120 题，请按章节或关键词筛选</div>':""}
+        ${d.length>120?'<div class="admin-more-hint">仅展示前 120 题，请按章节或关键词筛选</div>':""}
       </div>
     </div>
-  `}function k(a){const n=a.watermarkResult;return`
+  `}function g(a){const t=a.watermarkResult;return`
     <div class="admin-panel-block">
       <div class="admin-block-head">
         <div class="admin-head-title">
@@ -203,7 +203,7 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
             class="admin-tip-btn"
             title="粘贴疑似泄露的题干文本，系统会自动提取隐形零宽字符并定位对应账号"
             aria-label="水印溯源说明"
-          >${l("question",15)}</button>
+          >${o("question",15)}</button>
         </div>
       </div>
       <div class="admin-wm-form">
@@ -215,11 +215,11 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
         >${i(a.watermarkInput)}</textarea>
         <button type="button" class="btn btn-primary btn-sm" id="admin-wm-lookup-btn">溯源</button>
       </div>
-      ${n?n.found?`<div class="admin-wm-result is-found">
+      ${t?t.found?`<div class="admin-wm-result is-found">
                 <span class="admin-status-tag is-danger">命中账号</span>
-                <span class="admin-mono">${i(n.email||"")}</span>
-                <span class="admin-mono">#${n.watermarkCode}</span>
-                <span class="admin-mono">风险 ${n.riskScore??0}</span>
+                <span class="admin-mono">${i(t.email||"")}</span>
+                <span class="admin-mono">#${t.watermarkCode}</span>
+                <span class="admin-mono">风险 ${t.riskScore??0}</span>
               </div>`:'<div class="admin-wm-result is-miss">未检测到有效用户水印</div>':""}
     </div>
 
@@ -240,16 +240,16 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
             </tr>
           </thead>
           <tbody>
-            ${a.securityUsers.length===0?'<tr><td colspan="6" class="admin-td-empty">暂无风控记录</td></tr>':a.securityUsers.map(e=>{const d=!!(e.cooldownUntil&&new Date(e.cooldownUntil).getTime()>Date.now()),s=e.isBanned?"已封禁":d?"冷却中":"正常",t=e.isBanned?"is-danger":d?"is-warn":"is-ok";return`
+            ${a.securityUsers.length===0?'<tr><td colspan="6" class="admin-td-empty">暂无风控记录</td></tr>':a.securityUsers.map(e=>{const s=!!(e.cooldownUntil&&new Date(e.cooldownUntil).getTime()>Date.now()),l=e.isBanned?"已封禁":s?"冷却中":"正常",d=e.isBanned?"is-danger":s?"is-warn":"is-ok";return`
                 <tr>
                   <td data-label="账号" class="admin-mono">${i(e.email)}</td>
                   <td data-label="水印码" class="admin-mono admin-muted-cell">#${e.watermarkCode}</td>
                   <td data-label="24h 题量" class="admin-mono is-num">${e.q24h}${e.blocked24h>0?` <span class="admin-inline-warn">(${e.blocked24h}拦)</span>`:""}</td>
                   <td data-label="风险分" class="admin-mono is-num">${e.riskScore}</td>
-                  <td data-label="状态"><span class="admin-status-tag ${t}">${s}</span></td>
+                  <td data-label="状态"><span class="admin-status-tag ${d}">${l}</span></td>
                   <td data-label="操作" class="admin-td-actions">
                     ${e.isBanned?`<button type="button" class="btn btn-outline btn-xs" data-admin-user-op="unban" data-target-user="${i(e.userId)}">解封</button>`:`<button type="button" class="btn btn-outline btn-xs is-danger-btn" data-admin-open-ban="${i(e.userId)}">封禁</button>`}
-                    ${d||e.riskScore>0?`<button type="button" class="btn btn-outline btn-xs" data-admin-user-op="clear_cooldown" data-target-user="${i(e.userId)}">清冷却</button>`:""}
+                    ${s||e.riskScore>0?`<button type="button" class="btn btn-outline btn-xs" data-admin-user-op="clear_cooldown" data-target-user="${i(e.userId)}">清冷却</button>`:""}
                   </td>
                 </tr>
               `}).join("")}
@@ -267,22 +267,22 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
             class="admin-tip-btn"
             title="更换手机或重装验证器时，可输入当前口令重置并重新扫码绑定"
             aria-label="验证器管理说明"
-          >${l("question",15)}</button>
+          >${o("question",15)}</button>
         </div>
         <button type="button" class="btn btn-outline btn-xs" id="admin-totp-reset-open-btn">重置绑定</button>
       </div>
     </div>
-  `}const y=[{value:"info",label:"公告"},{value:"warn",label:"提醒"},{value:"ok",label:"更新"}],g={unread:"未读",read:"已读",adopted:"已采纳"};function f(a){if(!a)return'<div class="admin-empty">正在读取站点配置…</div>';const n=a.announcement_tone==="warn"||a.announcement_tone==="ok"?a.announcement_tone:"info";return`
+  `}const f=[{value:"info",label:"公告"},{value:"warn",label:"提醒"},{value:"ok",label:"更新"}],_={unread:"未读",read:"已读",adopted:"已采纳"};function w(a){if(!a)return'<div class="admin-empty">正在读取站点配置…</div>';const t=a.announcement_tone==="warn"||a.announcement_tone==="ok"?a.announcement_tone:"info";return`
     <div class="admin-panel-block">
       <div class="admin-block-head">
         <h3>站点公告</h3>
-        ${o(a.announcement_enabled,"公告开关",`id="admin-site-ann-switch" data-next-enabled="${!a.announcement_enabled}"`)}
+        ${c(a.announcement_enabled,"公告开关",`id="admin-site-ann-switch" data-next-enabled="${!a.announcement_enabled}"`)}
       </div>
       <div class="admin-seg-row" role="radiogroup" aria-label="公告语义色">
-        ${y.map(e=>`
+        ${f.map(e=>`
           <button
             type="button"
-            class="admin-seg-btn ${n===e.value?"is-active":""}"
+            class="admin-seg-btn ${t===e.value?"is-active":""}"
             data-admin-ann-tone="${e.value}"
           >${e.label}</button>
         `).join("")}
@@ -293,6 +293,9 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
         rows="2"
         placeholder="公告内容"
       >${i(a.announcement_text||"")}</textarea>
+      <div class="admin-panel-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="admin-save-ann-btn">保存公告</button>
+      </div>
     </div>
 
     <div class="admin-panel-block">
@@ -300,7 +303,7 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
         <h3>注册策略</h3>
       </div>
       <div class="admin-seg-row" role="radiogroup" aria-label="注册策略">
-        ${p.map(e=>`
+        ${h.map(e=>`
           <button
             type="button"
             class="admin-seg-btn ${a.registration_mode===e.value?"is-active":""}"
@@ -329,11 +332,11 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
             class="admin-tip-btn"
             title="关闭：停用题库限流、爬虫拦截与自动冷却/封禁；严格：每分钟 6 次 / 120 题；标准：每分钟 12 次 / 240 题；宽松：每分钟 24 次 / 480 题"
             aria-label="限流档位说明"
-          >${l("question",15)}</button>
+          >${o("question",15)}</button>
         </div>
       </div>
       <div class="admin-seg-row" role="radiogroup" aria-label="防爬限流档位">
-        ${v.map(e=>`
+        ${$.map(e=>`
           <button
             type="button"
             class="admin-seg-btn ${a.rate_limit_level===e.value?"is-active":""}"
@@ -346,25 +349,25 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
     <div class="admin-save-bar">
       <button type="button" class="btn btn-primary" id="admin-save-site-btn">保存配置</button>
     </div>
-  `}function _(a,n){if(a.status==="checking")return n?`
+  `}function x(a,t){if(a.status==="checking")return t?`
         <div class="admin-panel-block admin-mfa-card">
           <div class="admin-empty">校验未完成，请重试</div>
           <div class="admin-dialog-actions">
             <button type="button" class="btn btn-primary btn-sm" id="admin-mfa-retry-btn">重新校验</button>
           </div>
         </div>
-      `:'<div class="admin-panel-block admin-mfa-card"><div class="admin-empty">校验安全状态…</div></div>';if(a.status==="enroll"){const e=a.enrollUri?m(a.enrollUri,{whiteColor:"#f8fafc",blackColor:"#0f172a",border:2}):"";return`
+      `:'<div class="admin-panel-block admin-mfa-card"><div class="admin-empty">校验安全状态…</div></div>';if(a.status==="enroll"){const e=a.enrollUri?u(a.enrollUri,{whiteColor:"#f8fafc",blackColor:"#0f172a",border:2}):"";return`
       <div class="admin-panel-block admin-mfa-card">
         <div class="admin-block-head">
           <div class="admin-head-title">
-            ${l("shieldCheck",18)}
+            ${o("shieldCheck",18)}
             <h3>绑定验证器</h3>
             <button
               type="button"
               class="admin-tip-btn"
               title="使用 Google / Microsoft / 1Password 等验证器扫码或输入密钥"
               aria-label="绑定验证器说明"
-            >${l("question",15)}</button>
+            >${o("question",15)}</button>
           </div>
         </div>
         ${e?`<div class="admin-qr-box" aria-label="验证器二维码">${e}</div>`:""}
@@ -393,14 +396,14 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
     <div class="admin-panel-block admin-mfa-card">
       <div class="admin-block-head">
         <div class="admin-head-title">
-          ${l("shieldCheck",18)}
+          ${o("shieldCheck",18)}
           <h3>验证器口令</h3>
           <button
             type="button"
             class="admin-tip-btn"
             title="输入验证器当前显示的 6 位动态口令，单次会话 12 小时内有效"
             aria-label="验证器口令说明"
-          >${l("question",15)}</button>
+          >${o("question",15)}</button>
         </div>
       </div>
       <div class="admin-mfa-form">
@@ -420,46 +423,46 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
         </button>
       </div>
     </div>
-  `}function w(a){const n=a.feedbackFilter??"all",e=a.feedbackItems??[],d=n==="all"?e:e.filter(t=>t.status===n),s=[{key:"all",label:"全部"},{key:"unread",label:"未读"},{key:"read",label:"已读"},{key:"adopted",label:"已采纳"}];return`
+  `}function S(a){const t=a.feedbackFilter??"all",e=a.feedbackItems??[],s=t==="all"?e:e.filter(d=>d.status===t),l=[{key:"all",label:"全部"},{key:"unread",label:"未读"},{key:"read",label:"已读"},{key:"adopted",label:"已采纳"}];return`
     <div class="admin-panel-block">
       <div class="admin-block-head">
-        <h3>用户建议箱 <span class="admin-mono admin-head-count">(${d.length})</span></h3>
+        <h3>用户建议箱 <span class="admin-mono admin-head-count">(${s.length})</span></h3>
       </div>
       <div class="admin-seg-row" role="radiogroup" aria-label="建议状态筛选">
-        ${s.map(t=>`
+        ${l.map(d=>`
           <button
             type="button"
-            class="admin-seg-btn ${n===t.key?"is-active":""}"
-            data-admin-fb-filter="${t.key}"
-          >${t.label}</button>
+            class="admin-seg-btn ${t===d.key?"is-active":""}"
+            data-admin-fb-filter="${d.key}"
+          >${d.label}</button>
         `).join("")}
       </div>
       <div class="admin-feedback-list">
-        ${d.length===0?'<div class="admin-empty">暂无建议</div>':d.map(t=>`
+        ${s.length===0?'<div class="admin-empty">暂无建议</div>':s.map(d=>`
           <article class="admin-feedback-row">
             <div class="admin-feedback-meta">
               <div class="admin-feedback-meta-left">
-                <span class="admin-status-tag ${t.status==="adopted"?"is-ok":t.status==="read"?"is-off":"is-warn"}">${g[t.status]||t.status}</span>
-                <span class="admin-mono admin-feedback-email">${i(t.email)}</span>
+                <span class="admin-status-tag ${d.status==="adopted"?"is-ok":d.status==="read"?"is-off":"is-warn"}">${_[d.status]||d.status}</span>
+                <span class="admin-mono admin-feedback-email">${i(d.email)}</span>
               </div>
-              <span class="admin-mono admin-feedback-time">${b(t.createdAt)}</span>
+              <span class="admin-mono admin-feedback-time">${r(d.createdAt)}</span>
             </div>
-            <p class="admin-feedback-body">${i(t.content)}</p>
+            <p class="admin-feedback-body">${i(d.content)}</p>
             <div class="admin-inline-actions admin-feedback-actions">
-              ${t.status!=="read"?`<button type="button" class="btn btn-outline btn-xs" data-admin-fb-op="read" data-fb-id="${t.id}">标已读</button>`:""}
-              ${t.status!=="adopted"?`<button type="button" class="btn btn-outline btn-xs" data-admin-fb-op="adopted" data-fb-id="${t.id}">已采纳</button>`:""}
-              <button type="button" class="btn btn-outline btn-xs is-danger-btn" data-admin-fb-op="delete" data-fb-id="${t.id}">删除</button>
+              ${d.status!=="read"?`<button type="button" class="btn btn-outline btn-xs" data-admin-fb-op="read" data-fb-id="${d.id}">标已读</button>`:""}
+              ${d.status!=="adopted"?`<button type="button" class="btn btn-outline btn-xs" data-admin-fb-op="adopted" data-fb-id="${d.id}">已采纳</button>`:""}
+              <button type="button" class="btn btn-outline btn-xs is-danger-btn" data-admin-fb-op="delete" data-fb-id="${d.id}">删除</button>
             </div>
           </article>
         `).join("")}
       </div>
     </div>
-  `}function S(a){const n=(a.feedbackItems??[]).filter(t=>t.status==="unread").length,e=[{key:"overview",label:"概览"},{key:"bank",label:"题库开关"},{key:"security",label:"防爬安全"},{key:"site",label:"站点运营"},{key:"feedback",label:"建议箱",badge:n>0?n:void 0}],d=a.pendingBanUser,s=a.mfa.status==="verified";return`
+  `}function C(a){const t=(a.feedbackItems??[]).filter(d=>d.status==="unread").length,e=[{key:"overview",label:"概览"},{key:"bank",label:"题库开关"},{key:"security",label:"防爬安全"},{key:"site",label:"站点运营"},{key:"feedback",label:"建议箱",badge:t>0?t:void 0}],s=a.pendingBanUser,l=a.mfa.status==="verified";return`
     <section class="view admin-view">
       <header class="admin-header">
         <div class="admin-header-left">
           <button type="button" class="btn btn-outline btn-sm" id="admin-back-btn">
-            ${l("arrowLeft",15)}
+            ${o("arrowLeft",15)}
             <span>返回</span>
           </button>
           <div class="admin-title-wrap">
@@ -467,9 +470,9 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
           </div>
         </div>
         <div class="admin-inline-actions">
-          ${s?`<button type="button" class="btn btn-outline btn-sm" id="admin-lock-btn">锁定</button>
+          ${l?`<button type="button" class="btn btn-outline btn-sm" id="admin-lock-btn">锁定</button>
                  <button type="button" class="btn btn-outline btn-sm" id="admin-refresh-btn" ${a.loading?"disabled":""}>
-                   ${l("rotateCcw",14)}
+                   ${o("rotateCcw",14)}
                    <span>${a.loading?"加载中":"刷新"}</span>
                  </button>`:""}
         </div>
@@ -478,18 +481,18 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
       ${a.error?`<div class="alert alert-error">${i(a.error)}</div>`:""}
       ${a.notice?`<div class="alert alert-success">${i(a.notice)}</div>`:""}
 
-      ${s?`
+      ${l?`
         <div class="admin-tablist" role="tablist" aria-label="管理后台模块">
-          ${e.map(t=>`
+          ${e.map(d=>`
             <button
               type="button"
               role="tab"
-              id="admin-tab-${t.key}"
-              aria-selected="${a.activeTab===t.key?"true":"false"}"
-              aria-controls="admin-panel-${t.key}"
-              class="admin-tab ${a.activeTab===t.key?"is-active":""}"
-              data-admin-tab="${t.key}"
-            ><span>${t.label}</span>${t.badge?`<span class="admin-tab-badge admin-mono">${t.badge}</span>`:""}</button>
+              id="admin-tab-${d.key}"
+              aria-selected="${a.activeTab===d.key?"true":"false"}"
+              aria-controls="admin-panel-${d.key}"
+              class="admin-tab ${a.activeTab===d.key?"is-active":""}"
+              data-admin-tab="${d.key}"
+            ><span>${d.label}</span>${d.badge?`<span class="admin-tab-badge admin-mono">${d.badge}</span>`:""}</button>
           `).join("")}
         </div>
 
@@ -499,13 +502,13 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
           id="admin-panel-${a.activeTab}"
           aria-labelledby="admin-tab-${a.activeTab}"
         >
-          ${a.activeTab==="overview"?h(a.overview):a.activeTab==="bank"?$(a):a.activeTab==="security"?k(a):a.activeTab==="feedback"?w(a):f(a.siteSettings)}
+          ${a.activeTab==="overview"?k(a.overview):a.activeTab==="bank"?y(a):a.activeTab==="security"?g(a):a.activeTab==="feedback"?S(a):w(a.siteSettings)}
         </div>
 
         <dialog id="admin-ban-dialog" class="admin-dialog" aria-labelledby="admin-ban-title">
           <div class="admin-dialog-box">
             <h3 id="admin-ban-title">确认封禁账号</h3>
-            <p class="admin-dialog-target admin-mono">${d?i(d.email):""}</p>
+            <p class="admin-dialog-target admin-mono">${s?i(s.email):""}</p>
             <input
               type="text"
               id="admin-ban-reason-input"
@@ -539,6 +542,6 @@ import{i as l,e as i,r as m}from"./index-C9-ioYUV.js";const r={single:"单选",m
             </div>
           </div>
         </dialog>
-      `:_(a.mfa,a.error)}
+      `:x(a.mfa,a.error)}
     </section>
-  `}export{S as renderAdminView};
+  `}export{C as renderAdminView};
